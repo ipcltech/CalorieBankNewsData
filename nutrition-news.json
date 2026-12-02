@@ -1,8 +1,971 @@
 {
-  "generatedAt": "2026-11-30T19:40:53.475Z",
+  "generatedAt": "2026-12-02T03:24:52.890Z",
   "sourceCount": 35,
   "availableSourceCount": 35,
   "articles": [
+    {
+      "id": "exercises-that-challenge-your-balance-could-help-keep-your-brain--6cbdb8d2728b",
+      "category": "Healthy ageing / Brain health",
+      "sourceName": "medicalxpress.com",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-brain-healthy-age.html",
+      "sourceTitle": "Exercises that challenge your balance could help keep your brain healthy as you age",
+      "publishedAt": "Tue, 01 Dec 2026 22:00:01 EST",
+      "languages": {
+        "en": {
+          "title": "Balance-challenging exercise linked to brain health in older age",
+          "summary": "Report summarizes research asking whether activities that combine balance challenges with muscle strengthening may support brain health as people get older.",
+          "whyItMatters": "If balance-focused physical activity affects brain health, it could inform exercise recommendations aimed at preserving cognitive and motor function in later life; the report highlights a potentially underused type of training.",
+          "takeaways": [
+            "The story reviews work on combining balance challenges with strength training for older adults.",
+            "It frames balance-focused exercise as a possible strategy to support brain function, not as proven prevention.",
+            "Readers should note the piece reports on research questions rather than established clinical guidance."
+          ]
+        },
+        "es": {
+          "title": "Ejercicio que desafía el equilibrio vinculado con la salud cerebral en la vejez",
+          "summary": "El informe resume investigaciones que exploran si actividades que combinan retos de equilibrio con fortalecimiento muscular podrían apoyar la salud cerebral a medida que las personas envejecen.",
+          "whyItMatters": "Si la actividad física centrada en el equilibrio afecta la salud cerebral, podría orientar recomendaciones de ejercicio destinadas a preservar la función cognitiva y motora en la edad avanzada; el informe destaca un tipo de entrenamiento potencialmente infrautilizado.",
+          "takeaways": [
+            "La noticia revisa trabajos sobre la combinación de retos de equilibrio con entrenamiento de fuerza para adultos mayores.",
+            "Plantea el ejercicio centrado en el equilibrio como una posible estrategia para apoyar la función cerebral, no como prevención probada.",
+            "Los lectores deben notar que el artículo informa sobre preguntas de investigación más que sobre orientación clínica establecida."
+          ]
+        },
+        "ru": {
+          "title": "Упражнения, усложняющие равновесие, связаны со здоровьем мозга в пожилом возрасте",
+          "summary": "Отчет суммирует исследования, рассматривающие, могут ли занятия, сочетающие упражнения на равновесие с укреплением мышц, поддерживать здоровье мозга с возрастом.",
+          "whyItMatters": "Если физическая активность, направленная на равновесие, влияет на здоровье мозга, это может повлиять на рекомендации по упражнениям для сохранения когнитивных и моторных функций в пожилом возрасте; в отчете отмечается потенциально недостаточно используемый тип тренинга.",
+          "takeaways": [
+            "Материал рассматривает исследования по сочетанию упражнений на равновесие и силовой тренировки у пожилых людей.",
+            "Описывается упражнения, ориентированные на равновесие, как возможная стратегия поддержки мозговой функции, а не как доказанная профилактика.",
+            "Следует учитывать, что статья освещает исследовательские вопросы, а не устоявшиеся клинические рекомендации."
+          ]
+        },
+        "uk": {
+          "title": "Вправи, що випробовують баланс, пов’язані зі здоров’ям мозку в літньому віці",
+          "summary": "Огляд підсумовує дослідження, які ставили питання, чи можуть заходи, що поєднують випробування рівноваги з укріпленням м’язів, підтримувати здоров’я мозку у старших людей.",
+          "whyItMatters": "Якщо фізична активність, орієнтована на баланс, впливає на здоров’я мозку, це може допомогти формувати рекомендації з вправ для збереження пізнавальних та моторних функцій у пізнішому віці; звіт також підкреслює потенційно недостатньо використовуваний тип тренувань.",
+          "takeaways": [
+            "Стаття переглядає роботи про поєднання випробувань балансу зі силовими тренуваннями для літніх людей.",
+            "Вона розглядає вправи на баланс як можливу стратегію підтримки функцій мозку, а не як доведений засіб профілактики.",
+            "Слід зауважити, що матеріал повідомляє про наукові питання, а не про встановлені клінічні рекомендації."
+          ]
+        },
+        "fr": {
+          "title": "Des exercices sollicitant l’équilibre liés à la santé cérébrale chez les personnes âgées",
+          "summary": "Le rapport résume des recherches qui se demandent si des activités combinant défis d’équilibre et renforcement musculaire peuvent soutenir la santé cérébrale à mesure que les personnes vieillissent.",
+          "whyItMatters": "Si l’activité physique axée sur l’équilibre influence la santé cérébrale, cela pourrait orienter des recommandations d’exercice visant à préserver les fonctions cognitives et motrices à un âge avancé ; le rapport met en évidence un type d’entraînement potentiellement sous-utilisé.",
+          "takeaways": [
+            "L’article passe en revue des travaux sur la combinaison de défis d’équilibre et d’entraînement en force chez les personnes âgées.",
+            "Il présente l’exercice axé sur l’équilibre comme une stratégie possible pour soutenir la fonction cérébrale, et non comme une prévention prouvée.",
+            "Le texte rend compte de questions de recherche plutôt que de directives cliniques établies."
+          ]
+        },
+        "de": {
+          "title": "Gleichgewichtsfordernde Übungen mit Gehirngesundheit im Alter in Verbindung gebracht",
+          "summary": "Der Bericht fasst Forschung zusammen, die fragt, ob Aktivitäten, die Gleichgewichtsanforderungen mit Muskelkräftigung kombinieren, die Gehirngesundheit im Alter unterstützen können.",
+          "whyItMatters": "Wenn gleichgewichtsorientierte körperliche Aktivität die Gehirngesundheit beeinflusst, könnte das die Empfehlung von Trainingsformen zur Erhaltung kognitiver und motorischer Fähigkeiten im höheren Alter beeinflussen; der Bericht hebt eine potenziell wenig genutzte Trainingsart hervor.",
+          "takeaways": [
+            "Der Beitrag bewertet Arbeiten zur Kombination von Gleichgewichtstraining und Krafttraining für ältere Erwachsene.",
+            "Er stellt gleichgewichtsorientierte Übungen als mögliche Strategie zur Unterstützung der Gehirnfunktion dar, nicht als bewiesene Prävention.",
+            "Leser sollten beachten, dass der Artikel Forschungsfragen berichtet und keine etablierten klinischen Leitlinien darstellt."
+          ]
+        },
+        "pt-br": {
+          "title": "Exercícios que desafiam o equilíbrio associados à saúde cerebral em idades avançadas",
+          "summary": "O relato resume pesquisas que investigam se atividades que combinam desafios de equilíbrio com fortalecimento muscular podem apoiar a saúde cerebral à medida que as pessoas envelhecem.",
+          "whyItMatters": "Se a atividade física focada no equilíbrio afetar a saúde cerebral, isso pode orientar recomendações de exercício voltadas para preservar a função cognitiva e motora na terceira idade; o relatório destaca um tipo de treino possivelmente subutilizado.",
+          "takeaways": [
+            "A matéria revisa trabalhos sobre a combinação de desafios de equilíbrio com treino de força para adultos mais velhos.",
+            "Apresenta o exercício focado no equilíbrio como uma possível estratégia para apoiar a função cerebral, não como prevenção comprovada.",
+            "Os leitores devem notar que o texto trata de questões de pesquisa e não de orientações clínicas estabelecidas."
+          ]
+        },
+        "hu": {
+          "title": "Egyensúlyi kihívást jelentő gyakorlatok összefüggésbe hozhatók az időskori agy egészségével",
+          "summary": "A jelentés összegzi azokat a kutatásokat, amelyek azt vizsgálják, hogy az egyensúlyi kihívásokat kombináló, izomerősítést is tartalmazó tevékenységek támogathatják-e az agy egészségét az életkor előrehaladtával.",
+          "whyItMatters": "Ha az egyensúlyra fókuszáló fizikai aktivitás hatással van az agyi egészségre, az befolyásolhatja az időskori kognitív és motoros funkciók megőrzésére irányuló mozgáse ajánlásokat; a jelentés egy potenciálisan alulhasznált edzésformára hívja fel a figyelmet.",
+          "takeaways": [
+            "A cikk áttekinti az idősek számára egyensúlyi kihívásokat és erősítést kombináló gyakorlatokról szóló munkát.",
+            "Az egyensúlyra épülő mozgást lehetséges stratégiaként tárgyalja az agyműködés támogatására, nem bizonyított megelőző módszerként.",
+            "Fontos megjegyezni, hogy a közlemény kutatási kérdésekről számol be, nem pedig meghatározott klinikai iránymutatásról."
+          ]
+        },
+        "ar": {
+          "title": "التمارين التي تتحدى التوازن مرتبطة بصحة الدماغ في الشيخوخة",
+          "summary": "يلخّص التقرير أبحاثًا تسأل عما إذا كانت الأنشطة التي تجمع بين تحديات التوازن وتقوية العضلات قد تدعم صحة الدماغ مع تقدّم العمر.",
+          "whyItMatters": "إذا كان النشاط البدني الذي يركّز على التوازن يؤثر على صحة الدماغ، فقد يساعد ذلك في تشكيل توصيات تمرين تهدف للحفاظ على الوظائف المعرفية والحركية في السنوات اللاحقة؛ يبرز التقرير نوعًا من التدريب قد يكون أقل استخدامًا.",
+          "takeaways": [
+            "تستعرض القصة أعمالًا حول دمج تحديات التوازن مع تمارين القوة لكبار السن.",
+            "تُعرض التمارين المرتكزة على التوازن كاستراتيجية محتملة لدعم وظائف المخ، وليست كوسيلة مثبتة للوقاية.",
+            "ينبغي للقراء ملاحظة أن المقال يبلغ عن أسئلة بحثية بدلًا من إرشادات سريرية مُثبتة."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=exercises-that-challenge-your-balance-could-help-keep-your-brain--6cbdb8d2728b",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/exercises-that-challenge-your-balance-could-help-keep-your-brain-6cbdb8d2728b-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/exercises-that-challenge-your-balance-could-help-keep-your-brain-6cbdb8d2728b-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Balance-challenging exercise linked to brain health in older age.\nStory summary: Report summarizes research asking whether activities that combine balance challenges with muscle strengthening may support brain health as people get older..\nCategory: Healthy ageing / Brain health.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "not-all-yogurts-may-affect-children-s-gut-bacteria-in-the-same-wa-91f2f74632f8",
+      "category": "Nutrition / Gut microbiome",
+      "sourceName": "news-medical.net",
+      "sourceUrl": "https://www.news-medical.net/news/20261201/Not-all-yogurts-may-affect-childrens-gut-bacteria-in-the-same-way.aspx",
+      "sourceTitle": "Not all yogurts may affect children's gut bacteria in the same way",
+      "publishedAt": "Tue, 01 Dec 2026 19:26:00 -0500",
+      "languages": {
+        "en": {
+          "title": "Systematic review finds varied effects of yogurt on children's oral and gut microbes",
+          "summary": "A systematic review of seven studies in 1–12-year-olds found yogurt consumption can change oral and gut microbial communities, with larger shifts when yogurts include added probiotics. However, inconsistent results and study limitations leave uncertain whether those microbial changes benefit children's gut or oral health.",
+          "whyItMatters": "Parents and clinicians often consider fermented dairy for gut health; this review shows microbial effects are possible but highlights gaps in evidence linking those shifts to clear health improvements in children.",
+          "takeaways": [
+            "Some studies show yogurt, especially with added probiotics, can alter children's microbiota.",
+            "Existing research is inconsistent and methodologically limited, so health impacts remain unclear.",
+            "More rigorous, longer-term studies are needed before drawing conclusions about benefits for children's digestive or oral health."
+          ]
+        },
+        "es": {
+          "title": "Revisión sistemática encuentra efectos variados del yogur en microbios orales e intestinales infantiles",
+          "summary": "Una revisión sistemática de siete estudios en niños de 1 a 12 años halló que el consumo de yogur puede cambiar las comunidades microbianas orales e intestinales, con cambios mayores cuando los yogures incluyen probióticos añadidos. Sin embargo, los resultados inconsistentes y las limitaciones metodológicas dejan en duda si esos cambios microbianos benefician la salud intestinal u oral de los niños.",
+          "whyItMatters": "Padres y clínicos suelen considerar los lácteos fermentados para la salud intestinal; esta revisión muestra que los efectos microbianos son posibles pero destaca lagunas en la evidencia que vincule esos cambios con mejoras claras en la salud infantil.",
+          "takeaways": [
+            "Algunos estudios muestran que el yogur, especialmente con probióticos añadidos, puede alterar la microbiota de los niños.",
+            "La investigación existente es inconsistente y tiene limitaciones metodológicas, por lo que los impactos en la salud siguen siendo inciertos.",
+            "Se necesitan estudios más rigurosos y a más largo plazo antes de sacar conclusiones sobre beneficios para la salud digestiva u oral infantil."
+          ]
+        },
+        "ru": {
+          "title": "Систематический обзор выявил различное влияние йогурта на оральную и кишечную микробиоту у детей",
+          "summary": "Систематический обзор семи исследований среди детей 1–12 лет показал, что потребление йогурта может изменять состав оральной и кишечной микробиоты, причем более выраженные сдвиги наблюдались при йогуртах с добавленными пробиотиками. Тем не менее непоследовательные результаты и методологические ограничения оставляют неопределенным, приносят ли эти изменения микробиоты пользу здоровью кишечника или ротовой полости у детей.",
+          "whyItMatters": "Родители и врачи часто рассматривают ферментированные молочные продукты для здоровья кишечника; этот обзор показывает, что микробиологические эффекты возможны, но подчеркивает пробелы в доказательствах связи этих сдвигов с явными улучшениями здоровья у детей.",
+          "takeaways": [
+            "Некоторые исследования показывают, что йогурт, особенно с добавленными пробиотиками, может изменять микробиоту детей.",
+            "Существующие данные непоследовательны и методологически ограничены, поэтому влияние на здоровье остается неясным.",
+            "Необходимо провести более строгие и длительные исследования, прежде чем делать выводы о пользе для пищеварительного или орального здоровья детей."
+          ]
+        },
+        "uk": {
+          "title": "Систематичний огляд: різний вплив йогурту на мікроби рота й кишківника у дітей",
+          "summary": "Систематичний огляд семи досліджень серед дітей 1–12 років виявив, що вживання йогурту може змінювати спільноти мікробів у роті та кишківнику, причому більші зміни спостерігалися при йогуртах з доданими пробіотиками. Водночас непослідовні результати та методологічні обмеження не дають змоги стверджувати, що ці зміни приносять користь здоров’ю рота чи кишківника у дітей.",
+          "whyItMatters": "Батьки та клініцисти часто розглядають ферментовані молочні продукти для підтримки кишкового здоров’я; цей огляд показує, що мікробні зміни можливі, але підкреслює прогалини в доказах, які пов’язують ці зрушення з очевидними покращеннями здоров’я у дітей.",
+          "takeaways": [
+            "Деякі дослідження показують, що йогурт, особливо з доданими пробіотиками, може змінювати мікробіоту дітей.",
+            "Існуючі дослідження непослідовні й мають методологічні обмеження, тому вплив на здоров’я залишається невизначеним.",
+            "Потрібні більш суворі та довготривалі дослідження, перш ніж робити висновки про користь для травного чи ротового здоров’я дітей."
+          ]
+        },
+        "fr": {
+          "title": "Revue systématique: effets variables du yaourt sur les microbiotes buccal et intestinal des enfants",
+          "summary": "Une revue systématique de sept études chez des enfants de 1 à 12 ans a constaté que la consommation de yaourt peut modifier les communautés microbiennes buccales et intestinales, avec des modifications plus marquées lorsque les yaourts contiennent des probiotiques ajoutés. Cependant, des résultats incohérents et des limites méthodologiques laissent incertaines les retombées de ces changements pour la santé orale ou intestinale des enfants.",
+          "whyItMatters": "Parents et cliniciens considèrent souvent les produits laitiers fermentés pour la santé intestinale ; cette revue montre que des effets microbiens sont possibles mais souligne des lacunes dans les preuves reliant ces changements à des améliorations claires de la santé chez l’enfant.",
+          "takeaways": [
+            "Certaines études indiquent que le yaourt, surtout avec probiotiques ajoutés, peut altérer le microbiote des enfants.",
+            "Les recherches existantes sont incohérentes et méthodologiquement limitées, donc les impacts sur la santé restent flous.",
+            "Des études plus rigoureuses et à plus long terme sont nécessaires avant de conclure à des bénéfices pour la santé digestive ou buccale des enfants."
+          ]
+        },
+        "de": {
+          "title": "Systematische Übersichtsarbeit zeigt unterschiedliche Effekte von Joghurt auf orale und Darm-Mikrobiota von Kindern",
+          "summary": "Eine systematische Übersicht von sieben Studien mit 1–12-Jährigen fand, dass Joghurtkonsum orale und Darmmikrobiengemeinschaften verändern kann, mit größeren Veränderungen bei Joghurts mit zugesetzten Probiotika. Inkonsistente Ergebnisse und methodische Einschränkungen lassen jedoch offen, ob diese mikrobiellen Veränderungen für die Mund- oder Darmgesundheit von Kindern vorteilhaft sind.",
+          "whyItMatters": "Eltern und Kliniker ziehen fermentierte Milchprodukte oft wegen möglicher Vorteile für die Darmgesundheit in Betracht; diese Übersicht zeigt, dass mikrobielle Effekte möglich sind, weist aber auf Lücken in der Evidenz hin, die einen klaren gesundheitlichen Nutzen für Kinder nicht belegen.",
+          "takeaways": [
+            "Einige Studien zeigen, dass Joghurt, insbesondere mit zugesetzten Probiotika, die Mikrobiota von Kindern verändern kann.",
+            "Die vorhandene Forschung ist inkonsistent und methodisch begrenzt, sodass gesundheitliche Auswirkungen unklar bleiben.",
+            "Es sind strengere, längerfristige Studien nötig, bevor Schlussfolgerungen über Vorteile für die Verdauungs- oder Mundgesundheit von Kindern gezogen werden können."
+          ]
+        },
+        "pt-br": {
+          "title": "Revisão sistemática encontra efeitos variados do iogurte na microbiota oral e intestinal de crianças",
+          "summary": "Uma revisão sistemática de sete estudos em crianças de 1 a 12 anos constatou que o consumo de iogurte pode mudar as comunidades microbianas orais e intestinais, com alterações maiores quando os iogurtes incluem probióticos adicionados. Contudo, resultados inconsistentes e limitações dos estudos deixam incerto se essas mudanças microbianas trazem benefícios à saúde oral ou intestinal das crianças.",
+          "whyItMatters": "Pais e clínicos frequentemente consideram laticínios fermentados para a saúde intestinal; esta revisão mostra que efeitos microbianos são possíveis, mas destaca lacunas nas evidências que conectem essas mudanças a melhorias de saúde claras em crianças.",
+          "takeaways": [
+            "Alguns estudos mostram que iogurte, especialmente com probióticos adicionados, pode alterar a microbiota infantil.",
+            "A pesquisa disponível é inconsistente e tem limitações metodológicas, então os impactos na saúde permanecem incertos.",
+            "São necessários estudos mais rigorosos e de maior duração antes de tirar conclusões sobre benefícios para a saúde digestiva ou oral das crianças."
+          ]
+        },
+        "hu": {
+          "title": "Rendszerszemléletű áttekintés: a joghurt változó hatásokat mutathat a gyermekek száj- és bélmikrobáin",
+          "summary": "Egy, 1–12 éveseket vizsgáló hét tanulmányt összegző rendszerszemlélet azt találta, hogy a joghurtfogyasztás megváltoztathatja a száj- és bélmikrobák közösségét, és nagyobb elmozdulásokkal járhat, ha a joghurtokhoz probiotikumokat adtak. Ugyanakkor az eredmények következetlenek, és a vizsgálatok korlátai miatt bizonytalan, hogy ezek a mikrobális változások előnyösek-e a gyermekek bél- vagy szájegészsége szempontjából.",
+          "whyItMatters": "A szülők és klinikusok gyakran mérlegelik az erjesztett tejtermékeket a bél egészségének támogatására; ez az áttekintés azt mutatja, hogy mikrobális hatások lehetségesek, de hiányosságokra világít azzal kapcsolatban, hogyan kötődnek ezek az elmozdulások egyértelmű egészségügyi javuláshoz gyerekeknél.",
+          "takeaways": [
+            "Néhány vizsgálat szerint a joghurt, különösen a hozzáadott probiotikumokat tartalmazó változat, megváltoztathatja a gyermekek mikrobiomját.",
+            "A rendelkezésre álló kutatások következetlenek és módszertanilag korlátozottak, ezért az egészségre gyakorolt hatások egyértelműen nem tisztázottak.",
+            "Szigorúbb, hosszabb távú vizsgálatok szükségesek, mielőtt következtetéseket vonnánk le a gyermekek emésztési vagy szájegészségére gyakorolt előnyökről."
+          ]
+        },
+        "ar": {
+          "title": "مراجعة منهجية تجد تأثيرات متباينة للزبادي على ميكروبات الفم والأمعاء لدى الأطفال",
+          "summary": "مراجعة منهجية لسبع دراسات شملت أطفالًا من عمر 1 إلى 12 عامًا وجدت أن استهلاك الزبادي يمكن أن يغيّر تجمعات الميكروبات الفموية والمعوية، مع تحولات أكبر عندما تحتوي الزبادي على بروبيوتيك مضاف. ومع ذلك، فإن النتائج غير متسقة وحدود الدراسات تجعل من غير الواضح ما إذا كانت هذه التغيرات الميكروبية مفيدة لصحة الفم أو الأمعاء لدى الأطفال.",
+          "whyItMatters": "غالبًا ما ينظر الآباء والأطباء إلى الألبان المخمّرة لتعزيز صحة الأمعاء؛ تُظهر هذه المراجعة أن التأثيرات الميكروبية ممكنة لكنها تُبرز ثغرات في الأدلة التي تربط تلك التحولات بتحسينات صحية واضحة لدى الأطفال.",
+          "takeaways": [
+            "تبين بعض الدراسات أن الزبادي، وخاصةً الذي يحتوي على بروبيوتيك مضاف، يمكن أن يغير ميكروبيوم الأطفال.",
+            "الأبحاث الحالية غير متسقة ومحدودة منهجيًا، لذا تظل تأثيرات الصحة غير واضحة.",
+            "هناك حاجة إلى دراسات أكثر صرامة وعلى مدى أطول قبل استخلاص استنتاجات حول الفوائد المحتملة لصحة الجهاز الهضمي أو الفم لدى الأطفال."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=not-all-yogurts-may-affect-children-s-gut-bacteria-in-the-same-wa-91f2f74632f8",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/not-all-yogurts-may-affect-children-s-gut-bacteria-in-the-same-wa-91f2f74632f8-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/not-all-yogurts-may-affect-children-s-gut-bacteria-in-the-same-wa-91f2f74632f8-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Systematic review finds varied effects of yogurt on children's oral and gut microbes.\nStory summary: A systematic review of seven studies in 1–12-year-olds found yogurt consumption can change oral and gut microbial communities, with larger shifts when yogurts include added probiotics. However, inconsistent results and study limitations leave uncertain whether those microbial changes benefit children's gut or oral health..\nCategory: Nutrition / Gut microbiome.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "sogroya-label-expands-new-diabetic-ketoacidosis-algorithm-brain-s-d77d8ddd4198",
+      "category": "Endocrinology / Diabetes care",
+      "sourceName": "medpagetoday.com",
+      "sourceUrl": "https://www.medpagetoday.com/endocrinology/generalendocrinology/124093",
+      "sourceTitle": "Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity?",
+      "publishedAt": "Tue, 01 Dec 2026 14:50:51 -0500",
+      "languages": {
+        "en": {
+          "title": "News roundup: label expansion for somapacitan, CGM effects, and other endocrinology updates",
+          "summary": "MedPage Today's roundup notes an FDA label expansion for somapacitan (Sogroya) to treat growth failure in Turner syndrome in young children, and mentions that continuous glucose monitoring modestly improved HbA1c in one context; the item is a brief digest of regulatory and research updates.",
+          "whyItMatters": "Regulatory approvals and technology evaluations can affect clinical options for endocrine conditions; the brief highlights multiple developments but does not provide full study details within the summary.",
+          "takeaways": [
+            "Somapacitan received expanded approval for growth failure linked to Turner syndrome in children 30 months and older.",
+            "Continuous glucose monitoring was reported to give modest HbA1c improvements in at least one study referenced.",
+            "The piece is a news summary; readers should consult original studies or regulatory notices for detailed evidence and guidance."
+          ]
+        },
+        "es": {
+          "title": "Resumen de noticias: ampliación de la indicación de somapacitan, efectos del monitor continuo de glucosa y otras novedades en endocrinología",
+          "summary": "El resumen de MedPage Today señala una ampliación de la etiqueta de la FDA para somapacitan (Sogroya) para tratar el fallo de crecimiento en el síndrome de Turner en niños pequeños, y menciona que el monitoreo continuo de glucosa mejoró modestamente la HbA1c en al menos un contexto; el artículo es un breve compendio de actualizaciones regulatorias y de investigación.",
+          "whyItMatters": "Las aprobaciones regulatorias y las evaluaciones tecnológicas pueden afectar las opciones clínicas para condiciones endocrinas; el resumen destaca varios desarrollos pero no ofrece los detalles completos de los estudios en el extracto.",
+          "takeaways": [
+            "Somapacitan recibió una aprobación ampliada para el fallo de crecimiento asociado al síndrome de Turner en niños de 30 meses o más.",
+            "Se informó que el monitoreo continuo de glucosa produjo mejoras modestas en la HbA1c en al menos un estudio referenciado.",
+            "La pieza es un resumen de noticias; los lectores deberían consultar los estudios originales o los avisos regulatorios para obtener evidencia y orientación detallada."
+          ]
+        },
+        "ru": {
+          "title": "Новостной дайджест: расширение показаний для сонапаситана, эффекты СГМ и другие обновления по эндокринологии",
+          "summary": "Дайджест MedPage Today отмечает расширение маркировки FDA для сонапаситана (Sogroya) для лечения недостаточности роста при синдроме Тернера у маленьких детей и упоминает, что непрерывный мониторинг глюкозы в одном контексте умеренно улучшил HbA1c; материал представляет собой краткое изложение регуляторных и исследовательских новостей.",
+          "whyItMatters": "Регуляторные одобрения и оценка технологий могут влиять на клинические варианты лечения эндокринных заболеваний; краткий обзор подчёркивает несколько разработок, но не предоставляет полных деталей исследований в самом резюме.",
+          "takeaways": [
+            "Сонапаситан получил расширенное одобрение для лечения недостаточности роста, связанной с синдромом Тернера, у детей от 30 месяцев и старше.",
+            "Сообщалось, что непрерывный мониторинг глюкозы дал умеренное улучшение HbA1c по крайней мере в одном исследовании.",
+            "Это новостной обзор; читателям следует обращаться к оригинальным исследованиям или регуляторным уведомлениям за подробной информацией и рекомендациями."
+          ]
+        },
+        "uk": {
+          "title": "Огляд новин: розширення маркування сомапацитану, впливи CGM та інші оновлення ендокринології",
+          "summary": "Зведення MedPage Today зазначає розширення маркування FDA для сомапацитану (Sogroya) для лікування затримки росту при синдромі Тернера у малих дітей, а також згадує, що безперервний моніторинг глюкози помірно покращував HbA1c в одному контексті; матеріал є коротким дайджестом регуляторних і дослідницьких новин.",
+          "whyItMatters": "Регуляторні затвердження і оцінка технологій можуть впливати на клінічні опції при ендокринних захворюваннях; коротке повідомлення висвітлює кілька розробок, але не надає повних деталей досліджень у підсумку.",
+          "takeaways": [
+            "Сомапацитан отримав розширення схвалення для затримки росту, пов’язаної із синдромом Тернера, у дітей від 30 місяців і старше.",
+            "В одному згаданому дослідженні безперервний моніторинг глюкози дав помірні покращення HbA1c.",
+            "Це короткий огляд новин; читачам слід звертатися до оригінальних досліджень або регуляторних повідомлень за детальними даними та вказівками."
+          ]
+        },
+        "fr": {
+          "title": "Tour d’horizon : extension d’indication pour somapacitan, effets du CGM et autres actualités en endocrinologie",
+          "summary": "Le résumé de MedPage Today signale une extension d’étiquette FDA pour le somapacitan (Sogroya) pour traiter le retard de croissance dans le syndrome de Turner chez les jeunes enfants, et mentionne que la surveillance glycémique continue a modestement amélioré l’HbA1c dans un contexte ; l’article est un bref condensé d’actualités réglementaires et de recherche.",
+          "whyItMatters": "Les autorisations réglementaires et l’évaluation des technologies peuvent affecter les options cliniques pour les pathologies endocriniennes ; le bref met en lumière plusieurs développements mais ne fournit pas les détails complets des études dans le résumé.",
+          "takeaways": [
+            "Le somapacitan a reçu une extension d’approbation pour le retard de croissance lié au syndrome de Turner chez les enfants de 30 mois et plus.",
+            "La surveillance continue de la glycémie a été rapportée comme apportant des améliorations modestes de l’HbA1c dans au moins une étude référencée.",
+            "Il s’agit d’un résumé d’actualités ; les lecteurs doivent consulter les études originales ou les avis réglementaires pour des preuves et des recommandations détaillées."
+          ]
+        },
+        "de": {
+          "title": "News‑Rundown: Zulassungserweiterung für Somapacitan, CGM‑Effekte und weitere Endokrinologie‑Updates",
+          "summary": "Das Kurznachrichten‑Format von MedPage Today vermerkt eine FDA‑Zulassungserweiterung für Somapacitan (Sogroya) zur Behandlung von Wachstumsstörungen bei Turner‑Syndrom bei Kleinkindern und erwähnt, dass kontinuierliche Glukosemessung in einem Kontext den HbA1c geringfügig verbesserte; der Beitrag ist eine kurze Zusammenfassung regulatorischer und Forschungs‑Updates.",
+          "whyItMatters": "Zulassungen und Bewertungen von Technologien können klinische Optionen bei endokrinen Erkrankungen beeinflussen; die Kurzmeldung hebt mehrere Entwicklungen hervor, liefert aber keine vollständigen Studiendetails in der Zusammenfassung.",
+          "takeaways": [
+            "Somapacitan erhielt eine erweiterte Zulassung für wachstumsbedingte Störungen bei Turner‑Syndrom bei Kindern ab 30 Monaten.",
+            "Kontinuierliche Glukoseüberwachung wurde in mindestens einer zitierten Studie mit moderaten HbA1c‑Verbesserungen in Verbindung gebracht.",
+            "Der Beitrag ist eine Nachrichtenübersicht; Leser sollten für detaillierte Evidenz und Leitlinien die Originalstudien oder Zulassungsmitteilungen konsultieren."
+          ]
+        },
+        "pt-br": {
+          "title": "Resumo de notícias: expansão de indicação para somapacitan, efeitos do CGM e outras atualizações em endocrinologia",
+          "summary": "O resumo do MedPage Today nota uma ampliação da rotulagem aprovada pela FDA para somapacitan (Sogroya) para tratar falha de crescimento na síndrome de Turner em crianças pequenas, e menciona que o monitoramento contínuo de glicose melhorou modestamente o HbA1c em um contexto; o item é um digesto breve de atualizações regulatórias e de pesquisa.",
+          "whyItMatters": "Aprovações regulatórias e avaliações de tecnologias podem afetar opções clínicas para condições endocrinológicas; o breve destaca múltiplos desenvolvimentos, mas não traz os detalhes completos dos estudos na síntese.",
+          "takeaways": [
+            "Somapacitan teve a aprovação ampliada para falha de crescimento associada à síndrome de Turner em crianças a partir de 30 meses.",
+            "O monitoramento contínuo de glicose foi relatado como tendo melhorias modestas no HbA1c em pelo menos um estudo referenciado.",
+            "A matéria é um resumo de notícias; os leitores devem consultar estudos originais ou comunicados regulatórios para evidências e orientações detalhadas."
+          ]
+        },
+        "hu": {
+          "title": "Hírösszefoglaló: somapacitan (Sogroya) címkebővítés, CGM hatások és egyéb endokrinológiai frissítések",
+          "summary": "A MedPage Today összefoglalója megemlíti a somapacitan (Sogroya) FDA-címkebővítését Turner-szindrómához társuló növekedési elégtelenség kezelésére kisgyermekeknél, és azt is, hogy egyes körülmények között a folyamatos vércukormonitorozás mérsékelten javította a HbA1c-t; a közlemény röviden ismerteti szabályozási és kutatási frissítéseket.",
+          "whyItMatters": "A hatósági jóváhagyások és a technológiai értékelések befolyásolhatják az endokrinológiai állapotok kezelésének lehetőségeit; a rövid összefoglaló több fejleményt említ, de nem ad részletes tanulmányi adatokat.",
+          "takeaways": [
+            "A somapacitan jóváhagyását kiterjesztették Turner-szindrómához kapcsolódó növekedési elégtelenség kezelésére 30 hónapos és idősebb gyermekeknél.",
+            "A folyamatos vércukormonitorozásról jelentették, hogy legalább egy vizsgálatban mérsékelt HbA1c-javulást eredményezett.",
+            "A darab hírösszefoglaló; a részletes bizonyítékokért és iránymutatásokért érdemes az eredeti tanulmányokat vagy hatósági közleményeket megtekinteni."
+          ]
+        },
+        "ar": {
+          "title": "موجز أخبار: توسيع التصنيف لسوماباسيتان (Sogroya)، آثار CGM، وتحديثات أخرى في الغدد الصماء",
+          "summary": "يُشير ملخّص MedPage Today إلى توسيع تصنيف إدارة الغذاء والدواء لسوماباسيتان (Sogroya) لعلاج فشل النمو المرتبط بمتلازمة تورنر لدى الأطفال الصغار، ويذكر أن المراقبة المستمرة للغلوكوز حسّنت HbA1c بشكل متواضع في سياق واحد؛ البند موجز للتحديثات التنظيمية والبحثية.",
+          "whyItMatters": "يمكن للموافقات التنظيمية وتقييمات التكنولوجيا أن تؤثر على الخيارات السريرية للحالات الهرمونية؛ يبرز الملخص عدة تطورات لكنه لا يقدم تفاصيل كاملة عن الدراسات.",
+          "takeaways": [
+            "حصل سوماباسيتان على توسيع الموافقة لعلاج فشل النمو المرتبط بمتلازمة تورنر لدى الأطفال الذين تبلغ أعمارهم 30 شهرًا فما فوق.",
+            "ذكرت المراقبة المستمرة للغلوكوز أنها أدت إلى تحسّن متواضع في HbA1c في دراسة واحدة على الأقل المشار إليها.",
+            "المادة ملخّص أخباري؛ على القرّاء الرجوع إلى الدراسات الأصلية أو الإشعارات التنظيمية للاطلاع على الأدلة التفصيلية والإرشادات."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=sogroya-label-expands-new-diabetic-ketoacidosis-algorithm-brain-s-d77d8ddd4198",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/sogroya-label-expands-new-diabetic-ketoacidosis-algorithm-brain-s-d77d8ddd4198-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/sogroya-label-expands-new-diabetic-ketoacidosis-algorithm-brain-s-d77d8ddd4198-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: News roundup: label expansion for somapacitan, CGM effects, and other endocrinology updates.\nStory summary: MedPage Today's roundup notes an FDA label expansion for somapacitan (Sogroya) to treat growth failure in Turner syndrome in young children, and mentions that continuous glucose monitoring modestly improved HbA1c in one context; the item is a brief digest of regulatory and research updates..\nCategory: Endocrinology / Diabetes care.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "women-with-high-blood-pressure-disorders-during-pregnancy-twice-a-8b3b2f367a09",
+      "category": "Cardiovascular health / Pregnancy",
+      "sourceName": "cam.ac.uk",
+      "sourceUrl": "https://www.cam.ac.uk/research/news/women-with-high-blood-pressure-disorders-during-pregnancy-twice-as-likely-to-have-heart-attack-or",
+      "sourceTitle": "Women with high blood pressure disorders during pregnancy twice as likely to have heart attack or stroke in later life",
+      "publishedAt": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "languages": {
+        "en": {
+          "title": "Pregnancy hypertensive disorders linked to doubled later risk of heart attack or stroke",
+          "summary": "Summary of findings published in PLOS Medicine showing women who experienced hypertensive disorders in pregnancy (including pre-eclampsia and gestational hypertension) had about twice the likelihood of later heart attack or stroke; risk varied across ethnic groups with higher impacts reported among South Asian and Black African/Caribbean women.",
+          "whyItMatters": "Identifying pregnancy as a marker for future cardiovascular risk could inform long-term monitoring and prevention strategies, especially for groups with higher observed risk, but the report describes associations rather than direct causation.",
+          "takeaways": [
+            "Hypertensive disorders in pregnancy were associated with roughly doubled risk of later heart attack or stroke in this analysis.",
+            "Risks were reported across all ethnic groups but appeared greater in some (South Asian and Black African/Caribbean) according to the article.",
+            "These findings are observational and suggest pregnancy history may help flag higher cardiovascular risk for follow-up."
+          ]
+        },
+        "es": {
+          "title": "Trastornos hipertensivos del embarazo vinculados a un riesgo duplicado de infarto o ictus más adelante",
+          "summary": "Resumen de hallazgos publicados en PLOS Medicine que muestran que las mujeres que experimentaron trastornos hipertensivos durante el embarazo (incluyendo preeclampsia e hipertensión gestacional) tuvieron aproximadamente el doble de probabilidad de sufrir un infarto o un ictus en etapas posteriores; el riesgo varió entre grupos étnicos, con impactos mayores reportados entre mujeres del sur de Asia y de origen africano/caribeño.",
+          "whyItMatters": "Identificar el embarazo como un marcador de riesgo cardiovascular futuro podría orientar el seguimiento y estrategias de prevención a largo plazo, especialmente para grupos con mayor riesgo observado; el informe describe asociaciones y no causalidad directa.",
+          "takeaways": [
+            "Los trastornos hipertensivos en el embarazo se asociaron con aproximadamente el doble de riesgo de infarto o ictus en análisis mencionados.",
+            "Los riesgos se informaron en todos los grupos étnicos, pero parecían mayores en algunos (surasiáticos y mujeres de origen africano/caribeño) según el artículo.",
+            "Estos hallazgos son observacionales y sugieren que el historial de embarazo puede ayudar a identificar mayor riesgo cardiovascular para seguimiento."
+          ]
+        },
+        "ru": {
+          "title": "Гипертензивные расстройства беременности связаны с удвоенным риском сердечного приступа или инсульта в дальнейшем",
+          "summary": "Краткое изложение результатов, опубликованных в PLOS Medicine: у женщин, перенесших гипертензивные расстройства беременности (включая преэклампсию и гестационную гипертензию), вероятность позднего инфаркта или инсульта была примерно вдвое выше; риск варьировал между этническими группами, при этом в статье сообщалось о более выраженных эффектах среди женщин из Южной Азии и афро/карибского происхождения.",
+          "whyItMatters": "Распознавание беременности как маркера будущего сердечно-сосудистого риска может помочь в долгосрочном мониторинге и профилактике, особенно для групп с более высоким наблюдаемым риском, но отчет описывает ассоциации, а не прямую причинно-следственную связь.",
+          "takeaways": [
+            "Гипертензивные расстройства беременности были связаны с примерно удвоенным риском последующего инфаркта или инсульта в этом анализе.",
+            "Риски сообщались для всех этнических групп, но, по данным статьи, казались выше в некоторых (южноазиатские и женщины африканского/карибского происхождения).",
+            "Эти результаты наблюдательные и указывают на то, что история беременности может помочь выявлять повышенный сердечно-сосудистый риск для дальнейшего наблюдения."
+          ]
+        },
+        "uk": {
+          "title": "Гіпертензивні розлади під час вагітності пов’язані з подвоєним ризиком інфаркту чи інсульту пізніше",
+          "summary": "Підсумок результатів, опублікованих у PLOS Medicine, показує, що жінки, які мали гіпертензивні розлади під час вагітності (включно з прееклампсією та гестаційною гіпертензією), мали приблизно вдвічі вищу ймовірність пізнішого інфаркту чи інсульту; ризик відрізнявся за етнічними групами, при цьому в статті повідомляють про більший вплив серед жінок з Південної Азії та чорноафриканського/карибського походження.",
+          "whyItMatters": "Визначення вагітності як маркера майбутнього серцево-судинного ризику може допомогти в довгостроковому нагляді та стратегіях профілактики, особливо для груп з вищим спостережуваним ризиком, але звіт описує асоціації, а не пряму причинно-наслідкову зв’язок.",
+          "takeaways": [
+            "У цьому аналізі гіпертензивні розлади під час вагітності були пов’язані з приблизно подвоєним ризиком пізнішого інфаркту чи інсульту.",
+            "Ризики повідомлялися для всіх етнічних груп, але, за статтею, здавалися вищими в деяких (південноазійські та чорноафриканські/карибські жінки).",
+            "Ці висновки є обсерваційними і свідчать, що історія вагітності може допомогти виявити підвищений серцево-судинний ризик для подальшого спостереження."
+          ]
+        },
+        "fr": {
+          "title": "Les troubles hypertensifs de la grossesse associés à un doublement du risque ultérieur d’infarctus ou d’AVC",
+          "summary": "Résumé des résultats publiés dans PLOS Medicine montrant que les femmes ayant présenté des troubles hypertensifs pendant la grossesse (dont la pré‑éclampsie et l’hypertension gestationnelle) avaient environ deux fois plus de chances de subir ultérieurement un infarctus ou un AVC ; le risque variait selon les groupes ethniques, avec des effets plus élevés rapportés chez les femmes d’origine sud-asiatique et afro‑caribéenne.",
+          "whyItMatters": "Identifier la grossesse comme marqueur d’un risque cardiovasculaire futur pourrait informer le suivi à long terme et les stratégies de prévention, en particulier pour les groupes à risque plus élevé observé, mais le rapport décrit des associations et non une causalité directe.",
+          "takeaways": [
+            "Les troubles hypertensifs de la grossesse ont été associés, dans cette analyse, à un risque quasiment doublé d’infarctus ou d’AVC ultérieurs.",
+            "Les risques ont été rapportés dans tous les groupes ethniques, mais semblaient plus élevés dans certains (sud‑asiatiques et femmes afro‑caribéennes) selon l’article.",
+            "Ces résultats sont observationnels et suggèrent que les antécédents de grossesse peuvent aider à repérer un risque cardiovasculaire accru pour un suivi ultérieur."
+          ]
+        },
+        "de": {
+          "title": "Hypertensive Schwangerschaftserkrankungen mit verdoppeltem späteren Risiko für Herzinfarkt oder Schlaganfall in Verbindung gebracht",
+          "summary": "Zusammenfassung von Ergebnissen, die in PLOS Medicine veröffentlicht wurden: Frauen, die hypertensive Störungen in der Schwangerschaft (einschließlich Präeklampsie und Gestationshypertonie) hatten, wiesen etwa eine doppelt so hohe Wahrscheinlichkeit für spätere Herzinfarkte oder Schlaganfälle auf; das Risiko variierte zwischen ethnischen Gruppen und war in der Studie bei südasiatischen sowie schwarzafrikanischen/-karibischen Frauen höher.",
+          "whyItMatters": "Die Identifizierung von Komplikationen während der Schwangerschaft als Marker für zukünftiges kardiovaskuläres Risiko könnte langfristige Überwachungs- und Präventionsstrategien informieren, besonders für Gruppen mit beobachtetem erhöhten Risiko; der Bericht beschreibt jedoch Assoziationen und keine direkte Kausalität.",
+          "takeaways": [
+            "Hypertensive Störungen in der Schwangerschaft wurden in dieser Analyse mit einem etwa verdoppelten Risiko für späteren Herzinfarkt oder Schlaganfall assoziiert.",
+            "Die Risiken wurden in allen ethnischen Gruppen berichtet, schienen aber in einigen (südasiatisch und schwarzafrikanisch/-karibisch) größer zu sein.",
+            "Diese Befunde sind beobachtend und deuten darauf hin, dass Schwangerschaftsanamnese helfen kann, ein erhöhtes kardiovaskuläres Risiko zu erkennen und nachzuverfolgen."
+          ]
+        },
+        "pt-br": {
+          "title": "Distúrbios hipertensivos na gravidez ligados à duplicação do risco posterior de infarto ou AVC",
+          "summary": "Resumo de achados publicados na PLOS Medicine mostrando que mulheres que tiveram distúrbios hipertensivos na gravidez (incluindo pré‑eclâmpsia e hipertensão gestacional) apresentaram aproximadamente o dobro de probabilidade de ter infarto ou AVC mais tarde; o risco variou entre grupos étnicos, com impactos maiores relatados entre mulheres do Sul da Ásia e de origem africana/caribenha negra.",
+          "whyItMatters": "Identificar complicações na gravidez como marcador de risco cardiovascular futuro pode orientar monitoramento e estratégias de prevenção a longo prazo, especialmente para grupos com risco mais elevado observado, mas o relatório descreve associações e não causalidade direta.",
+          "takeaways": [
+            "Distúrbios hipertensivos na gravidez foram associados a aproximadamente o dobro do risco de infarto ou AVC posteriormente, segundo esta análise.",
+            "Os riscos foram relatados em todos os grupos étnicos, mas pareceram maiores em alguns (sul-asiáticos e mulheres afrodescendentes/ caribenhas) conforme o artigo.",
+            "Esses achados são observacionais e sugerem que o histórico gestacional pode ajudar a identificar maior risco cardiovascular para acompanhamento."
+          ]
+        },
+        "hu": {
+          "title": "Terhességi hipertóniás rendellenességek kétszeres későbbi szívroham- vagy stroke-kockázattal társulnak",
+          "summary": "A PLOS Medicine-ben közölt eredmények összefoglalója szerint azoknál a nőknél, akik terhességi hipertóniás rendellenességet (beleértve a preeclampsiát és a gesztációs hipertóniát) tapasztaltak, körülbelül kétszer nagyobb valószínűséggel fordult elő később szívroham vagy stroke; a kockázat etnikai csoportok szerint változott, és a cikk szerint nagyobb hatásokról számoltak be dél-ázsiai és fekete afrikai/karibi nők esetében.",
+          "whyItMatters": "A terhesség mint a későbbi kardiovaszkuláris kockázat jelzőjének azonosítása hozzájárulhat a hosszú távú monitorozás és megelőzés célzottabb tervezéséhez, különösen a nagyobb kockázatot mutató csoportoknál, de a jelentés összefüggésekről számol be, nem közvetlen okozatról.",
+          "takeaways": [
+            "A terhességi hipertóniás rendellenességek a vizsgálatban nagyjából kétszeres későbbi szívroham- vagy stroke-kockázattal társultak.",
+            "A kockázatot minden etnikai csoportban jelentették, de néhány csoportnál (dél-ázsiai és fekete afrikai/karibi) nagyobbnak tűnt a hatás a cikk szerint.",
+            "Ezek megfigyeléses eredmények, és arra utalnak, hogy a terhességi anamnézis segíthet azonosítani a magasabb kardiovaszkuláris kockázatot további követés céljából."
+          ]
+        },
+        "ar": {
+          "title": "اضطرابات ارتفاع ضغط الدم أثناء الحمل مرتبطة بضعف خطر الاصابة بالنوبات القلبية أو السكتة لاحقًا",
+          "summary": "ملخّص لنتائج نُشرت في PLOS Medicine يُظهر أن النساء اللاتي عانين من اضطرابات ارتفاع ضغط الدم خلال الحمل (بما في ذلك الإكلامبسية وارتفاع ضغط الدم الحملي) كان لديهن احتمال يقارب الضعف للإصابة لاحقًا بنوبة قلبية أو سكتة دماغية؛ وتباين الخطر بين المجموعات العرقية مع تقارير عن تأثيرات أعلى بين النساء من جنوب آسيا ومن أصول أفريقية/كاريبية سوداء.",
+          "whyItMatters": "يمكن أن تساعد معرفة أن الحمل قد يكون علامة على خطر قلبي وعائي مستقبلي في توجيه المراقبة والوقاية على المدى الطويل، خاصة للمجموعات التي لوحظت فيها مخاطر أعلى، لكن التقرير يصف ارتباطات وليس سببًا مباشرًا.",
+          "takeaways": [
+            "ارتبطت اضطرابات ضغط الدم أثناء الحمل في هذا التحليل بخطر يقارب الضعف للإصابة بنوبة قلبية أو سكتة لاحقًا.",
+            "تم الإبلاغ عن المخاطر عبر جميع المجموعات العرقية لكنها بدت أكبر في بعض المجموعات (جنوب آسيا والسود من أصول أفريقية/كاريبية) بحسب المقال.",
+            "هذه نتائج رصدية وتشير إلى أن تاريخ الحمل قد يساعد في تحديد الأشخاص ذوي المخاطر القلبية الوعائية الأعلى لمتابعة لاحقة."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=women-with-high-blood-pressure-disorders-during-pregnancy-twice-a-8b3b2f367a09",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/women-with-high-blood-pressure-disorders-during-pregnancy-twice-a-8b3b2f367a09-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/women-with-high-blood-pressure-disorders-during-pregnancy-twice-a-8b3b2f367a09-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Pregnancy hypertensive disorders linked to doubled later risk of heart attack or stroke.\nStory summary: Summary of findings published in PLOS Medicine showing women who experienced hypertensive disorders in pregnancy (including pre-eclampsia and gestational hypertension) had about twice the likelihood of later heart attack or stroke; risk varied across ethnic groups with higher impacts reported among South Asian and Black African/Caribbean women..\nCategory: Cardiovascular health / Pregnancy.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "free-floating-dna-drives-treatment-resistance-in-brain-cancer-db227baa9b84",
+      "category": "Neuroscience / Cancer genetics",
+      "sourceName": "neurosciencenews.com",
+      "sourceUrl": "https://neurosciencenews.com/her2-brain-cancer-genetics-32451/",
+      "sourceTitle": "Free-Floating DNA Drives Treatment Resistance in Brain Cancer",
+      "publishedAt": "Tue, 01 Dec 2026 16:51:10 +0000",
+      "languages": {
+        "en": {
+          "title": "Extrachromosomal HER2 DNA linked to worse outcomes in HER2-positive brain metastases",
+          "summary": "Researchers reported that extra copies of the HER2 gene located on circular extrachromosomal DNA, rather than integrated into chromosomes, were associated with much shorter median survival in patients with HER2-positive brain metastases—suggesting a genomic configuration that may influence treatment response.",
+          "whyItMatters": "Understanding genomic mechanisms of therapy resistance could guide biomarker development and treatment strategies for brain metastases; the finding highlights a specific genetic form linked to poorer outcomes but does not itself define a new therapy.",
+          "takeaways": [
+            "Study links extrachromosomal (circular) HER2 amplification to markedly shorter median survival in affected patients.",
+            "This is an observational genomic finding that may help explain varied responses to targeted HER2 therapies.",
+            "Further research is needed before this insight can be translated into clinical testing or changes in care."
+          ]
+        },
+        "es": {
+          "title": "ADN HER2 extracromosómico vinculado a peores resultados en metástasis cerebrales HER2-positivas",
+          "summary": "Investigadores informaron que copias adicionales del gen HER2 ubicadas en ADN extracromosómico circular, en lugar de integradas en cromosomas, se asociaron con una mediana de supervivencia mucho más corta en pacientes con metástasis cerebrales HER2-positivas, lo que sugiere una configuración genómica que podría influir en la respuesta al tratamiento.",
+          "whyItMatters": "Comprender mecanismos genómicos de resistencia a la terapia podría orientar el desarrollo de biomarcadores y estrategias de tratamiento para metástasis cerebrales; el hallazgo destaca una forma genética específica vinculada a peores resultados pero no define por sí mismo una nueva terapia.",
+          "takeaways": [
+            "El estudio asocia la amplificación de HER2 en forma extracromosómica (circular) con una mediana de supervivencia marcadamente más corta en pacientes afectados.",
+            "Se trata de un hallazgo genómico observacional que puede ayudar a explicar respuestas variables a terapias dirigidas contra HER2.",
+            "Se necesita más investigación antes de que este conocimiento pueda traducirse en pruebas clínicas o cambios en la atención."
+          ]
+        },
+        "ru": {
+          "title": "Внекромосомная ДНК HER2 связана с худшими исходами при HER2-положительных метастазах в мозг",
+          "summary": "Исследователи сообщили, что дополнительные копии гена HER2, находящиеся на круговой внекромосомной ДНК, а не интегрированные в хромосомы, ассоциировались с гораздо меньшей медианой выживаемости у пациентов с HER2-положительными метастазами в мозг — что может указывать на геномную конфигурацию, влияющую на ответ на лечение.",
+          "whyItMatters": "Понимание геномных механизмов терапии-резистентности может способствовать разработке биомаркеров и стратегий лечения метастазов в мозг; это наблюдение подчеркивает конкретную генетическую форму, связанную с худшими исходами, но само по себе не определяет новую терапию.",
+          "takeaways": [
+            "Исследование связывает внекромосомную (круговую) амплификацию HER2 с заметно меньшей медианой выживаемости у пораженных пациентов.",
+            "Это наблюдательное геномное наблюдение, которое может помочь объяснить различную реакцию на таргетную терапию HER2.",
+            "Необходимы дальнейшие исследования, прежде чем это открытие можно будет применить в клиническом тестировании или изменить подход к лечению."
+          ]
+        },
+        "uk": {
+          "title": "Екстрахромосомна HER2-ДНК пов’язана з гіршими наслідками при HER2‑позитивних метастазах у мозку",
+          "summary": "Дослідники повідомили, що додаткові копії гена HER2, розташовані на круговій екстрахромосомній ДНК замість інтеграції в хромосоми, були пов’язані з набагато коротшою медіаною виживаністю пацієнтів з HER2‑позитивними метастазами в мозку — що вказує на геномну конфігурацію, яка може впливати на відповідь на лікування.",
+          "whyItMatters": "Розуміння геномних механізмів резистентності до терапії може допомогти в розробці біомаркерів і стратегій лікування метастазів мозку; це відкриття підкреслює конкретну форму генетичної організації, пов’язану з гіршими результатами, але саме по собі не визначає нову терапію.",
+          "takeaways": [
+            "Дослідження пов’язує екстрахромосомну (кругову) ампліфікацію HER2 з помітно коротшою медіаною виживаності у відповідних пацієнтів.",
+            "Це обсерваційне геномне спостереження, яке може допомогти пояснити різну відповідь на таргетні HER2‑терапії.",
+            "Потрібні додаткові дослідження, перш ніж цей висновок можна буде перекласти у клінічне тестування або зміну лікування."
+          ]
+        },
+        "fr": {
+          "title": "ADN HER2 extrachromosomique lié à de moins bons résultats dans les métastases cérébrales HER2‑positives",
+          "summary": "Des chercheurs ont rapporté que des copies supplémentaires du gène HER2 situées sur de l’ADN extrachromosomique circulaire, plutôt qu’intégrées dans les chromosomes, étaient associées à une médiane de survie beaucoup plus courte chez des patients atteints de métastases cérébrales HER2‑positives — suggérant une configuration génomique pouvant influencer la réponse au traitement.",
+          "whyItMatters": "Comprendre les mécanismes génomiques de résistance aux traitements pourrait orienter le développement de biomarqueurs et de stratégies thérapeutiques pour les métastases cérébrales ; la découverte met en évidence une forme génétique spécifique liée à de moins bons résultats mais ne définit pas à elle seule une nouvelle thérapie.",
+          "takeaways": [
+            "L’étude associe l’amplification HER2 extrachromosomique (circulaire) à une médiane de survie sensiblement plus courte chez les patients concernés.",
+            "Il s’agit d’une observation génomique observationnelle qui peut aider à expliquer la variabilité des réponses aux thérapies ciblant HER2.",
+            "Des recherches supplémentaires sont nécessaires avant de traduire cette connaissance en tests cliniques ou modifications de prise en charge."
+          ]
+        },
+        "de": {
+          "title": "Extrachromosomale HER2-DNA mit schlechteren Ergebnissen bei HER2-positiven Hirnmetastasen assoziiert",
+          "summary": "Forscher berichteten, dass zusätzliche Kopien des HER2-Gens, die auf zirkulärer, extrachromosomaler DNA liegen statt in Chromosomen integriert zu sein, mit deutlich kürzerem medianem Überleben bei Patienten mit HER2-positiven Hirnmetastasen verbunden waren — was auf eine genomische Konfiguration hindeutet, die die Therapieantwort beeinflussen könnte.",
+          "whyItMatters": "Das Verständnis genomischer Mechanismen von Therapieresistenz könnte die Entwicklung von Biomarkern und Behandlungsstrategien für Hirnmetastasen leiten; der Befund hebt eine spezifische genetische Form hervor, die mit schlechteren Ergebnissen verknüpft ist, definiert aber keine neue Therapie.",
+          "takeaways": [
+            "Die Studie verbindet extrachromosomale (zirkuläre) HER2-Amplifikation mit deutlich kürzerem medianem Überleben bei betroffenen Patienten.",
+            "Es handelt sich um einen beobachtenden genomischen Befund, der helfen kann, unterschiedliche Reaktionen auf gezielte HER2-Therapien zu erklären.",
+            "Weitere Forschung ist nötig, bevor diese Einsicht in klinische Tests oder Behandlungsänderungen umgesetzt werden kann."
+          ]
+        },
+        "pt-br": {
+          "title": "DNA HER2 extracromossômica associada a piores desfechos em metástases cerebrais HER2‑positivas",
+          "summary": "Pesquisadores relataram que cópias extras do gene HER2 localizadas em DNA extracromossômico circular, em vez de integradas aos cromossomos, estavam associadas a sobrevida mediana muito mais curta em pacientes com metástases cerebrais HER2‑positivas — sugerindo uma configuração genômica que pode influenciar a resposta ao tratamento.",
+          "whyItMatters": "Compreender mecanismos genômicos de resistência a terapias pode orientar o desenvolvimento de biomarcadores e estratégias de tratamento para metástases cerebrais; a descoberta destaca uma forma genética específica ligada a piores desfechos, mas não define por si só uma nova terapia.",
+          "takeaways": [
+            "O estudo associa amplificação HER2 extracromossômica (circular) a sobrevida mediana marcadamente mais curta em pacientes afetados.",
+            "Trata‑se de um achado genômico observacional que pode ajudar a explicar respostas variadas às terapias direcionadas ao HER2.",
+            "São necessárias mais pesquisas antes que essa informação possa ser traduzida em testes clínicos ou mudanças no cuidado."
+          ]
+        },
+        "hu": {
+          "title": "Kromoszómán kívüli HER2-DNS összefüggése rosszabb kimenetelekkel HER2-pozitív agyi áttétekben",
+          "summary": "A kutatók arról számoltak be, hogy a HER2 gén extra példányai, amelyek körkörös, kromoszómán kívüli DNS-formában találhatók, nem pedig a kromoszómákba integrálva, összefüggtek lényegesen rövidebb medián túléléssel HER2-pozitív agyi áttétekkel élő betegeknél — ez egy olyan genomikus konfigurációra utal, amely befolyásolhatja a kezelési választ.",
+          "whyItMatters": "A terápiás rezisztencia genomikus mechanizmusainak megértése segíthet biomarkerek és kezelési stratégiák kidolgozásában agyi áttétek esetén; a megállapítás egy specifikus genetikai formát emel ki, amely rosszabb kimenetellel társult, de önmagában nem határoz meg új terápiát.",
+          "takeaways": [
+            "A tanulmány a kromoszómán kívüli (körkörös) HER2-amplifikációt lényegesen rövidebb medián túléléssel hozta összefüggésbe az érintett betegeknél.",
+            "Ez megfigyeléses genomikus eredmény, amely segíthet megmagyarázni a célzott HER2-terápiákra adott különböző reakciókat.",
+            "További kutatás szükséges, mielőtt ez az eredmény klinikai teszteléshez vagy ellátásbeli változtatásokhoz vezetne."
+          ]
+        },
+        "ar": {
+          "title": "الحمض النووي HER2 خارج الكروموسومات مرتبط بنتائج أسوأ في نقائل المخ الإيجابية لـ HER2",
+          "summary": "أفاد الباحثون أن نسخًا إضافية من جين HER2 الموجودة على حمض نووي دائري خارج الكروموسومات، بدلاً من أن تكون مدمجة في الكروموسومات، ارتبطت ببقاء وسطي أقصر بكثير لدى مرضى لديهم نقائل مخية إيجابية لـ HER2 — ما يشير إلى تكوين جيني قد يؤثر على استجابة العلاج.",
+          "whyItMatters": "فهم آليات المقاومة العلاجية على مستوى الجينوم قد يوجّه تطوير العلامات الحيوية واستراتيجيات العلاج لنقائل المخ؛ تُبرز النتيجة شكلًا جينيًا محددًا مرتبطًا بكائنات نتائج أسوأ لكنها لا تحدد علاجًا جديدًا بحد ذاتها.",
+          "takeaways": [
+            "ربطت الدراسة تضخيم HER2 خارج الكروموسومات (دائري) ببقاء وسطي أقصر بشكل ملحوظ لدى المرضى المتأثرين.",
+            "هذه نتيجة جينية رصدية قد تساهم في تفسير الاستجابات المختلفة للعلاجات المستهدفة ضد HER2.",
+            "هناك حاجة إلى مزيد من الأبحاث قبل تحويل هذا الاكتشاف إلى اختبارات سريرية أو تغييرات في الرعاية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=free-floating-dna-drives-treatment-resistance-in-brain-cancer-db227baa9b84",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/free-floating-dna-drives-treatment-resistance-in-brain-cancer-db227baa9b84-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/free-floating-dna-drives-treatment-resistance-in-brain-cancer-db227baa9b84-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Extrachromosomal HER2 DNA linked to worse outcomes in HER2-positive brain metastases.\nStory summary: Researchers reported that extra copies of the HER2 gene located on circular extrachromosomal DNA, rather than integrated into chromosomes, were associated with much shorter median survival in patients with HER2-positive brain metastases—suggesting a genomic configuration that may influence treatment response..\nCategory: Neuroscience / Cancer genetics.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "a-newfound-compound-may-slow-the-rampage-of-a-brain-eating-amoeba-8ff97a5d1cac",
+      "category": "Infectious disease / Drug discovery",
+      "sourceName": "sciencenews.org",
+      "sourceUrl": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+      "sourceTitle": "A newfound compound may slow the rampage of a brain-eating amoeba",
+      "publishedAt": "Tue, 01 Dec 2026 16:00:00 +0000",
+      "languages": {
+        "en": {
+          "title": "Deep-sea bacterial compound inhibits brain-eating amoeba in cell experiments",
+          "summary": "Researchers identified a compound from deep-sea bacteria that inhibited growth of a brain-invading amoeba in laboratory cell experiments, raising the possibility of a new lead for treating this rare, often fatal infection.",
+          "whyItMatters": "Given the high mortality and limited treatments for certain amoebic brain infections, new laboratory leads are important; however, effects shown in cell-based tests are an early step and require animal studies and clinical development before any therapeutic use can be claimed.",
+          "takeaways": [
+            "A marine-derived bacterial compound showed inhibitory activity against the amoeba in cell assays.",
+            "Results are preclinical and do not yet demonstrate safety or effectiveness in animals or people.",
+            "Further work is needed to validate the compound, understand its mechanism, and test in vivo."
+          ]
+        },
+        "es": {
+          "title": "Compuesto bacteriano de aguas profundas inhibe a ameba invasora del cerebro en experimentos celulares",
+          "summary": "Investigadores identificaron un compuesto de bacterias de aguas profundas que inhibió el crecimiento de una ameba que invade el cerebro en experimentos con células de laboratorio, lo que plantea la posibilidad de una nueva pista para tratar esta infección rara y a menudo mortal.",
+          "whyItMatters": "Dada la alta mortalidad y las opciones terapéuticas limitadas para ciertas infecciones amebianas cerebrales, los nuevos descubrimientos en laboratorio son importantes; sin embargo, los efectos observados en pruebas celulares son un paso inicial y requieren estudios en animales y desarrollo clínico antes de que pueda afirmarse un uso terapéutico.",
+          "takeaways": [
+            "Un compuesto derivado de bacterias marinas mostró actividad inhibidora contra la ameba en ensayos celulares.",
+            "Los resultados son preclínicos y aún no demuestran seguridad ni eficacia en animales o humanos.",
+            "Se necesita trabajo adicional para validar el compuesto, entender su mecanismo y probarlo in vivo."
+          ]
+        },
+        "ru": {
+          "title": "Соединение из глубоководных бактерий подавляет амебу, поражающую мозг, в клеточных экспериментах",
+          "summary": "Исследователи выявили соединение из глубоководных бактерий, которое в лабораторных клеточных экспериментах ингибировало рост амебы, проникающей в мозг, что открывает возможное направление для разработки лечения этой редкой и часто смертельной инфекции.",
+          "whyItMatters": "Учитывая высокую смертность и ограниченные терапевтические варианты при некоторых амебных инфекциях мозга, новые лабораторные находки важны; однако эффекты, показанные в клеточных тестах, — это ранний этап, требующий исследований на животных и клинической разработки перед любыми терапевтическими заявлениями.",
+          "takeaways": [
+            "Соединение морского происхождения проявило ингибирующую активность против амебы в клеточных анализах.",
+            "Результаты являются доклиническими и пока не демонстрируют безопасность или эффективность у животных или людей.",
+            "Необходимо дальнейшее исследование для валидации соединения, понимания его механизма и тестирования in vivo."
+          ]
+        },
+        "uk": {
+          "title": "Сполука з глибоководних бактерій інгібує амебу, що вражає мозок, у клітинних експериментах",
+          "summary": "Дослідники виявили сполуку з бактерій глибоких вод, яка пригнічувала ріст амеби, що вторгається в мозок, у лабораторних клітинних експериментах, відкриваючи можливий початковий напрямок для лікування цієї рідкісної й часто фатальної інфекції.",
+          "whyItMatters": "За високої смертності й обмежених варіантів лікування деяких амебних інфекцій мозку, нові лабораторні знахідки важливі; але ефекти, показані в клітинних тестах, є раннім кроком і потребують досліджень на тваринах та клінічного розвитку, перш ніж можна буде говорити про лікувальне застосування.",
+          "takeaways": [
+            "Сполука морського походження від бактерій показала інгібуючу дію проти амеби в клітинних тестах.",
+            "Результати є доклінічними і не підтверджують безпечності або ефективності в тварин чи людей.",
+            "Потрібні додаткові роботи для валідації сполуки, з’ясування механізму дії та тестування in vivo."
+          ]
+        },
+        "fr": {
+          "title": "Un composé issu de bactéries profondes inhibe l’amibe « mangeuse de cerveau » en essais cellulaires",
+          "summary": "Des chercheurs ont identifié un composé provenant de bactéries des grands fonds qui inhibait la croissance d’une amibe envahissant le cerveau dans des expériences cellulaires en laboratoire, soulevant la possibilité d’un nouveau candidat pour traiter cette infection rare et souvent mortelle.",
+          "whyItMatters": "Compte tenu de la forte mortalité et des traitements limités pour certaines infections amibiennes cérébrales, de nouvelles pistes en laboratoire sont importantes ; cependant, les effets démontrés sur cellules sont une étape précoce nécessitant des études animales et un développement clinique avant toute utilisation thérapeutique.",
+          "takeaways": [
+            "Un composé bactérien d’origine marine a montré une activité inhibitrice contre l’amibe dans des tests cellulaires.",
+            "Les résultats sont précliniques et ne démontrent pas encore la sécurité ou l’efficacité chez les animaux ou les humains.",
+            "Des travaux supplémentaires sont nécessaires pour valider le composé, comprendre son mécanisme et le tester in vivo."
+          ]
+        },
+        "de": {
+          "title": "Tiefseebakterien‑Verbindung hemmt hirninvadierende Amöbe in Zellversuchen",
+          "summary": "Forscher identifizierten eine Verbindung aus Tiefseebakterien, die das Wachstum einer das Gehirn befälligen Amöbe in Laborzellversuchen hemmte und damit eine potenzielle neue Leitstruktur für die Behandlung dieser seltenen, oft tödlichen Infektion aufzeigt.",
+          "whyItMatters": "Angesichts der hohen Sterblichkeit und der begrenzten Behandlungsmöglichkeiten für bestimmte amöbenbedingte Hirninfektionen sind neue laborbasierte Ansätze wichtig; Effekte in zellbasierten Tests sind jedoch ein früher Schritt und erfordern Tierversuche und klinische Entwicklung, bevor therapeutische Anwendungen beansprucht werden können.",
+          "takeaways": [
+            "Eine aus Meerbakterien gewonnene Verbindung zeigte in Zellassays hemmende Aktivität gegen die Amöbe.",
+            "Die Ergebnisse sind präklinisch und weisen noch nicht auf Sicherheit oder Wirksamkeit in Tieren oder Menschen hin.",
+            "Weitere Arbeiten sind nötig, um die Verbindung zu validieren, ihren Wirkmechanismus zu verstehen und in vivo zu testen."
+          ]
+        },
+        "pt-br": {
+          "title": "Composto de bactéria do fundo do mar inibe ameba que invade o cérebro em experimentos celulares",
+          "summary": "Pesquisadores identificaram um composto de bactérias profundas que inibiu o crescimento de uma ameba que invade o cérebro em experimentos com células em laboratório, abrindo a possibilidade de um novo candidato para o tratamento dessa infecção rara e frequentemente fatal.",
+          "whyItMatters": "Dada a alta mortalidade e as opções limitadas de tratamento para certas infecções amebianas cerebrais, novos achados em laboratório são importantes; entretanto, efeitos demonstrados em testes celulares são um passo inicial e exigem estudos em animais e desenvolvimento clínico antes que qualquer uso terapêutico possa ser alegado.",
+          "takeaways": [
+            "Um composto derivado de bactéria marinha mostrou atividade inibitória contra a ameba em ensaios celulares.",
+            "Os resultados são pré-clínicos e ainda não demonstram segurança ou eficácia em animais ou pessoas.",
+            "Mais trabalho é necessário para validar o composto, entender seu mecanismo e testá‑lo in vivo."
+          ]
+        },
+        "hu": {
+          "title": "Mélytengeri baktériumból származó vegyület gátolta az agyfaló amőbát sejttenyészetekben",
+          "summary": "A kutatók egy mélytengeri baktériumból származó vegyületet azonosítottak, amely laboratóriumi sejtes kísérletekben gátolta egy agyat megfertőző amőba növekedését, felvetve egy lehetséges új jelöltet ennek a ritka, gyakran halálos fertőzésnek a kezeléséhez.",
+          "whyItMatters": "Tekintettel ezeknek az amőbás agyfertőzéseknek a magas halálozására és a korlátozott kezelési lehetőségekre, új laboratóriumi eredmények fontosak; ugyanakkor a sejtes tesztekben mutatott hatás kezdeti lépés, és állatkísérleteket, majd klinikai fejlesztést igényel, mielőtt bármilyen terápiás alkalmazás kijelenthető lenne.",
+          "takeaways": [
+            "Egy tengeri eredetű baktériumból származó vegyület gátló aktivitást mutatott az amőbával szemben sejtes vizsgálatokban.",
+            "Az eredmények preklinikaiak, és még nem igazolják a vegyület biztonságosságát vagy hatékonyságát állatokban vagy emberekben.",
+            "További munka szükséges a vegyület érvényesítéséhez, a hatásmechanizmus megértéséhez és az in vivo teszteléshez."
+          ]
+        },
+        "ar": {
+          "title": "مركب من بكتيريا عميقة البحر يثبط الأمِيبَة الآكلة للمخ في تجارب خلوية",
+          "summary": "حدّد الباحثون مركبًا من بكتيريا عميقة البحر أظهر قدرته على تثبيط نمو أمِيبَة تغزو المخ في تجارب خلوية مخبرية، مما يفتح احتمال وجود طليعة جديدة لعلاج هذا الالتهاب النادر والقاتل في كثير من الأحيان.",
+          "whyItMatters": "نظرًا للوفيات العالية ونقص العلاجات المتاحة لبعض العدوى الأمِيبية الدماغية، فإن الاكتشافات المخبرية الجديدة مهمة؛ ومع ذلك، فإن التأثيرات الموصوفة في اختبارات الخلايا خطوة مبكرة وتحتاج إلى دراسات حيوانية وتطوير سريري قبل أي ادعاء علاجي.",
+          "takeaways": [
+            "أظهر مركب مستخرجًا من بكتيريا بحرية قدرة مثبطة ضد الأمِيبَة في اختبارات خلوية.",
+            "النتائج ما زالت ما قبل سريرية ولا تثبت سلامة أو فعالية المركب في الحيوانات أو البشر.",
+            "هناك حاجة إلى مزيد من العمل للتحقق من المركب وفهم آلية عمله واختباره داخل الكائن الحي."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=a-newfound-compound-may-slow-the-rampage-of-a-brain-eating-amoeba-8ff97a5d1cac",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/a-newfound-compound-may-slow-the-rampage-of-a-brain-eating-amoeba-8ff97a5d1cac-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/a-newfound-compound-may-slow-the-rampage-of-a-brain-eating-amoeba-8ff97a5d1cac-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Deep-sea bacterial compound inhibits brain-eating amoeba in cell experiments.\nStory summary: Researchers identified a compound from deep-sea bacteria that inhibited growth of a brain-invading amoeba in laboratory cell experiments, raising the possibility of a new lead for treating this rare, often fatal infection..\nCategory: Infectious disease / Drug discovery.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "new-drug-burns-fat-even-on-a-diet-packed-with-fat-and-sugar-af41d4956ef9",
+      "category": "Metabolism / Obesity (animal study)",
+      "sourceName": "sciencedaily.com",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+      "sourceTitle": "New drug burns fat even on a diet packed with fat and sugar",
+      "publishedAt": "Tue, 01 Dec 2026 07:56:20 EST",
+      "languages": {
+        "en": {
+          "title": "Experimental drug kept mice slim on lifelong high-fat, high-sugar diet by altering magnesium transport",
+          "summary": "Researchers developed an experimental compound that limited magnesium transport into mitochondria; in mice fed a lifelong diet high in fat and sugar, the drug helped maintain lower weight and healthier metabolic markers compared with controls.",
+          "whyItMatters": "The study suggests a novel metabolic target that may influence fat and sugar processing in cells, but findings are in mice and do not establish efficacy or safety in humans.",
+          "takeaways": [
+            "The reported mechanism involves reducing mitochondrial magnesium uptake to alter metabolism.",
+            "Results come from a mouse model and are not directly translatable to clinical practice.",
+            "Substantial additional testing, including safety studies and human trials, would be required before considering therapeutic use."
+          ]
+        },
+        "es": {
+          "title": "Fármaco experimental mantuvo delgados a ratones con dieta alta en grasas y azúcares al alterar el transporte de magnesio",
+          "summary": "Investigadores desarrollaron un compuesto experimental que limitó el transporte de magnesio hacia las mitocondrias; en ratones alimentados durante toda la vida con una dieta alta en grasas y azúcares, el fármaco ayudó a mantener un peso más bajo y marcadores metabólicos más saludables en comparación con los controles.",
+          "whyItMatters": "El estudio sugiere un nuevo objetivo metabólico que puede influir en el procesamiento de grasas y azúcares en las células, pero los hallazgos son en ratones y no establecen eficacia ni seguridad en humanos.",
+          "takeaways": [
+            "El mecanismo informado implica reducir la captación mitocondrial de magnesio para alterar el metabolismo.",
+            "Los resultados proceden de un modelo de ratón y no son directamente traducibles a la práctica clínica.",
+            "Se requerirían pruebas adicionales sustanciales, incluidos estudios de seguridad y ensayos en humanos, antes de considerar un uso terapéutico."
+          ]
+        },
+        "ru": {
+          "title": "Экспериментальный препарат удерживал мышей в стройности при пожизненной диете с высоким содержанием жира и сахара за счет изменения транспорта магния",
+          "summary": "Исследователи разработали экспериментальное соединение, которое ограничивало транспорт магния в митохондрии; у мышей, получавших пожизненно диету с высоким содержанием жира и сахара, препарат помог поддерживать более низкую массу тела и лучшие метаболические показатели по сравнению с контрольной группой.",
+          "whyItMatters": "Исследование предлагает новую метаболическую мишень, способную влиять на переработку жиров и сахаров в клетках, но результаты получены на мышах и не доказывают эффективность или безопасность у людей.",
+          "takeaways": [
+            "Сообщаемый механизм связан с уменьшением митохондриального поглощения магния для изменения метаболизма.",
+            "Результаты получены в модели на мышах и не поддаются прямой трансляции в клиническую практику.",
+            "Потребуются значительные дальнейшие испытания, включая исследования безопасности и клинические испытания на людях, прежде чем рассматривать терапевтическое применение."
+          ]
+        },
+        "uk": {
+          "title": "Експериментальний препарат утримував мишей стрункими на довічній дієті з високим вмістом жиру й цукру, змінюючи транспорт магнію",
+          "summary": "Дослідники розробили експериментальну сполуку, яка обмежувала транспортування магнію в мітохондрії; у мишей, яких годували протягом життя дієтою з високим вмістом жиру й цукру, препарат допоміг зберегти нижчу вагу та кращі метаболічні маркери порівняно з контролями.",
+          "whyItMatters": "Дослідження вказує на нову метаболічну мішень, що може впливати на обробку жиру й цукру в клітинах, але результати отримані в мишей і не встановлюють ефективність чи безпечність у людей.",
+          "takeaways": [
+            "Описаний механізм пов’язаний зі зменшенням надходження магнію в мітохондрії для зміни метаболізму.",
+            "Результати отримані в моделі мишей і не підлягають прямій трансляції в клінічну практику.",
+            "Потрібні суттєві додаткові випробування, включно з дослідженнями безпеки та клінічними випробуваннями у людей, перш ніж розглядати терапевтичне застосування."
+          ]
+        },
+        "fr": {
+          "title": "Un médicament expérimental a maintenu des souris minces malgré un régime riche en graisses et en sucre en modifiant le transport du magnésium",
+          "summary": "Des chercheurs ont mis au point un composé expérimental qui limitait le transport du magnésium vers les mitochondries ; chez des souris nourries toute leur vie avec un régime riche en graisses et en sucre, le médicament a aidé à maintenir un poids plus bas et des marqueurs métaboliques plus sains comparé aux témoins.",
+          "whyItMatters": "L’étude suggère une nouvelle cible métabolique pouvant influencer le traitement des graisses et des sucres au niveau cellulaire, mais les résultats proviennent de souris et n’établissent pas l’efficacité ou la sécurité chez l’homme.",
+          "takeaways": [
+            "Le mécanisme rapporté implique la réduction de l’entrée de magnésium dans les mitochondries pour modifier le métabolisme.",
+            "Les résultats proviennent d’un modèle murin et ne sont pas directement transposables en pratique clinique.",
+            "Des tests supplémentaires importants, y compris des études de sécurité et des essais humains, seraient nécessaires avant tout usage thérapeutique."
+          ]
+        },
+        "de": {
+          "title": "Experimentelles Medikament hielt Mäuse bei lebenslang fettreicher, zuckerreicher Ernährung schlank durch veränderten Magnesiumtransport",
+          "summary": "Forscher entwickelten eine experimentelle Verbindung, die den Magnesiumtransport in Mitochondrien begrenzte; bei Mäusen, die eine lebenslange fettreiche, zuckerreiche Ernährung erhielten, half das Medikament, ein geringeres Gewicht und bessere metabolische Marker im Vergleich zu Kontrollen zu erhalten.",
+          "whyItMatters": "Die Studie deutet auf ein neuartiges metabolisches Ziel hin, das die Verarbeitung von Fett und Zucker in Zellen beeinflussen könnte, doch die Befunde stammen aus Mäusen und begründen keine Wirksamkeit oder Sicherheit beim Menschen.",
+          "takeaways": [
+            "Der berichtete Wirkmechanismus beinhaltet die Verringerung der mitochondrialen Magnesiumaufnahme zur Veränderung des Stoffwechsels.",
+            "Die Ergebnisse stammen aus einem Mausmodell und sind nicht direkt auf die klinische Praxis übertragbar.",
+            "Um eine therapeutische Anwendung zu erwägen, wären umfangreiche weitere Tests, einschließlich Sicherheitsstudien und Humanstudien, erforderlich."
+          ]
+        },
+        "pt-br": {
+          "title": "Fármaco experimental manteve camundongos magros em dieta rica em gordura e açúcar ao alterar transporte de magnésio",
+          "summary": "Pesquisadores desenvolveram um composto experimental que limitou o transporte de magnésio para as mitocôndrias; em camundongos alimentados ao longo da vida com uma dieta rica em gordura e açúcar, o fármaco ajudou a manter menor peso e marcadores metabólicos mais saudáveis em comparação com controles.",
+          "whyItMatters": "O estudo sugere um alvo metabólico novo que pode influenciar o processamento de gordura e açúcar nas células, mas os achados são em camundongos e não estabelecem eficácia ou segurança em humanos.",
+          "takeaways": [
+            "O mecanismo relatado envolve reduzir a captação mitocondrial de magnésio para alterar o metabolismo.",
+            "Os resultados vêm de um modelo em camundongos e não são diretamente transponíveis para a prática clínica.",
+            "Seriam necessários muitos testes adicionais, incluindo estudos de segurança e ensaios em humanos, antes de considerar uso terapêutico."
+          ]
+        },
+        "hu": {
+          "title": "Kísérleti szer tartotta karcsún az egereket élethosszig tartó magas zsírtartalmú, magas cukortartalmú étrend mellett a magnéziumtranszport módosításával",
+          "summary": "A kutatók egy kísérleti vegyületet fejlesztettek ki, amely korlátozta a magnézium beáramlását a mitokondriumokba; azoknál az egereknél, amelyeket élethosszig magas zsír- és cukortartalmú diétán tartottak, a szer segített alacsonyabb testsúly és jobb anyagcsere-jelzők fenntartásában a kontrollcsoportokhoz képest.",
+          "whyItMatters": "A vizsgálat egy új anyagcsere célpontot vet fel, amely befolyásolhatja a sejtek zsír- és cukorfeldolgozását, de az eredmények egereken alapulnak, és nem bizonyítják a hatékonyságot vagy biztonságosságot emberekben.",
+          "takeaways": [
+            "A leírt mechanizmus a mitokondriumok magnéziumfelvételének csökkentésére épül az anyagcsere módosítása érdekében.",
+            "Az eredmények egérmodellekből származnak, és nem közvetlenül transzferálhatók a klinikai gyakorlatra.",
+            "Jelentős további tesztelésre, beleértve biztonsági vizsgálatokat és humán kísérleteket, lenne szükség a terápiás alkalmazás megfontolása előtt."
+          ]
+        },
+        "ar": {
+          "title": "مركب تجريبي حافظ على نحافة الفئران على نظام غني بالدهون والسكر طيلة الحياة عن طريق تعديل نقل المغنيسيوم",
+          "summary": "طوّر الباحثون مركبًا تجريبيًا حدّ من انتقال المغنيسيوم إلى الميتوكوندريا؛ في الفئران التي غذيت طوال حياتها بنظام عالي الدهون والسكّر، ساعد الدواء على الحفاظ على وزن أقل ومؤشرات أيضية أفضل مقارنةً بالمجموعة الضابطة.",
+          "whyItMatters": "تشير الدراسة إلى هدف أيضي جديد قد يؤثر على معالجة الدهون والسكّر داخل الخلايا، لكن النتائج مأخوذة من تجارب على الفئران ولا تثبت الفعالية أو السلامة لدى البشر.",
+          "takeaways": [
+            "الآلية المبلّغ عنها تتضمن تقليل امتصاص المغنيسيوم في الميتوكوندريا لتعديل الأيض.",
+            "النتائج مستمدة من نموذج فأري وليست قابلة للنقل مباشرة إلى الممارسة السريرية.",
+            "هناك حاجة لاختبارات إضافية كبيرة، بما في ذلك دراسات السلامة وتجارب بشرية، قبل التفكير في استخدام علاجي."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=new-drug-burns-fat-even-on-a-diet-packed-with-fat-and-sugar-af41d4956ef9",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/new-drug-burns-fat-even-on-a-diet-packed-with-fat-and-sugar-af41d4956ef9-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/new-drug-burns-fat-even-on-a-diet-packed-with-fat-and-sugar-af41d4956ef9-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Experimental drug kept mice slim on lifelong high-fat, high-sugar diet by altering magnesium transport.\nStory summary: Researchers developed an experimental compound that limited magnesium transport into mitochondria; in mice fed a lifelong diet high in fat and sugar, the drug helped maintain lower weight and healthier metabolic markers compared with controls..\nCategory: Metabolism / Obesity (animal study).\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "man-who-lost-two-family-members-to-diabetes-reverses-his-own-diag-00ee3b2d2f4e",
+      "category": "Behavior / Diabetes prevention (human story)",
+      "sourceName": "bbc.co.uk",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo?at_medium=RSS&at_campaign=rss",
+      "sourceTitle": "Man who lost two family members to diabetes reverses his own diagnosis",
+      "publishedAt": "Tue, 01 Dec 2026 11:02:23 GMT",
+      "languages": {
+        "en": {
+          "title": "Personal account: man reverses prediabetes through lifestyle changes",
+          "summary": "A BBC feature describes a County Antrim man who was diagnosed with prediabetes and subsequently reduced his risk through changes to diet and exercise; the story is presented as an individual’s experience rather than a clinical trial result.",
+          "whyItMatters": "Individual stories can illustrate how lifestyle changes may affect metabolic risk, but they do not substitute for population-level evidence or personalized medical advice.",
+          "takeaways": [
+            "The article profiles a single person's experience reversing prediabetes with diet and exercise.",
+            "Anecdotes can be informative but are not evidence that the same approach will work for everyone.",
+            "People with metabolic conditions should discuss risks and options with healthcare professionals."
+          ]
+        },
+        "es": {
+          "title": "Relato personal: hombre revierte la prediabetes mediante cambios en el estilo de vida",
+          "summary": "Un reportaje de la BBC describe a un hombre del condado de Antrim que fue diagnosticado con prediabetes y posteriormente redujo su riesgo mediante cambios en la dieta y el ejercicio; la historia se presenta como la experiencia individual de una persona y no como resultados de un ensayo clínico.",
+          "whyItMatters": "Las historias individuales pueden ilustrar cómo los cambios en el estilo de vida pueden afectar el riesgo metabólico, pero no sustituyen la evidencia a nivel poblacional ni el consejo médico personalizado.",
+          "takeaways": [
+            "El artículo presenta la experiencia de una sola persona que revirtió la prediabetes con dieta y ejercicio.",
+            "Las anécdotas pueden ser informativas, pero no son evidencia de que el mismo enfoque funcione para todos.",
+            "Las personas con condiciones metabólicas deben hablar sobre riesgos y opciones con profesionales de la salud."
+          ]
+        },
+        "ru": {
+          "title": "Личный рассказ: мужчина обратил преддиабет с помощью изменений образа жизни",
+          "summary": "Материал BBC описывает жителя графства Антрим, у которого диагностировали преддиабет, и который затем снизил риск благодаря изменениям в питании и физической активности; история представлена как индивидуальный опыт, а не как результат клинического исследования.",
+          "whyItMatters": "Личные истории могут иллюстрировать, как изменения образа жизни влияют на метаболический риск, но они не заменяют данные на популяционном уровне или персонализированные медицинские рекомендации.",
+          "takeaways": [
+            "Статья рассказывает об опыте одного человека, обратившего преддиабет с помощью диеты и упражнений.",
+            "Анёкдоты могут быть полезны, но не являются доказательством того, что тот же подход подойдет всем.",
+            "Людям с метаболическими нарушениями следует обсуждать риски и варианты с медицинскими специалистами."
+          ]
+        },
+        "uk": {
+          "title": "Персональна розповідь: чоловік відмінив предіабет завдяки змінам способу життя",
+          "summary": "Матеріал BBC описує чоловіка з графства Антрім, у якого діагностували предіабет, і який знизив ризик шляхом змін у харчуванні та фізичній активності; історія представлена як індивідуальний досвід, а не результат клінічного випробування.",
+          "whyItMatters": "Особисті історії ілюструють, як зміни способу життя можуть впливати на метаболічний ризик, але вони не замінюють дані на рівні населення або персоналізовані медичні поради.",
+          "takeaways": [
+            "Стаття описує досвід однієї людини, яка звернула предіабет за допомогою дієти та фізичних вправ.",
+            "Анехдоти можуть бути інформативні, але не є доказом, що такий же підхід спрацює для всіх.",
+            "Особи з метаболічними розладами мають обговорювати ризики та варіанти з медичними фахівцями."
+          ]
+        },
+        "fr": {
+          "title": "Récit personnel : un homme renverse un prédiabète grâce à des changements de mode de vie",
+          "summary": "Un reportage de la BBC décrit un homme du comté d’Antrim qui a été diagnostiqué avec un prédiabète et a ensuite réduit son risque grâce à des modifications de son alimentation et de son activité physique ; l’article présente une expérience individuelle plutôt que les résultats d’un essai clinique.",
+          "whyItMatters": "Les témoignages individuels peuvent illustrer comment des changements de mode de vie peuvent affecter le risque métabolique, mais ils ne remplacent pas les preuves à l’échelle de la population ni les conseils médicaux personnalisés.",
+          "takeaways": [
+            "L’article relate l’expérience d’une seule personne ayant renversé un prédiabète par l’alimentation et l’exercice.",
+            "Les anecdotes peuvent être instructives mais ne prouvent pas que la même approche fonctionnera pour tout le monde.",
+            "Les personnes présentant des troubles métaboliques devraient discuter des risques et des options avec des professionnels de santé."
+          ]
+        },
+        "de": {
+          "title": "Persönlicher Bericht: Mann kehrt Prädiabetes mit Lebensstiländerungen um",
+          "summary": "Ein BBC‑Beitrag beschreibt einen Mann aus County Antrim, bei dem Prädiabetes diagnostiziert wurde und der anschließend durch Änderungen bei Ernährung und Bewegung sein Risiko verringerte; die Geschichte wird als individuelle Erfahrung und nicht als Ergebnis einer klinischen Studie dargestellt.",
+          "whyItMatters": "Individuelle Berichte können zeigen, wie Lebensstiländerungen das metabolische Risiko beeinflussen können, sie ersetzen jedoch nicht die Evidenz auf Bevölkerungsebene oder individuelle medizinische Beratung.",
+          "takeaways": [
+            "Der Artikel porträtiert die Erfahrung einer einzelnen Person, die Prädiabetes mit Ernährung und Bewegung umkehrte.",
+            "Anekdoten können informativ sein, sind aber kein Beleg dafür, dass derselbe Ansatz für alle funktioniert.",
+            "Personen mit metabolischen Erkrankungen sollten Risiken und Optionen mit medizinischen Fachkräften besprechen."
+          ]
+        },
+        "pt-br": {
+          "title": "Relato pessoal: homem reverte pré‑diabetes com mudanças no estilo de vida",
+          "summary": "Uma matéria da BBC descreve um homem do condado de Antrim que foi diagnosticado com pré‑diabetes e posteriormente reduziu seu risco por meio de mudanças na dieta e exercício; a história é apresentada como a experiência de um indivíduo e não como resultado de um ensaio clínico.",
+          "whyItMatters": "Histórias individuais podem ilustrar como mudanças de estilo de vida podem afetar o risco metabólico, mas não substituem evidência em nível populacional nem aconselhamento médico personalizado.",
+          "takeaways": [
+            "O artigo traça o perfil da experiência de uma pessoa reverter o pré‑diabetes com dieta e exercício.",
+            "Anedotas podem ser informativas, mas não são prova de que a mesma abordagem funcionará para todos.",
+            "Pessoas com condições metabólicas devem discutir riscos e opções com profissionais de saúde."
+          ]
+        },
+        "hu": {
+          "title": "Személyes beszámoló: férfi visszafordította a prediabétesz diagnózisát életmódváltozással",
+          "summary": "A BBC-profil egy megyei Antrimből származó férfit ír le, akit prediabétesszel diagnosztizáltak, és aki az étrend és a testmozgás megváltoztatásával csökkentette a kockázatát; a történetet egyéni tapasztalatként mutatják be, nem klinikai vizsgálat eredményeként.",
+          "whyItMatters": "Az egyéni történetek bemutathatják, miként befolyásolhatják az életmódváltozások a metabolikus kockázatot, de nem helyettesítik a populációs bizonyítékokat vagy a személyre szabott orvosi tanácsot.",
+          "takeaways": [
+            "A cikk egyetlen ember tapasztalatát mutatja be, aki étrend- és mozgásváltoztatással visszafordította a prediabéteszét.",
+            "A személyes beszámolók tájékoztató jellegűek, de nem bizonyítják, hogy ugyanaz a megközelítés mindenkinél működni fog.",
+            "A metabolikus rendellenességekkel küzdők beszéljék meg kockázataikat és lehetőségeiket egészségügyi szakemberekkel."
+          ]
+        },
+        "ar": {
+          "title": "حكاية شخصية: رجل يعكس تشخيص ما قبل السكري من خلال تغييرات نمط الحياة",
+          "summary": "تصف ميزة في بي بي سي رجلًا من مقاطعة أنترم تم تشخيصه بمقدمات السكري وقلل لاحقًا من مخاطره عبر تغييرات في النظام الغذائي والتمارين؛ تُعرض القصة كتجربة فردية وليست نتيجة تجربة سريرية.",
+          "whyItMatters": "يمكن للقصص الفردية أن توضح كيف قد تؤثر تغييرات نمط الحياة على مخاطر الأيض، لكنها لا تغني عن الأدلة على مستوى السكان أو عن النصيحة الطبية المخصصة.",
+          "takeaways": [
+            "تسرد المقالة تجربة شخص واحد نجح في عكس مقدمات السكري بواسطة النظام الغذائي والتمارين.",
+            "الحكايات يمكن أن تكون مفيدة للمعلومات لكنها ليست دليلاً على أن نفس النهج سينجح مع الجميع.",
+            "ينبغي على الأشخاص المصابين بحالات استقلابية مناقشة المخاطر والخيارات مع المتخصصين في الرعاية الصحية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=man-who-lost-two-family-members-to-diabetes-reverses-his-own-diag-00ee3b2d2f4e",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/man-who-lost-two-family-members-to-diabetes-reverses-his-own-diag-00ee3b2d2f4e-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/man-who-lost-two-family-members-to-diabetes-reverses-his-own-diag-00ee3b2d2f4e-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Personal account: man reverses prediabetes through lifestyle changes.\nStory summary: A BBC feature describes a County Antrim man who was diagnosed with prediabetes and subsequently reduced his risk through changes to diet and exercise; the story is presented as an individual’s experience rather than a clinical trial result..\nCategory: Behavior / Diabetes prevention (human story).\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "strengthening-cancer-surveillance-with-health-insurance-claim-dat-99148851b8bc",
+      "category": "Cancer surveillance / Health data",
+      "sourceName": "nature.com",
+      "sourceUrl": "https://www.nature.com/articles/s41591-026-04794-9",
+      "sourceTitle": "Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China",
+      "publishedAt": "2026-12-01",
+      "languages": {
+        "en": {
+          "title": "Health-insurance claims as a pragmatic route to cancer surveillance in LMICs, with caveats",
+          "summary": "An analysis in Nature Medicine argues that as insurance coverage and digital systems expand, using health-insurance claims can be a more practical and less costly way to monitor cancer burden in low- and middle-income countries than expanding traditional registries—provided issues around governance, privacy, and algorithm validity are addressed.",
+          "whyItMatters": "Improved, affordable cancer surveillance methods could strengthen public health planning and research in resource-limited settings, but the approach depends on trustworthy data practices and robust methods to ensure accuracy and privacy.",
+          "takeaways": [
+            "Claims data can extend surveillance capacity where registry coverage is limited, according to the authors' analysis of China's experience.",
+            "Successful use requires attention to governance, data privacy protections, and validation of analytic algorithms.",
+            "Claims-based surveillance complements but does not automatically replace the need for high-quality clinical registries."
+          ]
+        },
+        "es": {
+          "title": "Reclamaciones de seguros de salud como vía pragmática para la vigilancia del cáncer en países de ingresos bajos y medianos, con matices",
+          "summary": "Un análisis en Nature Medicine sostiene que, a medida que la cobertura de seguros y los sistemas digitales se expanden, el uso de datos de reclamaciones de seguros de salud puede ser una forma más práctica y menos costosa de monitorizar la carga del cáncer en países de ingresos bajos y medianos que expandir registros tradicionales, siempre que se aborden cuestiones de gobernanza, privacidad y validez de los algoritmos.",
+          "whyItMatters": "Métodos de vigilancia del cáncer más asequibles y mejorados podrían fortalecer la planificación de salud pública y la investigación en entornos con recursos limitados, pero el enfoque depende de prácticas de datos confiables y métodos robustos para garantizar precisión y privacidad.",
+          "takeaways": [
+            "Según el análisis de la experiencia china, los datos de reclamaciones pueden ampliar la capacidad de vigilancia donde la cobertura de registros es limitada.",
+            "El uso exitoso requiere prestar atención a la gobernanza, las protecciones de privacidad de datos y la validación de algoritmos analíticos.",
+            "La vigilancia basada en reclamaciones complementa, pero no reemplaza automáticamente, la necesidad de registros clínicos de alta calidad."
+          ]
+        },
+        "ru": {
+          "title": "Платежи по страховкам как прагматичный путь к онкологическому надзору в странах с низким и средним уровнем дохода, с оговорками",
+          "summary": "Анализ в Nature Medicine утверждает, что по мере расширения страхового покрытия и цифровых систем использование данных страховых претензий может быть более практичным и менее затратным способом мониторинга заболеваемости раком в странах с низким и средним уровнем дохода по сравнению с расширением традиционных регистров — при условии решения вопросов управления, конфиденциальности и валидации алгоритмов.",
+          "whyItMatters": "Улучшение и удешевление методов онкологического надзора может укрепить планирование общественного здравоохранения и исследования в условиях ограниченных ресурсов, но этот подход зависит от надежной практики работы с данными и устойчивых методов для обеспечения точности и приватности.",
+          "takeaways": [
+            "Данные претензий могут расширить возможности надзора там, где охват регистров ограничен, согласно анализу китайского опыта.",
+            "Успешное применение требует внимания к управлению, защите конфиденциальности данных и валидации аналитических алгоритмов.",
+            "Надзор на основе претензий дополняет, но не автоматически заменяет необходимость в высококачественных клинических регистрах."
+          ]
+        },
+        "uk": {
+          "title": "Страхові заяви як прагматичний шлях до нагляду за раком у КНДР/СНД? (LMIC) з застереженнями",
+          "summary": "Аналіз у Nature Medicine стверджує, що в міру розширення страхового покриття та цифрових систем використання даних про страхові вимоги може бути практичнішим і менш затратним способом відстеження тягаря раку в країнах з низьким і середнім рівнем доходів, ніж розширення традиційних реєстрів — за умови вирішення питань управління, приватності та валідності алгоритмів.",
+          "whyItMatters": "Покращені та доступні методи нагляду за раком могли б посилити планування громадського здоров’я та дослідження в умовах обмежених ресурсів, але підхід залежить від надійних практик роботи з даними та стійких методів для забезпечення точності й конфіденційності.",
+          "takeaways": [
+            "Згідно з аналізом на прикладі Китаю, дані зі страхових вимог можуть розширити можливості нагляду там, де покриття реєстрів обмежене.",
+            "Успішне використання вимагає уваги до управління, захисту даних і валідації аналітичних алгоритмів.",
+            "Спостереження на основі страхових даних доповнює, але не автоматично замінює потребу в якісних клінічних реєстрах."
+          ]
+        },
+        "fr": {
+          "title": "Les réclamations d’assurance comme voie pragmatique pour la surveillance du cancer dans les pays à revenu faible et intermédiaire, avec des réserves",
+          "summary": "Une analyse dans Nature Medicine soutient que, à mesure que la couverture d’assurance et les systèmes numériques se développent, l’utilisation des données de réclamations d’assurance peut être une manière plus pratique et moins coûteuse de surveiller le fardeau du cancer dans les pays à revenu faible et intermédiaire que l’extension des registres traditionnels — à condition de traiter les questions de gouvernance, de confidentialité et de validité des algorithmes.",
+          "whyItMatters": "Des méthodes améliorées et abordables de surveillance du cancer pourraient renforcer la planification de santé publique et la recherche dans des contextes à ressources limitées, mais l’approche dépend de pratiques de données fiables et de méthodes robustes pour garantir précision et confidentialité.",
+          "takeaways": [
+            "D’après l’analyse de l’expérience de la Chine, les données de réclamations peuvent étendre la capacité de surveillance là où la couverture des registres est limitée.",
+            "Une utilisation réussie exige une attention à la gouvernance, à la protection des données et à la validation des algorithmes d’analyse.",
+            "La surveillance fondée sur les réclamations complète, mais ne remplace pas automatiquement, le besoin de registres cliniques de haute qualité."
+          ]
+        },
+        "de": {
+          "title": "Krankenversicherungs‑Abrechnungsdaten als pragmatischer Weg zur Krebsüberwachung in LMICs, mit Vorbehalten",
+          "summary": "Eine Analyse in Nature Medicine argumentiert, dass mit wachsender Versicherungsabdeckung und digitalen Systemen die Nutzung von Krankenversicherungsabrechnungen eine praktischere und kostengünstigere Möglichkeit sein kann, die Krebsbelastung in Ländern mit niedrigem und mittlerem Einkommen zu überwachen als der Ausbau traditioneller Register—vorausgesetzt, Fragen der Governance, des Datenschutzes und der Validität von Algorithmen werden adressiert.",
+          "whyItMatters": "Verbesserte, erschwingliche Methoden zur Krebsüberwachung könnten die öffentliche Gesundheitsplanung und Forschung in ressourcenbegrenzten Umgebungen stärken, doch der Ansatz hängt von vertrauenswürdigen Datenpraktiken und robusten Methoden ab, um Genauigkeit und Privatsphäre sicherzustellen.",
+          "takeaways": [
+            "Laut Analyse von Chinas Erfahrungen können Abrechnungsdaten die Überwachungskapazität dort erweitern, wo Registerabdeckung begrenzt ist.",
+            "Erfolgreiche Nutzung erfordert Aufmerksamkeit für Governance, Datenschutzmaßnahmen und Validierung analytischer Algorithmen.",
+            "Abrechnungsbasierte Surveillance ergänzt, ersetzt aber nicht automatisch die Notwendigkeit qualitativ hochwertiger klinischer Register."
+          ]
+        },
+        "pt-br": {
+          "title": "Dados de sinistros de seguro saúde como rota pragmática para vigilância do câncer em PMA, com ressalvas",
+          "summary": "Uma análise na Nature Medicine defende que, à medida que a cobertura de seguro e os sistemas digitais se expandem, o uso de dados de sinistros pode ser uma forma mais prática e menos onerosa de monitorar a carga de câncer em países de baixa e média renda do que expandir registros tradicionais — desde que sejam tratados temas de governança, privacidade e validade de algoritmos.",
+          "whyItMatters": "Métodos aprimorados e acessíveis de vigilância do câncer podem fortalecer o planejamento de saúde pública e a pesquisa em ambientes com recursos limitados, mas a abordagem depende de práticas de dados confiáveis e métodos robustos para garantir precisão e privacidade.",
+          "takeaways": [
+            "Dados de sinistros podem ampliar a capacidade de vigilância onde a cobertura dos registros é limitada, segundo a análise da experiência chinesa.",
+            "Uso bem‑sucedido exige atenção à governança, proteção da privacidade dos dados e validação dos algoritmos analíticos.",
+            "A vigilância baseada em sinistros complementa, mas não substitui automaticamente a necessidade de registros clínicos de alta qualidade."
+          ]
+        },
+        "hu": {
+          "title": "Egészségbiztosítási igények pragmaticus út lehetnek a rákfigyeléshez alacsony- és közepes jövedelmű országokban, de fenntartásokkal",
+          "summary": "A Nature Medicine-ben megjelent elemzés azt állítja, hogy amint a biztosítási lefedettség és a digitális rendszerek bővülnek, az egészségbiztosítási igényadatok gyakorlatiabb és olcsóbb módot kínálhatnak a rákterhelés monitorozására alacsony- és közepes jövedelmű országokban a hagyományos nyilvántartások bővítésénél — feltéve, hogy a kormányzásra, adatvédelemre és az algoritmusok érvényességére vonatkozó kérdéseket kezelik.",
+          "whyItMatters": "A megfizethetőbb, jobb rákfigyelési módszerek erősíthetik a közegészségügyi tervezést és a kutatást korlátozott erőforrású környezetekben, de a megközelítés megbízható adatkezelést és robusztus módszereket igényel az pontosság és a magánélet védelme érdekében.",
+          "takeaways": [
+            "A szerzők kínai tapasztalatok elemzése alapján azt mondják, hogy az igényadatok kiterjeszthetik a felügyeleti kapacitást ott, ahol a nyilvántartási lefedettség korlátozott.",
+            "A sikeres alkalmazás figyelmet igényel a kormányzásra, az adatvédelmi intézkedésekre és az analitikai algoritmusok validálására.",
+            "Az igényalapú felügyelet kiegészítheti, de nem automatikusan helyettesíti a magas színvonalú klinikai regisztereket."
+          ]
+        },
+        "ar": {
+          "title": "بيانات مطالبات التأمين الصحي كمسار عملي لمراقبة السرطان في دول ذات دخل منخفض ومتوسط، مع ملاحظات تحفّظية",
+          "summary": "يجادل تحليل نُشر في Nature Medicine بأنّ مع توسع تغطية التأمين والأنظمة الرقمية، يمكن لاستخدام بيانات مطالبات التأمين أن يكون وسيلة أكثر عملية وأقل تكلفة لمراقبة عبء السرطان في دول الدخل المنخفض والمتوسط مقارنة بتوسيع سجلات السرطان التقليدية — شرط أن تُعالَج قضايا الحوكمة والخصوصية وصحة الخوارزميات.",
+          "whyItMatters": "قد تقوّي طرق رصد أكثر فعالية وميسورة التكلفة التخطيط الصحي العام والبحث في بيئات محدودة الموارد، لكن النهج يعتمد على ممارسات بيانات موثوقة وأساليب قوية لضمان الدقة والخصوصية.",
+          "takeaways": [
+            "وفقًا لتحليل تجارب الصين، يمكن لبيانات المطالبات توسيع قدرة المراقبة حيث تكون تغطية السجلات محدودة.",
+            "يتطلب الاستخدام الناجح اهتمامًا بالحوكمة، وحماية خصوصية البيانات، والتحقق من صحة الخوارزميات التحليلية.",
+            "تُكمل المراقبة المستندة إلى المطالبات السجلات السريرية عالية الجودة لكنها لا تُلغيها تلقائيًا."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=strengthening-cancer-surveillance-with-health-insurance-claim-dat-99148851b8bc",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/strengthening-cancer-surveillance-with-health-insurance-claim-dat-99148851b8bc-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/strengthening-cancer-surveillance-with-health-insurance-claim-dat-99148851b8bc-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Health-insurance claims as a pragmatic route to cancer surveillance in LMICs, with caveats.\nStory summary: An analysis in Nature Medicine argues that as insurance coverage and digital systems expand, using health-insurance claims can be a more practical and less costly way to monitor cancer burden in low- and middle-income countries than expanding traditional registries—provided issues around governance, privacy, and algorithm validity are addressed..\nCategory: Cancer surveillance / Health data.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
     {
       "id": "cellular-link-connects-circadian-rhythms-to-alzheimer-s-5d6dd4649ce0",
       "category": "Neuroscience / Alzheimer's research",
@@ -13120,6 +14083,113 @@
       "imageProvider": "openai",
       "imageModel": "gpt-image-2",
       "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Karolinska researchers engineer a protein that kills resistant bacteria and neutralises toxins in meningitis models.\nStory summary: Researchers at Karolinska Institutet developed an engineered antibacterial protein that both kills antibiotic‑resistant bacteria and neutralises bacterial toxins. In experimental models of bacterial meningitis, the approach reduced inflammation and neuronal damage..\nCategory: infectious disease / regeneration.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "repeated-sugar-exposure-reshapes-cue-potentiated-motivation-witho-f777f003fc67",
+      "category": "Behavioral neuroscience / Nutrition",
+      "sourceName": "cell.com",
+      "sourceUrl": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00455-9?rss=yes",
+      "sourceTitle": "Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation",
+      "publishedAt": "2026-11-18",
+      "languages": {
+        "en": {
+          "title": "Daily sugar intake increased motivational pull of associated cues despite unchanged beverage preference",
+          "summary": "Researchers reported that in their study, daily consumption of a sugar-sweetened beverage heightened behavioral motivation toward associated cues without altering explicit preference for the beverage; brain responses to cues differed between sugar and control groups, suggesting altered incentive processes.",
+          "whyItMatters": "The work sheds light on how repeated sugar exposure may change motivational and neural responses to food-related cues, a mechanism that could influence eating behavior, but experimental context and study design limit how directly findings translate to long-term human diets.",
+          "takeaways": [
+            "Daily sugar exposure increased cue-driven motivation even when explicit liking did not change.",
+            "Neural responses to the cue differed between sugar and control groups, implying altered brain incentive signaling.",
+            "Results help explain mechanisms of motivated eating but should be interpreted in context of the specific experimental conditions."
+          ]
+        },
+        "es": {
+          "title": "La ingesta diaria de azúcar aumentó el poder motivacional de señales asociadas pese a una preferencia por la bebida sin cambios",
+          "summary": "Los investigadores informaron que, en su estudio, el consumo diario de una bebida azucarada aumentó la motivación conductual hacia señales asociadas sin alterar la preferencia explícita por la bebida; las respuestas cerebrales a las señales diferían entre los grupos de azúcar y control, lo que sugiere procesos de incentivos alterados.",
+          "whyItMatters": "El trabajo arroja luz sobre cómo la exposición repetida al azúcar puede cambiar las respuestas motivacionales y neuronales a señales relacionadas con la comida, un mecanismo que podría influir en la conducta alimentaria, pero el contexto experimental y el diseño del estudio limitan la aplicabilidad directa de los hallazgos a dietas humanas a largo plazo.",
+          "takeaways": [
+            "La exposición diaria al azúcar aumentó la motivación impulsada por señales aunque la preferencia explícita no cambió.",
+            "Las respuestas neuronales a la señal difirieron entre los grupos de azúcar y control, lo que sugiere una señalización de incentivos cerebral alterada.",
+            "Los resultados ayudan a explicar mecanismos de la alimentación motivada, pero deben interpretarse en el contexto de las condiciones experimentales específicas."
+          ]
+        },
+        "ru": {
+          "title": "Ежедневное потребление сахара усиливало мотивирующую силу ассоциированных сигналов при неизменном предпочтении напитка",
+          "summary": "Исследователи сообщили, что в их исследовании ежедневное потребление подслащённого сахаром напитка усиливало поведенческую мотивацию по отношению к связанным сигналам, не изменяя при этом явного предпочтения напитка; мозговые ответы на сигналы различались между группой сахара и контролем, что указывает на изменение мотивационных процессов.",
+          "whyItMatters": "Работа проливает свет на то, как повторная экспозиция сахара может изменять мотивационные и нейронные реакции на пищевые сигналы — механизм, который может влиять на пищевое поведение, но экспериментальные условия и дизайн исследования ограничивают прямую переносимость результатов на долгосрочные диеты людей.",
+          "takeaways": [
+            "Ежедневное потребление сахара увеличивало мотивацию, вызванную сигналами, несмотря на отсутствие изменений в явном предпочтении.",
+            "Нейронные ответы на сигнал отличались между группами сахара и контроля, что подразумевает изменение сигнальных механизмов вознаграждения в мозге.",
+            "Результаты помогают объяснить механизмы мотивированного приёма пищи, но их следует интерпретировать в контексте конкретных условий эксперимента."
+          ]
+        },
+        "uk": {
+          "title": "Щоденне вживання цукру підсилювало мотивацію, викликану пов’язаними сигналами, незважаючи на незмінні переваги напою",
+          "summary": "Дослідники повідомили, що щоденне споживання підсолодженого цукром напою підвищувало поведінкову мотивацію щодо пов’язаних сигналів, не змінюючи явної переваги напою; мозкові реакції на сигнали відрізнялися між групами цукру та контролю, що вказує на зміну процесів мотивації.",
+          "whyItMatters": "Робота проливає світло на те, як повторне впливання цукру може змінювати мотиваційні та нейронні відповіді на харчові сигнали — механізм, який може впливати на харчову поведінку, але експериментальний контекст і дизайн обмежують пряме перенесення висновків на довгострокові дієти людей.",
+          "takeaways": [
+            "Щоденне впливання цукру посилило мотивацію, викликану сигнальними стимулами, навіть коли явне вподобання не змінилося.",
+            "Нейронні відповіді на сигнали відрізнялися між групами цукру і контролю, що свідчить про змінену інцентівну нейросигналізацію.",
+            "Результати допомагають пояснити механізми мотивованого харчування, але мають інтерпретуватися в контексті конкретних умов експерименту."
+          ]
+        },
+        "fr": {
+          "title": "Une consommation quotidienne de sucre a accru la force motivationnelle des signaux associés malgré une préférence inchangée pour la boisson",
+          "summary": "Les chercheurs rapportent que, dans leur étude, la consommation quotidienne d’une boisson sucrée a renforcé la motivation comportementale envers des signaux associés sans modifier la préférence explicite pour la boisson ; les réponses cérébrales aux signaux différaient entre les groupes sucre et contrôle, suggérant des processus d’incitation altérés.",
+          "whyItMatters": "Le travail éclaire la manière dont une exposition répétée au sucre peut modifier les réponses motivationnelles et neuronales aux signaux liés à l’alimentation, un mécanisme susceptible d’influencer le comportement alimentaire, mais le contexte expérimental et le dessin de l’étude limitent la traduction directe des résultats aux régimes humains à long terme.",
+          "takeaways": [
+            "L’exposition quotidienne au sucre a augmenté la motivation déclenchée par des indices même si l’appréciation explicite n’a pas changé.",
+            "Les réponses neuronales aux indices différaient entre les groupes sucre et contrôle, impliquant une altération du signalement d’incitation dans le cerveau.",
+            "Les résultats aident à comprendre des mécanismes de l’alimentation motivée mais doivent être interprétés selon les conditions expérimentales spécifiques."
+          ]
+        },
+        "de": {
+          "title": "Täglicher Zuckerkonsum erhöhte die motivationale Wirkung assoziierter Hinweise trotz unveränderter Getränkepräferenz",
+          "summary": "Forscher berichteten, dass der tägliche Konsum eines zuckerhaltigen Getränks die Verhaltensmotivation gegenüber assoziierten Hinweisen erhöhte, ohne die explizite Präferenz für das Getränk zu verändern; die Hirnreaktionen auf Hinweise unterschieden sich zwischen Zucker‑ und Kontrollgruppen, was auf veränderte Incentive‑Prozesse hinweist.",
+          "whyItMatters": "Die Arbeit beleuchtet, wie wiederholte Zuckerexposition motivationale und neuronale Reaktionen auf Nahrungsreize verändern kann — ein Mechanismus, der Essverhalten beeinflussen könnte — doch experimenteller Kontext und Studiendesign begrenzen, wie direkt die Befunde auf langfristige menschliche Ernährungsweisen übertragbar sind.",
+          "takeaways": [
+            "Tägliche Zuckerexposition steigerte cue‑getriebene Motivation, auch wenn das explizite Gefallen unverändert blieb.",
+            "Neuronale Reaktionen auf den Hinweis unterschieden sich zwischen Zucker‑ und Kontrollgruppen, was auf veränderte Anreizsignale im Gehirn hindeutet.",
+            "Die Ergebnisse erklären Mechanismen des motivierten Essens, sollten aber im Kontext der spezifischen experimentellen Bedingungen interpretiert werden."
+          ]
+        },
+        "pt-br": {
+          "title": "Consumo diário de açúcar aumentou o apelo motivacional de pistas associadas, apesar da preferência explícita inalterada pela bebida",
+          "summary": "Pesquisadores relataram que, em seu estudo, o consumo diário de uma bebida adoçada aumentou a motivação comportamental em relação a pistas associadas sem alterar a preferência explícita pela bebida; as respostas cerebrais às pistas diferiram entre os grupos açúcar e controle, sugerindo processos de incentivo alterados.",
+          "whyItMatters": "O trabalho esclarece como a exposição repetida ao açúcar pode mudar respostas motivacionais e neurais a pistas alimentares, um mecanismo que pode influenciar o comportamento alimentar, mas o contexto experimental e o desenho do estudo limitam a forma como as descobertas se traduzem diretamente para dietas humanas de longo prazo.",
+          "takeaways": [
+            "A exposição diária ao açúcar aumentou a motivação desencadeada por pistas mesmo quando a preferência explícita não mudou.",
+            "As respostas neurais à pista diferiram entre os grupos açúcar e controle, implicando sinalização de incentivo cerebral alterada.",
+            "Os resultados ajudam a explicar mecanismos do comer motivado, mas devem ser interpretados no contexto das condições experimentais específicas."
+          ]
+        },
+        "hu": {
+          "title": "Napi cukorfogyasztás növelte a hozzá kapcsolódó jelzések motiváló erejét anélkül, hogy a készítmény iránti kifejezett preferencia megváltozott volna",
+          "summary": "A kutatók arról számoltak be, hogy vizsgálatukban a naponta fogyasztott cukrozott ital növelte a hozzá kapcsolódó jelzések irányába mutatott viselkedési motivációt anélkül, hogy megváltozott volna a készítmény kifejezett preferenciája; az agyi válaszok a jelzésekre különböztek a cukor- és a kontrollcsoport között, ami megváltozott ösztönzési folyamatokra utal.",
+          "whyItMatters": "A munka rávilágít arra, hogyan alakíthatja a rendszeres cukorexpozíció a motivációs és neurális válaszokat az étellel kapcsolatos jelzésekre — egy olyan mechanizmus, amely befolyásolhatja az étkezési viselkedést, de a kísérleti környezet és a vizsgálat felépítése korlátozza, hogy ezeket az eredményeket milyen közvetlenül lehet a hosszú távú emberi étrendre alkalmazni.",
+          "takeaways": [
+            "A napi cukorexpozíció növelte a jelzések által vezérelt motivációt még akkor is, ha a kifejezett tetszés nem változott.",
+            "Az agyi válaszok különböztek a jelzésre a cukor- és a kontrollcsoport között, ami megváltozott ösztönzési jelzést sejtet.",
+            "Az eredmények segítenek megérteni a motivált étkezés mechanizmusait, de az adott kísérleti feltételek kontextusában kell értelmezni őket."
+          ]
+        },
+        "ar": {
+          "title": "تناول السكر يوميًا زاد من جاذبية الإشارات المرتبطة به رغم عدم تغيير التفضيل الظاهر للمشروب",
+          "summary": "أفاد الباحثون أنه في دراستهم أدى الاستهلاك اليومي لمشروب محلى بالسكر إلى زيادة الدافع السلوكي تجاه الإشارات المرتبطة به دون تغيير التفضيل الصريح للمشروب؛ كما اختلفت استجابات الدماغ لتلك الإشارات بين مجموعتي السكر والضابطة، ما يوحي بتغير في عمليات الحافز.",
+          "whyItMatters": "تسلّط الدراسة الضوء على كيفية تَشكّل التعرض المتكرر للسكر لاستجابات دافعية وعصبية تجاه إشارات الطعام، وهو آلية قد تؤثر على سلوك الأكل، لكن سياق التجربة وتصميم الدراسة يحددان مدى إمكانية تعميم النتائج على الأنظمة الغذائية البشرية الطويلة الأمد.",
+          "takeaways": [
+            "زاد التعرض اليومي للسكر الدافع الذي تثيره الإشارات حتى عندما لم يتغير الإعجاب الظاهر بالمشروب.",
+            "اختلفت استجابات الدماغ للإشارة بين مجموعتي السكر والضابطة، مما يوحي بتغير في إشارة الحافز الدماغية.",
+            "تساعد النتائج في تفسير آليات الأكل المدفوع بالدافع لكن يجب تفسيرها ضمن شروط التجربة المحددة."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=repeated-sugar-exposure-reshapes-cue-potentiated-motivation-witho-f777f003fc67",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/repeated-sugar-exposure-reshapes-cue-potentiated-motivation-witho-f777f003fc67-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/repeated-sugar-exposure-reshapes-cue-potentiated-motivation-witho-f777f003fc67-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Daily sugar intake increased motivational pull of associated cues despite unchanged beverage preference.\nStory summary: Researchers reported that in their study, daily consumption of a sugar-sweetened beverage heightened behavioral motivation toward associated cues without altering explicit preference for the beverage; brain responses to cues differed between sugar and control groups, suggesting altered incentive processes..\nCategory: Behavioral neuroscience / Nutrition.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
     },
     {
       "id": "fda-adds-another-player-in-alk-positive-lung-cancer-e714d910cd01",
@@ -146283,6 +147353,270 @@
     }
   ],
   "motivationalStories": [
+    {
+      "id": "2026-12-02-motivation-1-story-1",
+      "category": "meal-planning",
+      "languages": {
+        "en": {
+          "title": "Plan one lunch",
+          "story": "Maria started planning just one lunch each week instead of overhauling everything. She picked a simple sandwich and a side she enjoyed, logged the ingredients, and noticed how small choices added up over several days. When a day went off-script, she logged honestly and learned what triggered impulse snacks. Tracking helped her spot patterns and make gentle swaps, not to be perfect but to make everyday meals feel a little more intentional.",
+          "habit": "Plan and log one meal the night before.",
+          "appCta": "Open Calorie Bank Credit and track today."
+        },
+        "es": {
+          "title": "Planifica un almuerzo",
+          "story": "María empezó planificando solo un almuerzo cada semana en lugar de cambiarlo todo de golpe. Eligió un sándwich sencillo y un acompañamiento que le gustaba, anotó los ingredientes y vio cómo las pequeñas decisiones sumaban con los días. Cuando una jornada se desviaba, registraba con sinceridad y detectó qué le impulsaba a picar. Llevar el control le ayudó a ver patrones y a hacer pequeños cambios con calma, sin buscar la perfección, solo para que las comidas fueran más intencionales.",
+          "habit": "Planifica y registra una comida la noche anterior.",
+          "appCta": "Abre Calorie Bank Credit y regístralo hoy."
+        },
+        "ru": {
+          "title": "Спланируй один обед",
+          "story": "Марина начала с того, что планировала всего один обед в неделю, вместо того чтобы менять всё сразу. Она выбрала простой бутерброд и гарнир по вкусу, внесла ингредиенты в учет и заметила, как мелкие решения складываются со временем. Если день шел не по плану, Марина честно записывала изменения и понимала, что вызывает перекусы. Отслеживание помогло увидеть привычки и мягко подправить выбор, без стремления к идеалу, просто чтобы принимать решения осознаннее.",
+          "habit": "Спланируй и запиши одну еду заранее.",
+          "appCta": "Открой Calorie Bank Credit и начни отслеживать сегодня."
+        },
+        "uk": {
+          "title": "Сплануй один обід",
+          "story": "Марія почала з простого: планувала лише один обід на тиждень замість глобальних змін. Вона обрала простий сендвіч і улюблений гарнір, занесла інгредієнти в облік і помітила, як дрібні вибори складаються з часом. Коли день ішов не за планом, вона чесно записувала все й зрозуміла, що провокує перекуси. Відстеження допомогло помітити патерни і м’яко підкоригувати вибір, не прагнучи ідеалу, а роблячи харчування більш усвідомленим.",
+          "habit": "Плануй і записуй одну їжу наперед.",
+          "appCta": "Відкрий Calorie Bank Credit і відстежуй сьогодні."
+        },
+        "fr": {
+          "title": "Planifier un déjeuner",
+          "story": "Marie a commencé par planifier un seul déjeuner par semaine, sans tout changer d’un coup. Elle a choisi un sandwich simple et un accompagnement qu’elle aimait, noté les ingrédients et constaté comment ces petits choix s’accumulaient. Quand un jour sortait du cadre, elle consignait honnêtement ce qui s’était passé et identifiait ses envies de grignoter. Le suivi lui a permis de repérer des tendances et d’ajuster en douceur, sans chercher la perfection, juste pour manger de façon plus intentionnelle.",
+          "habit": "Planifiez et enregistrez un repas la veille.",
+          "appCta": "Ouvrez Calorie Bank Credit et suivez aujourd’hui."
+        },
+        "de": {
+          "title": "Plane ein Mittagessen",
+          "story": "Maria begann damit, nur ein Mittagessen pro Woche zu planen, statt alles auf einmal zu ändern. Sie wählte ein einfaches Sandwich und eine Beilage, trug die Zutaten ein und bemerkte, wie sich kleine Entscheidungen über Tage summierten. Wenn ein Tag anders lief, protokollierte sie ehrlich und entdeckte, was zu spontanen Snacks führte. Das Tracking half ihr, Muster zu erkennen und kleine Anpassungen vorzunehmen — nicht perfekt, sondern bewusster bei den Alltagsentscheidungen.",
+          "habit": "Plane und protokolliere eine Mahlzeit am Vorabend.",
+          "appCta": "Öffne Calorie Bank Credit und tracke heute."
+        },
+        "pt-br": {
+          "title": "Plane um almoço",
+          "story": "Mariana começou planejando apenas um almoço por semana em vez de mudar tudo de uma vez. Escolheu um sanduíche simples e um acompanhamento que gostava, registrou os ingredientes e percebeu como pequenas escolhas se somavam ao longo dos dias. Quando um dia fugia ao plano, ela registrava com honestidade e notava os gatilhos dos lanchinhos. Acompanhar ajudou a identificar padrões e fazer ajustes suaves, sem buscar perfeição, apenas deixando as refeições do dia a dia mais intencionais.",
+          "habit": "Planeje e registre uma refeição na noite anterior.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje."
+        },
+        "hu": {
+          "title": "Tervezd meg az ebédet",
+          "story": "Mária azzal kezdte, hogy hetente egyszer megtervezett egy ebédet, ahelyett, hogy mindent egyszerre változtatott volna meg. Kiválasztott egy egyszerű szendvicset és egy kedvenc köretet, beírta az összetevőket, és észrevette, hogyan adódnak össze a kis döntések. Ha valami közbejött, őszintén rögzítette a változást, és felismerte, mi indítja el a nassolást. A naplózás segített mintákat látni és finoman módosítani, nem a tökéletességre törekedve, csak tudatosabban.",
+          "habit": "Tervezd meg és jegyezd fel az egyik étkezést előző este.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma követni."
+        },
+        "ar": {
+          "title": "خطط لوجبة الغداء",
+          "story": "بدأت مريم بتخطيط وجبة غداء واحدة في الأسبوع بدلًا من تغيير كل شيء دفعة واحدة. اختارت ساندوتشًا بسيطًا وجانبًا تحبه، وسجلت المكونات ولاحظت كيف تتراكم الخيارات الصغيرة عبر الأيام. عندما خرج يوم عن المخطط، كانت تُسجل بصراحة ما حدث وتتعرف على محفزات الوجبات الخفيفة. ساعدها التتبع على رؤية نمط سلوكها وإجراء تعديلات لطيفة، دون سعي للكمال، بل لجعل الوجبات اليومية أكثر قصدًا.",
+          "habit": "خطط وسجّل وجبة واحدة ليلةً مسبقًا.",
+          "appCta": "افتح Calorie Bank Credit وسجّل اليوم."
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-1-story-1-motivation-1.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-1-story-1-motivation-1.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Plan one lunch.\nStory: Maria started planning just one lunch each week instead of overhauling everything. She picked a simple sandwich and a side she enjoyed, logged the ingredients, and noticed how small choices added up over several days. When a day went off-script, she logged honestly and learned what triggered impulse snacks. Tracking helped her spot patterns and make gentle swaps, not to be perfect but to make everyday meals feel a little more intentional..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-02-motivation-2-story-2",
+      "category": "honest-logging",
+      "languages": {
+        "en": {
+          "title": "Honest snack check-in",
+          "story": "Omar used to skip logging snacks because they felt small. He started a simple rule: anything he ate between meals gets a quick note. That small change made it easier to spot evenings when stress led to extra bites. Instead of judging himself, he used the log to experiment — swapping a handful of nuts some nights or adding a short walk after dinner. The habit of honest logging gave him useful information and a calm way to adjust habits over time.",
+          "habit": "Write down every snack, even small ones.",
+          "appCta": "Open Calorie Bank Credit and track today."
+        },
+        "es": {
+          "title": "Registra ese snack",
+          "story": "Omar solía no registrar los snacks porque le parecían insignificantes. Empezó una regla sencilla: todo lo que come entre comidas merece una nota rápida. Ese pequeño cambio le ayudó a detectar las noches en que el estrés provocaba picoteos. En lugar de culparse, usó el registro para probar alternativas: un puñado de frutos secos algunas noches o caminar un poco tras la cena. El hábito de anotar con honestidad le dio datos útiles y una forma serena de ajustar sus hábitos.",
+          "habit": "Anota cada tentempié, incluso los pequeños.",
+          "appCta": "Abre Calorie Bank Credit y registra hoy."
+        },
+        "ru": {
+          "title": "Честный учёт перекусов",
+          "story": "Омар раньше не записывал перекусы, потому что они казались неважными. Он ввёл простое правило: всё, что съел между приёмами пищи, нужно быстро записать. Это небольшое изменение помогло заметить вечера, когда стресс приводил к лишним укусам. Вместо упрёков он стал использовать журнал для экспериментов — иногда орехи, иногда короткая прогулка после ужина. Привычка честно записывать дала полезные данные и спокойный способ корректировать повседневные выборы.",
+          "habit": "Записывайте все перекусы, даже мелкие.",
+          "appCta": "Открой Calorie Bank Credit и начни отслеживать сегодня."
+        },
+        "uk": {
+          "title": "Чесний облік перекусів",
+          "story": "Омар раніше не записував перекуси, бо вони здавалися неважливими. Він встановив просте правило: усе, що з’їв між прийомами їжі, — швидка записка. Це маленьке правило допомогло помітити вечори, коли стрес провокував зайве. Замість осуду він почав експериментувати — іноді жменя горіхів, іноді коротка прогулянка після вечері. Звичка чесно записувати дала корисні дані і спокійний спосіб коригувати харчові звички.",
+          "habit": "Записуй кожний перекус, навіть маленький.",
+          "appCta": "Відкрий Calorie Bank Credit і відстежуй сьогодні."
+        },
+        "fr": {
+          "title": "Noter les en-cas",
+          "story": "Omar ne notait pas ses en-cas, les trouvant trop petits. Il a mis en place une règle simple : tout ce qu’il mange entre les repas mérite une brève entrée. Ce petit changement lui a permis de repérer les soirées où le stress le poussait à grignoter. Plutôt que de se blâmer, il a utilisé le suivi pour tester des alternatives — une poignée de noix certains soirs ou une courte promenade après le dîner. Noter honnêtement lui a donné des informations utiles et une manière sereine d’ajuster ses habitudes.",
+          "habit": "Notez chaque en-cas, même petit.",
+          "appCta": "Ouvrez Calorie Bank Credit et suivez aujourd’hui."
+        },
+        "de": {
+          "title": "Snacks ehrlich notieren",
+          "story": "Omar hat Snacks oft nicht protokolliert, weil sie klein wirkten. Er führte eine einfache Regel ein: alles, was zwischen den Mahlzeiten gegessen wird, wird kurz notiert. Diese kleine Änderung zeigte ihm Abende, an denen Stress zu zusätzlichem Knabbern führte. Statt sich selbst Vorwürfe zu machen, nutzte er das Protokoll zum Experimentieren — mal eine Handvoll Nüsse, mal ein kurzer Spaziergang nach dem Essen. Ehrliches Aufschreiben gab ihm nützliche Erkenntnisse und einen ruhigen Weg, Gewohnheiten anzupassen.",
+          "habit": "Schreib jeden Snack auf, auch kleine.",
+          "appCta": "Öffne Calorie Bank Credit und tracke heute."
+        },
+        "pt-br": {
+          "title": "Registre os lanches",
+          "story": "Omar costumava não registrar lanches porque pareciam pequenos. Criou uma regra simples: tudo o que comer entre as refeições merece uma anotação rápida. Essa mudança ajudou a identificar noites em que o estresse levava a beliscar mais. Em vez de se culpar, ele usou o registro para testar alternativas — um punhado de castanhas em algumas noites ou uma caminhada curta após o jantar. O hábito de anotar com honestidade deu informações úteis e um jeito calmo de ajustar hábitos.",
+          "habit": "Anote todo lanche, mesmo os pequenos.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje."
+        },
+        "hu": {
+          "title": "Írd le a nassolást",
+          "story": "Omar korábban kihagyta a nassolásokat a naplóból, mert aprónak tűntek. Bevezetett egy egyszerű szabályt: bármi, amit étkezések között megeszik, gyorsan jegyezze fel. Ez a kis változtatás segített észrevenni azokat az estéket, amikor a stressz több falatot hozott. Ahelyett, hogy hibáztatta volna magát, a naplót kísérletezésre használta — egy marék dió néha, máskor egy rövid séta vacsora után. Az őszinte feljegyzés hasznos információkat adott és nyugodt módot a szokások finomítására.",
+          "habit": "Jegyezd fel minden nassolást, még a kicsit is.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma követni."
+        },
+        "ar": {
+          "title": "سجل الوجبات الخفيفة",
+          "story": "كان عمر يتجاهل تسجيل الوجبات الخفيفة لأنها بدت صغيرة. وضع قاعدة بسيطة: أي شيء يأكله بين الوجبات يُسجل بسرعة. هذا التغيير الصغير ساعده في ملاحظة الأمسيات التي يقودها فيها التوتر إلى تناول المزيد. بدلًا من لوم نفسه، استخدم السجل لتجربة بدائل — حفنة من المكسرات أحيانًا أو مشي قصير بعد العشاء. عادة التسجيل الصادق أعطته معلومات مفيدة وطريقة هادئة لتعديل العادات مع الوقت.",
+          "habit": "دوّن كل وجبة خفيفة، حتى الصغيرة.",
+          "appCta": "افتح Calorie Bank Credit وسجّل اليوم."
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-2-story-2-motivation-2.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-2-story-2-motivation-2.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Honest snack check-in.\nStory: Omar used to skip logging snacks because they felt small. He started a simple rule: anything he ate between meals gets a quick note. That small change made it easier to spot evenings when stress led to extra bites. Instead of judging himself, he used the log to experiment — swapping a handful of nuts some nights or adding a short walk after dinner. The habit of honest logging gave him useful information and a calm way to adjust habits over time..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-02-motivation-3-story-3",
+      "category": "social-eating",
+      "languages": {
+        "en": {
+          "title": "Estimating at gatherings",
+          "story": "Sofia enjoys dinners with friends but felt discouraged about tracking when plates were shared. She began estimating portions—half a dish here, a small scoop there—and logging what felt closest to reality. Over time she realized those estimates gave clearer insight than skipping entries. The log showed which meals left her satisfied and which prompted late snacking, so she could adjust future choices. Sofia learned tracking doesn’t require perfection, just practical, honest notes that help guide small changes.",
+          "habit": "Estimate and log portions at shared meals.",
+          "appCta": "Open Calorie Bank Credit and track today."
+        },
+        "es": {
+          "title": "Estimaciones en reuniones",
+          "story": "Sofía disfruta las cenas con amigos, pero se desanimaba de registrar cuando los platos eran para compartir. Empezó a estimar porciones: la mitad de un plato aquí, una cucharada pequeña allá, y anotarlo según lo más aproximado. Con el tiempo descubrió que esas estimaciones ofrecían más claridad que saltarse el registro. El historial le mostró qué comidas la dejaban satisfecha y cuáles le provocaban picar después, así que pudo ajustar elecciones futuras. Sofía aprendió que registrar no exige perfección, sino notas prácticas y honestas.",
+          "habit": "Estima y registra porciones en comidas compartidas.",
+          "appCta": "Abre Calorie Bank Credit y regístralo hoy."
+        },
+        "ru": {
+          "title": "Оценка на посиделках",
+          "story": "София любит ужины с друзьями, но неохотно вела учёт при общем блюде. Она стала прикидывать порции — половина блюда там, маленькая ложка здесь — и записывать приблизительно. Со временем поняла, что такие оценки дают больше информации, чем пропуски в журнале. Записи показали, какие блюда оставляют сытость, а какие провоцируют поздние перекусы, и она могла корректировать выбор. София поняла, что отслеживание не требует идеала, а лишь практичных и честных заметок.",
+          "habit": "Приблизительно оценивайте и записывайте порции при совместных трапезах.",
+          "appCta": "Открой Calorie Bank Credit и начни отслеживать сегодня."
+        },
+        "uk": {
+          "title": "Оцінка на зборах",
+          "story": "Софія любить вечері з друзями, але їй було важко відстежувати, коли страви розділяють на всіх. Вона почала приблизно оцінювати порції — половина страви тут, невелика ложка там — й записувати найближчий варіант. З часом помітила, що такі оцінки дають більше інформації, ніж пропуски в записах. Журнал показав, які страви давали насичення, а які спонукали до вечірніх перекусів, і допоміг коригувати вибір. Софія зрозуміла: відстеження не вимагає досконалості, а чесних нотаток.",
+          "habit": "Приблизно оцінюй і записуй порції під час спільних трапез.",
+          "appCta": "Відкрий Calorie Bank Credit і відстежуй сьогодні."
+        },
+        "fr": {
+          "title": "Estimer en soirée",
+          "story": "Sofia aime les dîners entre amis, mais elle hésitait à suivre quand les plats étaient partagés. Elle a commencé à estimer les portions — la moitié d’un plat ici, une petite cuillère là — et à noter ce qui lui semblait le plus proche de la réalité. Avec le temps, ces estimations lui ont apporté plus de clarté que de ne rien inscrire. Le suivi a montré quelles repas la rassasient et lesquels entraînent des grignotages tardifs, lui permettant d’ajuster ses choix. Sofia a compris que suivre n’exige pas la perfection, juste des notes pratiques et honnêtes.",
+          "habit": "Estimez et consignez les portions lors de repas partagés.",
+          "appCta": "Ouvrez Calorie Bank Credit et suivez aujourd’hui."
+        },
+        "de": {
+          "title": "Schätzen bei Treffen",
+          "story": "Sofia genießt Abendessen mit Freunden, war aber frustriert, wenn bei geteilten Platten das Tracking schwierig war. Sie begann, Portionen zu schätzen — hier die Hälfte, dort ein kleiner Löffel — und das Naheliegendste einzutragen. Mit der Zeit erkannte sie, dass diese Schätzungen mehr Klarheit brachten als Auslassungen. Das Protokoll zeigte, welche Gerichte satt machten und welche zu spätem Snacken führten, sodass sie künftige Entscheidungen anpassen konnte. Sofia lernte: Tracking braucht keine Perfektion, sondern ehrliche, praktische Einträge.",
+          "habit": "Schätze und protokolliere Portionen bei geteilten Mahlzeiten.",
+          "appCta": "Öffne Calorie Bank Credit und tracke heute."
+        },
+        "pt-br": {
+          "title": "Estimando em encontros",
+          "story": "Sofia gosta de jantares com amigos, mas se desanimava de registrar quando os pratos eram compartilhados. Começou a estimar porções — metade de um prato aqui, uma colher pequena ali — e anotar o que parecia mais próximo da realidade. Com o tempo percebeu que essas estimativas forneciam mais clareza do que pular entradas. O registro mostrou quais refeições a deixavam satisfeita e quais levavam a beliscar à noite, permitindo ajustar escolhas futuras. Sofia aprendeu que registrar não exige perfeição, apenas notas honestas e práticas.",
+          "habit": "Estime e registre porções em refeições compartilhadas.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje."
+        },
+        "hu": {
+          "title": "Becsülés közös étkezéseknél",
+          "story": "Sofia szeret baráti vacsorákat, de frusztrálta, ha közös tányérok esetén követni kellett. Elkezdte a porsionok becslését — itt a fele, ott egy kevés — és beírta a legvalószínűbb értéket. Idővel rájött, hogy ezek a becslések több információt adnak, mint ha kiugrana az adat. A napló megmutatta, mely ételek tartották jóllakottnak, és melyek vezettek esti nassoláshoz, így tudta korrigálni a következő választásokat. Sofia megtanulta: a követés nem a tökéletességről szól, hanem az őszinte, használható jegyzetekről.",
+          "habit": "Becsüld meg és jegyezd fel a porciókat közös étkezéseknél.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma követni."
+        },
+        "ar": {
+          "title": "تقدير أثناء التجمعات",
+          "story": "سوفيا تستمتع بعشاء الأصدقاء لكنها كانت تتردد في التتبع عندما تُشارك الأطباق. بدأت بتقدير الحصص — نصف طبق هنا، ملعقة صغيرة هناك — وتسجيل ما يبدو أقرب للحقيقة. مع الوقت اكتشفت أن هذه التقديرات تعطي معلومات أوضح من ترك السجلات. أظهر لها السجل أي الوجبات تُشعرها بالشبع وأيها تحفز الوجبات الخفيفة لاحقًا، فتمكنت من تعديل اختياراتها لاحقًا. تعلمت أن التتبع لا يحتاج للكمال، بل لملاحظات عملية وصادقة.",
+          "habit": "قدّر وسجّل الحصص في الوجبات المشتركة.",
+          "appCta": "افتح Calorie Bank Credit وسجّل اليوم."
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-3-story-3-motivation-3.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-3-story-3-motivation-3.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Estimating at gatherings.\nStory: Sofia enjoys dinners with friends but felt discouraged about tracking when plates were shared. She began estimating portions—half a dish here, a small scoop there—and logging what felt closest to reality. Over time she realized those estimates gave clearer insight than skipping entries. The log showed which meals left her satisfied and which prompted late snacking, so she could adjust future choices. Sofia learned tracking doesn’t require perfection, just practical, honest notes that help guide small changes..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-02-motivation-4-story-4",
+      "category": "small-adjustments",
+      "languages": {
+        "en": {
+          "title": "Tiny swaps, steady progress",
+          "story": "Ethan tracked his meals for two weeks and noticed his afternoon beverages added more than he thought. Rather than cutting drinks out, he tried small swaps: sparkling water some days, a smaller glass on others. He logged how he felt afterward and whether his energy stayed steady. Those tiny, reversible changes helped him build confidence in adjusting habits without pressure. The log became a low-stakes experiment space where data guided small decisions, not a test of willpower.",
+          "habit": "Try one small swap for a week and log how it feels.",
+          "appCta": "Open Calorie Bank Credit and track today."
+        },
+        "es": {
+          "title": "Pequeños cambios, buen rumbo",
+          "story": "Iván registró sus comidas durante dos semanas y notó que las bebidas de la tarde sumaban más de lo que pensaba. En lugar de eliminarlas, probó pequeños cambios: agua con gas algunos días, vaso más pequeño otros. Anotó cómo se sentía después y si su energía se mantenía. Esos ajustes pequeños y reversibles le dieron confianza para cambiar hábitos sin presión. El registro se volvió un espacio para experimentar con baja tensión, donde los datos orientaban decisiones pequeñas, no una prueba de fuerza de voluntad.",
+          "habit": "Prueba un pequeño cambio por una semana y registra cómo te sientes.",
+          "appCta": "Abre Calorie Bank Credit y regístralo hoy."
+        },
+        "ru": {
+          "title": "Маленькие замены, плавный прогресс",
+          "story": "Егор вёл учёт питания две недели и заметил, что послеполуденные напитки дают больше, чем он думал. Вместо того чтобы отказываться от них, он делал небольшие замены: газированная вода несколько дней, меньший стакан в другие дни. Он записывал, как себя чувствует и держится ли энергия. Эти маленькие, обратимые изменения добавили уверенности в корректировке привычек без давления. Журнал стал местом для спокойных экспериментов, где данные помогают принимать маленькие решения, а не мериться силой воли.",
+          "habit": "Попробуйте одну маленькую замену на неделю и запишите ощущения.",
+          "appCta": "Открой Calorie Bank Credit и начни отслеживать сегодня."
+        },
+        "uk": {
+          "title": "Маленькі заміни, постійний рух",
+          "story": "Іван відстежував їжу два тижні й помітив, що післяобідні напої давали більше калорій, ніж він думав. Замість відмови він спробував невеликі заміни: газована вода кілька днів, менший стакан в інші дні. Він записував свої відчуття і чи тримається енергія. Ці дрібні, зворотні зміни додали впевненості у коригуванні звичок без тиску. Журнал став простором для експериментів, де дані підказують маленькі рішення, а не випробування сили волі.",
+          "habit": "Спробуй одну маленьку заміну на тиждень і записуй відчуття.",
+          "appCta": "Відкрий Calorie Bank Credit і відстежуй сьогодні."
+        },
+        "fr": {
+          "title": "Petits changements, progrès régulier",
+          "story": "Martin a suivi ses repas pendant deux semaines et a constaté que ses boissons de l’après-midi comptaient plus qu’il ne le pensait. Plutôt que de les supprimer, il a essayé de petits ajustements : de l'eau pétillante certains jours, un verre plus petit d’autres fois. Il a noté comment il se sentait ensuite et si son énergie restait stable. Ces changements modestes et réversibles lui ont donné confiance pour ajuster ses habitudes sans pression. Le journal est devenu un espace d’expérimentation où les données guident de petites décisions.",
+          "habit": "Essayez un petit changement pendant une semaine et notez vos sensations.",
+          "appCta": "Ouvrez Calorie Bank Credit et suivez aujourd’hui."
+        },
+        "de": {
+          "title": "Kleine Änderungen, stetiger Fortschritt",
+          "story": "Ethan protokollierte seine Mahlzeiten zwei Wochen lang und bemerkte, dass seine Nachmittagsgetränke mehr ausmachten als gedacht. Statt sie zu streichen, probierte er kleine Änderungen: an manchen Tagen Sprudelwasser, an anderen ein kleineres Glas. Er notierte, wie er sich danach fühlte und ob seine Energie stabil blieb. Diese winzigen, umkehrbaren Änderungen stärkten sein Selbstvertrauen beim Anpassen von Gewohnheiten ohne Druck. Das Tagebuch wurde ein niedrigschwelliges Experimentierfeld, in dem Daten kleine Entscheidungen lenken — kein Test der Willenskraft.",
+          "habit": "Probiere eine kleine Änderung für eine Woche und notiere, wie es sich anfühlt.",
+          "appCta": "Öffne Calorie Bank Credit und tracke heute."
+        },
+        "pt-br": {
+          "title": "Pequenas trocas, progresso constante",
+          "story": "Lucas registrou suas refeições por duas semanas e percebeu que as bebidas da tarde somavam mais do que imaginava. Em vez de cortá‑las, tentou pequenas trocas: água com gás alguns dias, copo menor em outros. Ele anotou como se sentia depois e se a energia se mantinha. Essas mudanças pequenas e reversíveis deram confiança para ajustar hábitos sem pressão. O registro virou um espaço para experimentos de baixo risco, onde os dados orientam pequenas decisões, não uma prova de força de vontade.",
+          "habit": "Tente uma pequena troca por uma semana e registre como se sente.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje."
+        },
+        "hu": {
+          "title": "Apró cserék, folyamatos előrelépés",
+          "story": "Dávid két hétig követte az étkezéseit, és észrevette, hogy a délutáni italok többet számítanak, mint hitte. Ahelyett, hogy teljesen lemondott volna róluk, apró cseréket próbált: néha szénsavas vizet, máskor kisebb poharat. Feljegyezte, hogyan érezte magát utána, és megmaradt-e az energiaszintje. Ezek a kis, visszafordítható változtatások segítettek magabiztosságot építeni a szokások alakításában nyomás nélkül. A napló alacsony kockázatú kísérletezés helye lett, ahol az adatok vezetik a kis döntéseket.",
+          "habit": "Próbálj ki egy kis cserét egy hétig és jegyezd fel az érzést.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma követni."
+        },
+        "ar": {
+          "title": "تغييرات بسيطة، تقدم مستمر",
+          "story": "تابع خالد وجباته لمدة أسبوعين ولاحظ أن مشروبات بعد الظهر تضيف أكثر مما ظن. بدلاً من إلغاء المشروبات، جرّب تغييرات صغيرة: ماء غازي أحيانًا، كوب أصغر أحيانًا أخرى. سجّل كيف كان يشعر بعدها وإن حافظت طاقته. ساعدته تلك التغييرات الصغيرة والقابلة للعودة على اكتساب ثقة لتعديل عاداته بلا ضغط. أصبح السجل مكانًا للتجربة منخفضة المخاطر حيث تقود البيانات قرارات صغيرة بدل أن تكون اختبارًا لقوة الإرادة.",
+          "habit": "جرّب تغييرًا صغيرًا لمدة أسبوع وسجّل شعورك.",
+          "appCta": "افتح Calorie Bank Credit وسجّل اليوم."
+        }
+      },
+      "generatedAt": "2026-12-02T03:24:52.890Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-4-story-4-motivation-4.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-02-motivation-4-story-4-motivation-4.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Tiny swaps, steady progress.\nStory: Ethan tracked his meals for two weeks and noticed his afternoon beverages added more than he thought. Rather than cutting drinks out, he tried small swaps: sparkling water some days, a smaller glass on others. He logged how he felt afterward and whether his energy stayed steady. Those tiny, reversible changes helped him build confidence in adjusting habits without pressure. The log became a low-stakes experiment space where data guided small decisions, not a test of willpower..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
     {
       "id": "2026-11-30-motivation-1-s1",
       "category": "calorie_tracking",
