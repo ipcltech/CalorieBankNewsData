@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7d0ff"/>
+      <stop offset="0.55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9e8ff"/>
+    </linearGradient>
+    <clipPath id="imageClip">
+      <rect x="720" y="104" width="408" height="408" rx="42"/>
+    </clipPath>
+    <style>
+      .brand{font:700 30px Arial, sans-serif;fill:#7b61ff}
+      .label{font:800 22px Arial, sans-serif;fill:#7b61ff;text-transform:uppercase;letter-spacing:.8px}
+      .title{font:800 46px Arial, sans-serif;fill:#17212b}
+      .summary{font:500 25px Arial, sans-serif;fill:#4f6472}
+      .source{font:700 25px Arial, sans-serif;fill:#17212b}
+      .watermark{font:800 28px Arial, sans-serif;fill:#7b61ff}
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="36" y="36" width="1128" height="558" rx="38" fill="#ffffff" opacity=".88"/>
+  <rect x="60" y="60" width="1080" height="510" rx="30" fill="#ffffff"/>
+  <rect x="720" y="104" width="408" height="408" rx="42" fill="#d7d0ff"/>
+  <rect x="720" y="104" width="408" height="408" rx="42" fill="#d7d0ff" opacity=".95"/>
+  <path d="M860 190c-70 0-126 56-126 126 0 88 76 136 76 190h210c0-54 76-102 76-190 0-70-56-126-126-126-24 0-46 7-64 18-14-11-30-18-46-18Z" fill="#d7d0ff"/>
+  <path d="M834 270c28-42 86-30 88 18 34-25 86-2 82 42 44-6 68 44 38 78 18 34-10 76-48 72H818c-42 0-66-48-40-82-36-34-8-92 42-84-12-14-8-32 14-44Z" fill="#7b61ff" opacity=".9"/>
+  <path d="M838 338c52-20 86 20 70 70m44-92c36 20 42 64 14 94" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <rect x="720" y="448" width="408" height="64" rx="0" fill="#0f172a" opacity=".52" clip-path="url(#imageClip)"/>
+  <text x="72" y="100" class="brand">Calorie Bank Credit</text>
+  <text x="72" y="148" class="label">Maternal &amp; developmental neuroscience</text>
+  <text x="72" y="204" class="title">Study links maternal stress,</text><text x="72" y="260" class="title">breastmilk small extracellular</text><text x="72" y="316" class="title">vesicles and offspring hippocampal</text>
+  <text x="72" y="410" class="summary">Wei and colleagues report that maternal stress can</text><text x="72" y="444" class="summary">influence offspring cognition via small</text>
+  <text x="72" y="528" class="source">cell.com</text>
+  <text x="756" y="490" class="watermark" fill="#ffffff">www.calorie-bank.com</text>
+</svg>

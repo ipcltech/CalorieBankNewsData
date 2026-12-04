@@ -1,8 +1,927 @@
 {
-  "generatedAt": "2026-12-03T08:03:02.362Z",
+  "generatedAt": "2026-12-04T15:20:54.105Z",
   "sourceCount": 35,
   "availableSourceCount": 35,
   "articles": [
+    {
+      "id": "remote-support-can-help-older-people-with-health-conditions-recon-54a331785279",
+      "category": "Healthy ageing & mental health",
+      "sourceName": "medicalxpress.com",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-remote-older-people-health-conditions.html",
+      "sourceTitle": "Remote support can help older people with health conditions reconnect with daily life",
+      "publishedAt": "Fri, 04 Dec 2026 09:40:01 EST",
+      "languages": {
+        "en": {
+          "title": "Remote support may help older adults with multiple health conditions reconnect with daily life",
+          "summary": "A report on older people living with multiple health conditions notes many view depression as an inevitable part of ageing and hide difficulties to avoid burdening relatives. The article describes how remote support interventions can help these individuals reconnect with daily activities.",
+          "whyItMatters": "Remote support could expand access to mental‑health and social interventions for older adults who are isolated or reluctant to seek help in person. Effectiveness will depend on intervention type, accessibility, and whether services reach the populations most in need.",
+          "takeaways": [
+            "Older adults with multiple health conditions may underreport depression and decline supports to avoid burdening family (medicalxpress.com).",
+            "Remote support interventions are described as a way to help people reengage with daily life and address hidden distress.",
+            "Implementation considerations include digital access, tailoring to individual needs, and evidence for specific remote approaches.",
+            "This is a supportive‑care perspective; it does not replace clinical diagnosis or treatment where indicated."
+          ]
+        },
+        "es": {
+          "title": "El apoyo remoto puede ayudar a adultos mayores con múltiples condiciones de salud a reconectarse con la vida diaria",
+          "summary": "Un informe sobre personas mayores que viven con múltiples condiciones de salud señala que muchas consideran la depresión como una parte inevitable del envejecimiento y ocultan dificultades para evitar cargar a sus familiares. El artículo describe cómo las intervenciones de apoyo remoto pueden ayudar a estas personas a reconectarse con las actividades diarias.",
+          "whyItMatters": "El apoyo remoto podría ampliar el acceso a intervenciones de salud mental y sociales para adultos mayores que están aislados o reacios a buscar ayuda presencial. La eficacia dependerá del tipo de intervención, la accesibilidad y de si los servicios alcanzan a las poblaciones que más los necesitan.",
+          "takeaways": [
+            "Los adultos mayores con múltiples condiciones de salud pueden subinformar la depresión y rechazar apoyos para no cargar a la familia.",
+            "Las intervenciones de apoyo remoto se describen como una forma de ayudar a las personas a reengancharse con la vida diaria y abordar la angustia oculta.",
+            "Las consideraciones de implementación incluyen el acceso digital, la adaptación a necesidades individuales y la evidencia sobre enfoques remotos específicos.",
+            "Se trata de una perspectiva de atención de apoyo; no sustituye el diagnóstico clínico ni el tratamiento cuando esté indicado."
+          ]
+        },
+        "ru": {
+          "title": "Удалённая поддержка может помочь пожилым людям с множественными заболеваниями вернуться к повседневной жизни",
+          "summary": "В отчёте о пожилых людях с множественными заболеваниями отмечается, что многие воспринимают депрессию как неизбежную часть старения и скрывают трудности, чтобы не обременять родственников. В статье описывается, как удалённые методы поддержки могут помочь таким людям заново включиться в повседневную деятельность.",
+          "whyItMatters": "Удалённая поддержка может расширить доступ к психосоциальным вмешательствам для пожилых людей, которые изолированы или не хотят обращаться за очной помощью. Эффективность будет зависеть от типа вмешательства, доступности и того, достигают ли услуги тех, кто в них больше всего нуждается.",
+          "takeaways": [
+            "Пожилые люди с множественными заболеваниями могут недооценивать или скрывать депрессию и отказываться от помощи, чтобы не обременять семью.",
+            "Удалённые интервенции описываются как способ помочь людям вновь вовлечься в повседневную жизнь и справиться со скрытой дистрессом.",
+            "При реализации важно учитывать цифровой доступ, индивидуальную настройку и доказательную базу по конкретным удалённым подходам.",
+            "Это взгляд с позиции поддерживающего ухода; он не заменяет клиническую диагностику или лечение, когда это необходимо."
+          ]
+        },
+        "uk": {
+          "title": "Дистанційна підтримка може допомогти літнім людям із кількома захворюваннями знову включитися у щоденне життя",
+          "summary": "У доповіді про літніх людей із кількома станами здоров'я зазначається, що багато хто сприймає депресію як невід'ємну частину старіння і приховує труднощі, щоб не обтяжувати родичів. У статті описуються, як інтервенції дистанційної підтримки можуть допомогти цим людям відновити участь у повсякденній діяльності.",
+          "whyItMatters": "Дистанційна підтримка може розширити доступ до психосоціальних інтервенцій для літніх людей, які ізольовані або не бажають звертатися за допомогою особисто. Ефективність залежатиме від типу втручання, доступності та того, чи досягають послуги тих, хто найбільше потребує допомоги.",
+          "takeaways": [
+            "Літні люди з кількома захворюваннями можуть недооцінювати або приховувати депресію, щоб не бути тягарем для родини.",
+            "Описані дистанційні інтервенції можуть допомогти людям заново залучитися до щоденних справ і впоратися з прихованим стресом.",
+            "Реалізація потребує врахування цифрового доступу, індивідуального налаштування та наявних доказів щодо конкретних дистанційних підходів.",
+            "Це центрована на підтримці перспектива; вона не замінює клінічну діагностику або лікування, коли це необхідно."
+          ]
+        },
+        "fr": {
+          "title": "Le soutien à distance peut aider les personnes âgées souffrant de multiples affections à se reconnecter à la vie quotidienne",
+          "summary": "Un rapport sur des personnes âgées vivant avec plusieurs problèmes de santé note que beaucoup considèrent la dépression comme une partie inévitable du vieillissement et cachent leurs difficultés pour ne pas alourdir leurs proches. L'article décrit comment des interventions de soutien à distance peuvent aider ces personnes à se réengager dans les activités quotidiennes.",
+          "whyItMatters": "Le soutien à distance pourrait élargir l'accès aux interventions de santé mentale et sociales pour les personnes âgées isolées ou réticentes à chercher de l'aide en personne. L'efficacité dépendra du type d'intervention, de l'accessibilité et de la capacité des services à atteindre les populations les plus nécessiteuses.",
+          "takeaways": [
+            "Les personnes âgées atteintes de plusieurs affections peuvent sous‑déclarer la dépression et refuser des soutiens pour ne pas être un fardeau pour la famille.",
+            "Les interventions de soutien à distance sont présentées comme un moyen d'aider les personnes à se réengager dans la vie quotidienne et à aborder une détresse cachée.",
+            "La mise en œuvre doit tenir compte de l'accès numérique, de l'adaptation aux besoins individuels et des preuves pour des approches spécifiques à distance.",
+            "Il s'agit d'une perspective de soins de soutien ; elle ne remplace pas un diagnostic ou un traitement clinique lorsque ceux‑ci sont indiqués."
+          ]
+        },
+        "de": {
+          "title": "Fernunterstützung kann älteren Menschen mit mehreren Gesundheitsproblemen helfen, sich wieder am Alltag zu beteiligen",
+          "summary": "Ein Bericht über ältere Menschen mit mehreren Gesundheitsproblemen stellt fest, dass viele Depression als unvermeidbaren Teil des Alterns ansehen und Schwierigkeiten verbergen, um Angehörige nicht zu belasten. Der Artikel beschreibt, wie Fernunterstützungs‑Interventionen diesen Personen helfen können, sich wieder an täglichen Aktivitäten zu beteiligen.",
+          "whyItMatters": "Fernunterstützung könnte den Zugang zu psychosozialen Interventionen für ältere, isolierte Menschen erweitern oder für solche, die ungern persönlich Hilfe suchen. Die Wirksamkeit hängt von Art der Intervention, Zugänglichkeit und davon ab, ob die Angebote die am meisten bedürftigen Gruppen erreichen.",
+          "takeaways": [
+            "Ältere Erwachsene mit mehreren Gesundheitsproblemen melden Depressionen möglicherweise seltener und lehnen Hilfen ab, um Angehörige nicht zu belasten (medicalxpress.com).",
+            "Fernunterstützungs‑Interventionen werden als Möglichkeit beschrieben, Menschen wieder in Alltagsaktivitäten einzubinden und verstecktes Leid anzugehen.",
+            "Bei der Umsetzung sind digitale Zugänglichkeit, individuelle Anpassung und Evidenz für bestimmte Fernansätze zu berücksichtigen.",
+            "Das ist eine Perspektive zur unterstützenden Versorgung und ersetzt keine klinische Diagnose oder Behandlung, wenn diese angezeigt ist."
+          ]
+        },
+        "pt-br": {
+          "title": "Apoio remoto pode ajudar idosos com múltiplas condições de saúde a se reconectar com a vida diária",
+          "summary": "Um relatório sobre pessoas idosas que vivem com múltiplas condições de saúde observa que muitas veem a depressão como parte inevitável do envelhecimento e escondem dificuldades para não sobrecarregar parentes. O artigo descreve como intervenções de apoio remoto podem ajudar essas pessoas a voltar a participar das atividades diárias.",
+          "whyItMatters": "O apoio remoto pode ampliar o acesso a intervenções de saúde mental e sociais para idosos isolados ou relutantes em buscar ajuda presencial. A eficácia dependerá do tipo de intervenção, da acessibilidade e de o serviço alcançar as populações mais necessitadas.",
+          "takeaways": [
+            "Idosos com múltiplas condições de saúde podem subnotificar depressão e recusar apoios para evitar sobrecarregar a família (medicalxpress.com).",
+            "Intervenções de apoio remoto são descritas como forma de ajudar as pessoas a se reengajarem nas atividades diárias e a enfrentar sofrimento oculto.",
+            "Considerações para implementação incluem acesso digital, adaptação às necessidades individuais e evidências sobre abordagens remotas específicas.",
+            "Trata‑se de uma perspectiva de cuidado de apoio; não substitui diagnóstico ou tratamento clínico quando indicado."
+          ]
+        },
+        "hu": {
+          "title": "Táv‑támogatás segíthet az idősebb, több betegséggel élő embereknek újra kapcsolódni a mindennapi élethez",
+          "summary": "Egy jelentés szerint sok, több krónikus betegséggel élő idősebb személy a depressziót az öregedés elkerülhetetlen részének tekinti és rejtegeti nehézségeit, hogy ne terhelje hozzátartozóit. A cikk bemutatja, hogyan segíthetnek a táv‑támogatásos beavatkozások ezeknek az embereknek abban, hogy ismét részt vegyenek a napi tevékenységekben.",
+          "whyItMatters": "A táv‑támogatás bővítheti a mentális egészséghez és társas beavatkozásokhoz való hozzáférést olyan idősek számára, akik elszigeteltek vagy vonakodnak személyesen segítséget kérni. A hatékonyság az egyes beavatkozások típusától, hozzáférhetőségétől és attól függ, hogy a szolgáltatások elérik‑e a leginkább rászoruló csoportokat.",
+          "takeaways": [
+            "A több krónikus betegséggel élő idősebb felnőttek gyakran aluljelentik a depressziót és visszautasítják a támogatást, hogy ne terheljék családjukat (medicalxpress.com).",
+            "A táv‑támogatásos beavatkozásokat leírják, mint módot arra, hogy segítsenek az embereknek újra bekapcsolódni a napi életbe és kezeljék a rejtett szorongást.",
+            "A megvalósításnál figyelembe kell venni a digitális hozzáférést, az egyéni igények szerinti személyre szabást és az adott távmegközelítések hatékonyságára vonatkozó bizonyítékot.",
+            "Ez támogató ellátási nézőpont; nem helyettesíti a szakmai diagnózist vagy szükség szerinti kezelést."
+          ]
+        },
+        "ar": {
+          "title": "الدعم عن بُعد قد يساعد كبار السن الذين يعانون من حالات صحية متعددة على إعادة الانخراط في الحياة اليومية",
+          "summary": "تشير تقارير حول كبار السن الذين يعيشون مع حالات صحية متعددة إلى أن كثيرين يعتبرون الاكتئاب جزءًا لا مفر منه من الشيخوخة ويخفون صعوباتهم لتجنب إثقال كاهل الأقارب. يصف المقال كيف يمكن لتدخلات الدعم عن بُعد أن تساعد هؤلاء الأشخاص على إعادة الانخراط في الأنشطة اليومية.",
+          "whyItMatters": "يمكن أن يوسّع الدعم عن بُعد الوصول إلى تدخلات الصحة النفسية والاجتماعية لكبار السن المعزولين أو المترددين في طلب المساعدة شخصيًا. وتعتمد الفعالية على نوع التدخل، وإمكانية الوصول إليه، وما إذا كانت الخدمات تصل إلى الفئات الأشد حاجة.",
+          "takeaways": [
+            "قد يقلل كبار السن المصابون بحالات صحية متعددة من الإفصاح عن الاكتئاب ويرفضون الدعم لتفادي إثقال كاهل العائلة (medicalxpress.com).",
+            "تُعرض تدخلات الدعم عن بُعد كوسيلة لمساعدة الناس على إعادة الانخراط في الحياة اليومية ومعالجة الضيق المخفي.",
+            "عند التطبيق يجب مراعاة الوصول الرقمي والتكييف وفق الاحتياجات الفردية والأدلة على فعالية النهج البعيد المحدد.",
+            "هذا منظور للرعاية الداعمة؛ ولا يغني عن التشخيص السريري أو العلاج عند وجود الحاجة."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=remote-support-can-help-older-people-with-health-conditions-recon-54a331785279",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/remote-support-can-help-older-people-with-health-conditions-recon-54a331785279-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/remote-support-can-help-older-people-with-health-conditions-recon-54a331785279-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Remote support may help older adults with multiple health conditions reconnect with daily life.\nStory summary: A report on older people living with multiple health conditions notes many view depression as an inevitable part of ageing and hide difficulties to avoid burdening relatives. The article describes how remote support interventions can help these individuals reconnect with daily activities..\nCategory: Healthy ageing & mental health.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-can-8418883c45f2",
+      "category": "AI in cancer detection",
+      "sourceName": "cam.ac.uk",
+      "sourceUrl": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+      "sourceTitle": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
+      "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "languages": {
+        "en": {
+          "title": "AI model identified all confirmed kidney cancers in a UK screening trial",
+          "summary": "A UK real‑world screening trial reported that an artificial‑intelligence tool detected every case of confirmed kidney cancer identified in the study. The trial notes early kidney tumours are often asymptomatic and that no reliable blood or urine screening test currently exists, making imaging‑based detection important.",
+          "whyItMatters": "Early detection of kidney tumours can improve curability, so tools that improve identification during imaging could affect screening and diagnostic workflows. Results from a real‑world trial are an important step beyond laboratory testing, but implementation depends on further validation, clinical integration and assessment of false positives, harms and cost.",
+          "takeaways": [
+            "Report from a UK cancer screening trial found an AI tool detected all confirmed kidney cancers in that study (cam.ac.uk).",
+            "Early kidney cancers are often asymptomatic; imaging is a primary way they are found today.",
+            "Real‑world trial results are promising but do not by themselves prove the tool is ready for broad clinical screening—validation, independent replication, and evaluation of harms and workflow impact are needed.",
+            "Source: University of Cambridge research report; details on trial size, follow‑up and specificity were not provided in the summary."
+          ]
+        },
+        "es": {
+          "title": "Modelo de IA identificó todos los cánceres de riñón confirmados en un ensayo de cribado en el Reino Unido",
+          "summary": "Un ensayo de cribado en condiciones reales en el Reino Unido informó que una herramienta de inteligencia artificial detectó todos los casos de cáncer de riñón confirmados identificados en el estudio. El ensayo señala que los tumores renales tempranos suelen ser asintomáticos y que actualmente no existe una prueba de cribado fiable en sangre o orina, lo que hace importante la detección basada en imágenes.",
+          "whyItMatters": "La detección temprana de tumores renales puede mejorar la curabilidad, por lo que las herramientas que mejoran la identificación durante las pruebas por imagen podrían influir en los flujos de trabajo de cribado y diagnóstico. Los resultados de un ensayo en condiciones reales son un paso importante más allá de las pruebas de laboratorio, pero su implementación depende de validaciones adicionales, la integración clínica y la evaluación de falsos positivos, daños y coste.",
+          "takeaways": [
+            "Un informe de un ensayo de cribado oncológico en el Reino Unido encontró que una herramienta de IA detectó todos los cánceres de riñón confirmados en ese estudio.",
+            "Los cánceres renales tempranos suelen ser asintomáticos; hoy en día la imagenología es una de las principales vías por las que se detectan.",
+            "Los resultados de un ensayo en condiciones reales son prometedores pero no prueban por sí solos que la herramienta esté lista para un cribado clínico amplio: se necesita validación, replicación independiente y evaluación de daños e impacto en los flujos de trabajo.",
+            "Fuente: informe de investigación de la Universidad de Cambridge; en el resumen no se facilitaron detalles sobre el tamaño del ensayo, el seguimiento ni la especificidad."
+          ]
+        },
+        "ru": {
+          "title": "Модель ИИ выявила все подтверждённые случаи рака почки в скрининговом исследовании в Великобритании",
+          "summary": "В скрининговом исследовании в реальных условиях в Великобритании сообщается, что инструмент искусственного интеллекта обнаружил каждый подтверждённый случай рака почки, выявленный в исследовании. Авторы отмечают, что ранние опухоли почки часто протекают бессимптомно и в настоящее время не существует надёжного теста для скрининга в крови или моче, поэтому важна диагностика с помощью визуализации.",
+          "whyItMatters": "Ранняя диагностика опухолей почки может повысить шансы на излечение, поэтому инструменты, улучшающие выявление при визуализации, могут повлиять на практику скрининга и диагностики. Результаты исследования в реальных условиях — важный шаг за пределы лабораторных тестов, но внедрение зависит от дальнейшей валидации, клинической интеграции и оценки ложноположительных результатов, вреда и затрат.",
+          "takeaways": [
+            "Отчёт по британскому скрининговому исследованию рака показал, что инструмент ИИ обнаружил все подтверждённые случаи рака почки в этом исследовании.",
+            "Ранние раки почки часто протекают бессимптомно; сегодня их в основном обнаруживают с помощью визуализационных методов.",
+            "Результаты исследования в реальных условиях многообещающи, но сами по себе не доказывают готовность инструмента к массовому клиническому скринингу — необходима валидация, независимая репликация и оценка вреда и воздействия на рабочие процессы.",
+            "Источник: отчёт исследователей Кембриджского университета; в резюме не указаны подробности о размере исследования, длительности наблюдения и специфичности."
+          ]
+        },
+        "uk": {
+          "title": "Модель ШІ виявила всі підтверджені випадки раку нирки в британському скринінговому випробуванні",
+          "summary": "У реальному скринінговому випробуванні у Великій Британії повідомили, що інструмент на основі штучного інтелекту виявив кожен підтверджений випадок раку нирки, ідентифікований у дослідженні. У випробуванні зазначають, що ранні пухлини нирок часто не дають симптомів, а надійного тесту крові чи сечі для скринінгу наразі немає, тому важлива візуалізація для виявлення.",
+          "whyItMatters": "Раннє виявлення пухлин нирки може підвищити шанс на лікування, тому інструменти, що покращують ідентифікацію під час візуалізаційних досліджень, можуть вплинути на схеми скринінгу та діагностики. Результати з реального клінічного середовища є важливим кроком за межами лабораторних умов, але впровадження залежатиме від подальшої валідації, інтеграції в клінічну практику та оцінки хибнопозитивних результатів, потенційної шкоди і вартості.",
+          "takeaways": [
+            "Звіт із британського скринінгового випробування повідомив, що інструмент ШІ виявив усі підтверджені випадки раку нирки в цьому дослідженні.",
+            "Ранні раки нирок часто перебігають без симптомів; сьогодні їх зазвичай виявляють за допомогою візуалізаційних методів.",
+            "Результати реального випробування багатообіцяючі, але самі по собі не доводять готовність інструмента до широкого клінічного використання — потрібні додаткова валідація, незалежні відтворення та оцінка шкоди й впливу на робочі процеси.",
+            "Джерело: дослідницький звіт університету Кембриджу; у резюме не наведено деталей про розмір вибірки, подальше спостереження та специфічність."
+          ]
+        },
+        "fr": {
+          "title": "Un modèle d'IA a identifié tous les cancers du rein confirmés dans un essai de dépistage au Royaume‑Uni",
+          "summary": "Dans un essai de dépistage en conditions réelles au Royaume‑Uni, un outil basé sur l'intelligence artificielle a détecté chaque cas de cancer du rein confirmé identifié dans l'étude. Le rapport souligne que les tumeurs rénales précoces sont souvent asymptomatiques et qu'il n'existe actuellement aucun test sanguin ou urinaire de dépistage fiable, rendant la détection par imagerie importante.",
+          "whyItMatters": "La détection précoce des tumeurs rénales peut améliorer la curabilité, donc des outils qui améliorent l'identification lors d'examens d'imagerie pourraient modifier les parcours de dépistage et de diagnostic. Les résultats d'un essai en conditions réelles constituent une étape importante au‑delà des tests en laboratoire, mais la mise en œuvre dépendra de validations supplémentaires, de l'intégration clinique et de l'évaluation des faux positifs, des préjudices potentiels et des coûts.",
+          "takeaways": [
+            "Un rapport d'un essai de dépistage au Royaume‑Uni a trouvé qu'un outil d'IA a détecté tous les cancers du rein confirmés dans cette étude.",
+            "Les cancers rénaux précoces sont souvent asymptomatiques ; l'imagerie reste un moyen principal de les détecter aujourd'hui.",
+            "Les résultats en conditions réelles sont prometteurs mais ne prouvent pas à eux seuls que l'outil est prêt pour un dépistage clinique large — il faut validation, réplication indépendante et évaluation des dommages et de l'impact sur le flux de travail.",
+            "Source : rapport de recherche de l'Université de Cambridge ; le résumé ne précisait pas la taille de l'essai, le suivi ni la spécificité."
+          ]
+        },
+        "de": {
+          "title": "KI‑Modell identifizierte alle bestätigten Nierenkrebserkrankungen in einer britischen Screening‑Studie",
+          "summary": "In einer realen britischen Screening‑Studie wurde berichtet, dass ein KI‑Werkzeug jede in der Studie bestätigte Nierenkrebs‑Erkrankung erkannte. Die Studie weist darauf hin, dass frühe Nierentumoren häufig asymptomatisch sind und es derzeit keinen verlässlichen Blut‑ oder Urintest zum Screening gibt, sodass die bildgebende Erkennung wichtig bleibt.",
+          "whyItMatters": "Eine frühere Erkennung von Nierentumoren kann die Heilbarkeit verbessern; Werkzeuge, die die Identifikation bei Bildgebung verbessern, könnten daher Einfluss auf Screening‑ und Diagnoseabläufe haben. Ergebnisse aus realen Studien gehen über Laborprüfungen hinaus, aber eine Umsetzung hängt von weiterer Validierung, klinischer Integration sowie der Bewertung von falsch‑positiven Befunden, möglichen Schäden und Kosten ab.",
+          "takeaways": [
+            "Ein Bericht aus einer britischen Krebs‑Screening‑Studie stellt fest, dass ein KI‑Werkzeug in dieser Studie alle bestätigten Nierenkrebserkrankungen erkannte.",
+            "Frühe Nierenkrebserkrankungen sind oft symptomfrei; Bildgebung ist heute ein Hauptweg, wie sie gefunden werden.",
+            "Ergebnisse aus realen Studien sind vielversprechend, beweisen aber nicht allein, dass das Werkzeug für ein breites klinisches Screening einsatzbereit ist — es braucht Validierung, unabhängige Replikation und Bewertung von Schäden und Auswirkungen auf Arbeitsabläufe.",
+            "Quelle: Forschungsbericht der University of Cambridge; in der Zusammenfassung wurden keine Angaben zur Studiengröße, Nachbeobachtungsdauer oder Spezifität gemacht."
+          ]
+        },
+        "pt-br": {
+          "title": "Modelo de IA identificou todos os cânceres renais confirmados em um ensaio de rastreamento no Reino Unido",
+          "summary": "Um ensaio de rastreamento em ambiente real no Reino Unido relatou que uma ferramenta de inteligência artificial detectou todos os casos de câncer renal confirmados identificados no estudo. O estudo observa que tumores renais iniciais costumam ser assintomáticos e que atualmente não existe um teste de sangue ou urina confiável para rastreamento, tornando a detecção por imagem importante.",
+          "whyItMatters": "A detecção precoce de tumores renais pode melhorar a possibilidade de cura; portanto, ferramentas que aumentem a identificação durante exames por imagem podem influenciar fluxos de trabalho de rastreamento e diagnóstico. Resultados de um ensaio em contexto real são um passo além de testes em laboratório, mas a implementação depende de validação adicional, integração clínica e avaliação de falsos positivos, danos e custos.",
+          "takeaways": [
+            "Relatório de um ensaio de rastreamento de câncer no Reino Unido indicou que uma ferramenta de IA detectou todos os cânceres renais confirmados nesse estudo.",
+            "Cânceres renais iniciais frequentemente não apresentam sintomas; a detecção por imagem é hoje uma das principais formas de identificação.",
+            "Resultados de ensaios em contexto real são promissores, mas não provam por si só que a ferramenta está pronta para uso clínico amplo — são necessárias validação, replicação independente e avaliação de impactos e riscos.",
+            "Fonte: relatório de pesquisa da University of Cambridge; o resumo não forneceu detalhes sobre o tamanho do ensaio, acompanhamento ou especificidade."
+          ]
+        },
+        "hu": {
+          "title": "Egy MI‑modell azonosított minden megerősített veserákot egy brit szűrővizsgálatban",
+          "summary": "Egy brit, valós világon végzett szűrővizsgálat szerint egy mesterséges intelligencia eszköz a tanulmányban megállapított minden megerősített veserák esetet észlelte. A vizsgálat megjegyzi, hogy a korai vesedaganatok gyakran tünetmentesek, és jelenleg nincs megbízható vér‑ vagy vizeletalapú szűrőteszt, ezért a képalkotás alapú felismerés fontos szerepet játszik.",
+          "whyItMatters": "A vesedaganatok korai felismerése javíthatja a gyógyíthatóság esélyét, így a képalkotás során azonosítást javító eszközök befolyásolhatják a szűrési és diagnosztikai munkafolyamatokat. A valós világon végzett vizsgálat eredményei lépést jelentenek a laboratóriumi teszteken túli bizonyíték felé, de a bevezetés további validálást, klinikai integrációt és a téves pozitívokkal, károkkal és költségekkel kapcsolatos értékelést igénylik.",
+          "takeaways": [
+            "Egy brit rákszűrési vizsgálat szerint egy MI‑eszköz a tanulmányban megfigyelt összes, megerősített veserák esetet észlelte (cam.ac.uk).",
+            "A korai veserákok gyakran tünetmentesek; ma elsősorban képalkotó eljárásokkal találják őket.",
+            "A valós világra kiterjedő eredmények ígéretesek, de önmagukban nem bizonyítják, hogy az eszköz készen áll a széles körű klinikai szűrésre—szükséges a további validálás, független ismétlés és a járulékos hatások, valamint a munkafolyamatra gyakorolt hatás értékelése.",
+            "Forrás: Cambridge Egyetem kutatási jelentése; a rövid összefoglaló nem adott részletes adatot a vizsgálat méretéről, utánkövetésről és a specificitásról."
+          ]
+        },
+        "ar": {
+          "title": "نموذج ذكاء اصطناعي كشف جميع حالات سرطان الكلى المؤكدة في تجربة فحص بالمملكة المتحدة",
+          "summary": "أفادت تجربة فحص في العالم الحقيقي بالمملكة المتحدة أن أداةٍ تعمل بالذكاء الاصطناعي كشفت كل حالة سرطان كلى تم تأكيدها في الدراسة. وتشير التجربة إلى أن أورام الكلى المبكرة غالبًا ما تكون خالية من الأعراض، وأنه لا يوجد حاليًا اختبار فحص موثوق بالدم أو البول، ما يجعل الكشف القائم على التصوير ذا أهمية.",
+          "whyItMatters": "يمكن أن يؤدي الكشف المبكر عن أورام الكلى إلى تحسين قابلية العلاج، لذا قد تؤثر الأدوات التي تحسّن التعرف عليها أثناء الفحص التصويري على سير العمل في الفحص والتشخيص. تمثل نتائج تجربة في العالم الحقيقي خطوة مهمة بعد الاختبارات المخبرية، لكن التطبيق العملي يتطلب مزيدًا من التحقق، ودمجًا سريريًا، وتقييمًا للنتائج الإيجابية الكاذبة، والأضرار، والتكاليف.",
+          "takeaways": [
+            "تقرير من تجربة فحص للسرطان في المملكة المتحدة وجد أن أداة ذكاء اصطناعي رصدت جميع حالات سرطان الكلى المؤكدة في تلك الدراسة (cam.ac.uk).",
+            "غالبًا ما تكون سرطانات الكلى المبكرة بلا أعراض؛ والتصوير الطبي هو الطريقة الرئيسية لاكتشافها اليوم.",
+            "نتائج التجربة الواقعية واعدة لكنها لا تثبت بمفردها أن الأداة جاهزة للفحص السريري العام—مطلوب التحقق الإضافي، والتكرار المستقل، وتقييم الأضرار وتأثيرها على سير العمل.",
+            "المصدر: تقرير بحثي من جامعة كامبريدج؛ الملخص لم يذكر تفاصيل حول حجم التجربة أو المتابعة أو الحساسية النوعية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-can-8418883c45f2",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-can-8418883c45f2-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-can-8418883c45f2-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: AI model identified all confirmed kidney cancers in a UK screening trial.\nStory summary: A UK real‑world screening trial reported that an artificial‑intelligence tool detected every case of confirmed kidney cancer identified in the study. The trial notes early kidney tumours are often asymptomatic and that no reliable blood or urine screening test currently exists, making imaging‑based detection important..\nCategory: AI in cancer detection.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "this-ancient-herbal-remedy-could-make-it-easier-to-drink-less-alc-9657d65aeea6",
+      "category": "Traditional & complementary medicine",
+      "sourceName": "sciencedaily.com",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+      "sourceTitle": "This ancient herbal remedy could make it easier to drink less alcohol",
+      "publishedAt": "Fri, 04 Dec 2026 02:33:12 EST",
+      "languages": {
+        "en": {
+          "title": "Standardized kudzu extract reduced binge‑drinking frequency in a 120‑person study",
+          "summary": "Researchers at UC San Francisco studied 120 adults with alcohol use disorder and found that taking a standardized kudzu extract before anticipated heavy drinking episodes led to fewer binge‑drinking events compared with placebo, according to the report.",
+          "whyItMatters": "If reproducible, an herb‑derived product that reduces binge episodes could be a complementary option in strategies to reduce harmful drinking. However, evidence from a single trial needs replication, details on safety and longer‑term outcomes, and it should not replace established treatments or medical advice.",
+          "takeaways": [
+            "A randomized study of 120 adults with alcohol use disorder tested a standardized kudzu extract versus placebo and reported reduced frequency of binge drinking (sciencedaily.com).",
+            "This is an example of a study testing a traditional remedy with a standardized preparation in people—useful but preliminary.",
+            "Limitations include the single study setting, the need for replication, and the necessity to evaluate safety, optimal dosing, and long‑term effects before broader recommendation.",
+            "This does not endorse self‑treatment; people should consult healthcare providers about alcohol use disorder and available therapies."
+          ]
+        },
+        "es": {
+          "title": "Extracto estandarizado de kudzu redujo la frecuencia de atracones en un estudio de 120 personas",
+          "summary": "Investigadores de la Universidad de California en San Francisco estudiaron a 120 adultos con trastorno por consumo de alcohol y encontraron que tomar un extracto estandarizado de kudzu antes de episodios previstos de consumo excesivo condujo a menos episodios de atracones en comparación con placebo, según el informe.",
+          "whyItMatters": "Si se reproduce, un producto derivado de una planta que reduce los episodios de atracones podría ser una opción complementaria en estrategias para disminuir el consumo dañino de alcohol. Sin embargo, la evidencia de un solo ensayo necesita replicación, información sobre seguridad y resultados a largo plazo, y no debería reemplazar tratamientos establecidos o el consejo médico.",
+          "takeaways": [
+            "Un ensayo aleatorizado con 120 adultos con trastorno por consumo de alcohol probó un extracto estandarizado de kudzu frente a placebo y reportó una reducción de la frecuencia de atracones.",
+            "Es un ejemplo de un estudio que prueba un remedio tradicional con una preparación estandarizada en personas: útil pero preliminar.",
+            "Las limitaciones incluyen tratarse de un único ensayo, la necesidad de replicación y la evaluación de seguridad, dosis óptimas y efectos a largo plazo antes de una recomendación más amplia.",
+            "Esto no respalda la autotratamiento; las personas deberían consultar a profesionales sanitarios sobre el trastorno por consumo de alcohol y las terapias disponibles."
+          ]
+        },
+        "ru": {
+          "title": "Стандартизированный экстракт кудзу снизил частоту эпизодов интенсивного употребления алкоголя в исследовании с 120 участниками",
+          "summary": "Исследователи из Калифорнийского университета в Сан‑Франциско изучили 120 взрослых с расстройством, связанным с употреблением алкоголя, и обнаружили, что приём стандартизированного экстракта кудзу перед ожидаемыми эпизодами интенсивного употребления алкоголя приводил к меньшему числу таких эпизодов по сравнению с плацебо, сообщается в отчёте.",
+          "whyItMatters": "Если результаты воспроизводимы, растительный продукт, который снижает число эпизодов злоупотребления, может быть дополнительным вариантом в стратегиях по уменьшению вредного употребления алкоголя. Однако данные одного исследования требуют репликации, уточнения по безопасности и долгосрочным исходам и не должны заменять установленное лечение или медицинские рекомендации.",
+          "takeaways": [
+            "Рандомизированное исследование с 120 взрослыми с расстройством, связанным с употреблением алкоголя, сравнивало стандартизированный экстракт кудзу с плацебо и сообщило о снижении частоты эпизодов интенсивного употребления алкоголя.",
+            "Это пример проверки традиционного средства в стандартизированной форме на людях — полезно, но предварительно.",
+            "Ограничения включают единичность исследования, необходимость репликации и оценки безопасности, оптимальной дозировки и долгосрочных эффектов перед широкими рекомендациями.",
+            "Это не одобряет самолечение; людям следует консультироваться с медицинскими специалистами по поводу расстройства, связанного с употреблением алкоголя, и доступных терапий."
+          ]
+        },
+        "uk": {
+          "title": "Стандартизований екстракт кудзу зменшив частоту запоїв у дослідженні за участю 120 осіб",
+          "summary": "Дослідники з Каліфорнійського університету в Сан‑Франциско вивчали 120 дорослих із розладом вживання алкоголю і повідомили, що прийом стандартизованого екстракту кудзу перед очікуваними епізодами інтенсивного вживання призвів до меншої кількості епізодів запоїв порівняно з плацебо.",
+          "whyItMatters": "Якщо результат відтворюється, продукт на основі рослини, що зменшує епізоди запоїв, може бути доповненням у стратегіях зниження шкідливого вживання алкоголю. Однак докази з одного випробування потребують повторення, з'ясування безпеки та довгострокових результатів, і не повинні замінювати встановлене лікування або медичні поради.",
+          "takeaways": [
+            "Рандомізоване дослідження 120 дорослих із розладом вживання алкоголю порівнювало стандартизований екстракт кудзу з плацебо і повідомило про зниження частоти запоїв.",
+            "Це приклад випробування традиційного засобу в стандартизованій формі на людях — корисно, але попередньо.",
+            "Обмеження включають одне дослідження, необхідність реплікації та потребу оцінити безпеку, оптимальні дози й довгострокові ефекти перед ширшими рекомендаціями.",
+            "Це не є заохоченням до самолікування; людям слід консультуватися з медичними працівниками щодо розладу вживання алкоголю та доступних терапій."
+          ]
+        },
+        "fr": {
+          "title": "Un extrait standardisé de kudzu a réduit la fréquence des consommations excessives d'alcool dans une étude de 120 personnes",
+          "summary": "Des chercheurs de l'Université de Californie à San Francisco ont étudié 120 adultes souffrant d'un trouble lié à l'usage d'alcool et ont constaté que la prise d'un extrait standardisé de kudzu avant des épisodes prévus de forte consommation entraînait moins d'épisodes de consommation excessive par rapport au placebo, selon le rapport.",
+          "whyItMatters": "Si ces résultats se reproduisent, un produit d'origine végétale qui réduit les épisodes de consommation excessive pourrait constituer une option complémentaire dans les stratégies de réduction des consommations nocives. Cependant, les preuves issues d'un seul essai nécessitent réplication, clarifications sur la sécurité et les effets à long terme, et ne doivent pas remplacer les traitements établis ni les conseils médicaux.",
+          "takeaways": [
+            "Une étude randomisée de 120 adultes avec trouble lié à l'usage d'alcool a comparé un extrait standardisé de kudzu au placebo et a rapporté une réduction de la fréquence des épisodes de consommation excessive.",
+            "C'est un exemple d'étude évaluant un remède traditionnel sous une préparation standardisée chez des humains — utile mais préliminaire.",
+            "Les limites incluent le fait qu'il s'agit d'une seule étude ; il faut la reproduire et évaluer la sécurité, le dosage optimal et les effets à long terme avant toute recommandation généralisée.",
+            "Cela n'encourage pas l'automédication ; les personnes devraient consulter des professionnels de santé au sujet du trouble lié à l'usage d'alcool et des traitements disponibles."
+          ]
+        },
+        "de": {
+          "title": "Standardisiertes Kudzu‑Extrakt reduzierte die Häufigkeit von Rauschtrinken in einer Studie mit 120 Personen",
+          "summary": "Forschende der UC San Francisco untersuchten 120 Erwachsene mit Alkoholgebrauchsstörung und fanden laut Bericht, dass die Einnahme eines standardisierten Kudzu‑Extrakts vor erwarteten starken Trinkepisoden im Vergleich zu Placebo zu weniger Episoden von Rauschtrinken führte.",
+          "whyItMatters": "Wenn die Ergebnisse reproduzierbar sind, könnte ein pflanzenbasiertes Produkt, das Rauschepisoden reduziert, eine ergänzende Option in Strategien zur Verringerung schädlichen Trinkens darstellen. Allerdings braucht es Replikation, Sicherheitsdaten und Informationen zu längerfristigen Ergebnissen; es sollte etablierte Behandlungen oder ärztlichen Rat nicht ersetzen.",
+          "takeaways": [
+            "Eine randomisierte Studie mit 120 Erwachsenen mit Alkoholgebrauchsstörung prüfte ein standardisiertes Kudzu‑Extrakt gegen Placebo und berichtete eine verringerte Häufigkeit von Rauschtrinken.",
+            "Dies ist ein Beispiel für eine Untersuchung eines traditionellen Heilmittels in standardisierter Form beim Menschen — nützlich, aber vorläufig.",
+            "Einschränkungen sind u. a. die einzelne Studie, der Bedarf an Replikation sowie die Notwendigkeit, Sicherheit, optimale Dosierung und Langzeiteffekte zu bewerten.",
+            "Das Ergebnis stellt keine Empfehlung zur Selbstbehandlung dar; Betroffene sollten mit Gesundheitsfachkräften über Alkoholgebrauchsstörung und verfügbare Therapien sprechen."
+          ]
+        },
+        "pt-br": {
+          "title": "Extrato padronizado de kudzu reduziu a frequência de episódios de binge drinking em estudo com 120 pessoas",
+          "summary": "Pesquisadores da UCSF estudaram 120 adultos com transtorno por uso de álcool e constataram, segundo o relatório, que tomar um extrato padronizado de kudzu antes de episódios de consumo pesado previstos levou a menos episódios de binge drinking em comparação com placebo.",
+          "whyItMatters": "Se reproduzível, um produto derivado de ervas que reduz episódios de binge poderia ser uma opção complementar em estratégias para reduzir o consumo prejudicial de álcool. No entanto, evidência vinda de um único ensaio precisa ser replicada; são necessários dados sobre segurança e efeitos a longo prazo, e não deve substituir tratamentos estabelecidos ou orientação médica.",
+          "takeaways": [
+            "Um estudo randomizado com 120 adultos com transtorno por uso de álcool testou um extrato padronizado de kudzu versus placebo e relatou redução na frequência de binge drinking.",
+            "Trata‑se de um exemplo de estudo que testa um remédio tradicional em preparação padronizada em pessoas — útil, mas preliminar.",
+            "Limitações incluem ser um único estudo, a necessidade de replicação e a avaliação de segurança, dose ótima e efeitos de longo prazo antes de recomendação ampla.",
+            "Isto não constitui incentivo à autotratamento; pessoas devem consultar profissionais de saúde sobre transtorno por uso de álcool e terapias disponíveis."
+          ]
+        },
+        "hu": {
+          "title": "Standardizált kudzu‑kivonat csökkentette a rohamjellegű alkoholfogyasztás gyakoriságát egy 120 fős vizsgálatban",
+          "summary": "A Kaliforniai Egyetem (San Francisco) kutatói 120, alkoholfogyasztási zavarral élő felnőttet vizsgáltak, és azt találták, hogy a várhatóan erős ivási alkalmak előtt bevett standardizált kudzu‑kivonat kevesebb rohamjellegű alkoholfogyasztási eseménnyel járt, a placebóhoz képest, a jelentés szerint.",
+          "whyItMatters": "Ha reprodukálhatók az eredmények, egy növényi eredetű termék, amely csökkenti a rohamokat, kiegészítő lehet a káros ivás csökkentésére irányuló stratégiákban. Azonban egyetlen vizsgálat eredményeit meg kell ismételni, részleteket kell megszerezni a biztonságról és a hosszabb távú hatásokról, és nem helyettesíti a bevett kezeléseket vagy orvosi tanácsot.",
+          "takeaways": [
+            "Egy randomizált vizsgálat 120 alkoholfogyasztási zavarral élő felnőttnél standardizált kudzu‑kivonatot hasonlított placebóhoz, és csökkentett rohamjellegű ivásgyakoriságot jelentett (sciencedaily.com).",
+            "Ez példa arra, hogy egy hagyományos gyógynövényt standardizált készítményként embereken vizsgáltak—hasznos eredmény, de előzetesnek tekintendő.",
+            "Korlátozások: egyetlen vizsgálat, szükség van ismétlésre, a biztonság, az optimális dózis és a hosszú távú hatások vizsgálatára, mielőtt szélesebb ajánlás adható.",
+            "Nem támogatja az öngyógyítást; az alkoholhasználati zavar kezelésével kapcsolatban konzultálni kell egészségügyi szakemberrel."
+          ]
+        },
+        "ar": {
+          "title": "مستخلص الكودزو المعياري خفّض تكرار الشرب المتقطع في دراسة على 120 شخصًا",
+          "summary": "درس باحثون من جامعة كاليفورنيا في سان فرانسيسكو 120 بالغًا يعانون من اضطراب تعاطي الكحول، ووجدوا أن تناول مستخلص الكودزو المعياري قبل الحلقات المتوقعة للشرب الثقيل أدى إلى أحداث شرب متقطعة أقل مقارنةً بالدواء الوهمي، وفقًا للتقرير.",
+          "whyItMatters": "إذا أمكن تكرار النتائج، فقد يكون منتج مشتق من نبات يقلل من نوبات الشرب المتقطع خيارًا تكميليًا في استراتيجيات تقليل الشرب الضار. ومع ذلك، فالأدلة المستندة إلى تجربة واحدة بحاجة إلى التكرار، ومعرفة تفصيلية عن السلامة والنتائج على المدى الطويل، ولا ينبغي أن تحل محل العلاجات القائمة أو النصيحة الطبية.",
+          "takeaways": [
+            "دراسة عشوائية شملت 120 بالغًا يعانون من اضطراب تعاطي الكحول اختبرت مستخلص كودزو معياريًا مقابل دواء وهمي وأبلغت عن انخفاض في تكرار الشرب المتقطع (sciencedaily.com).",
+            "هذا مثال على دراسة تطبق علاجًا تقليديًا بإعداد معياري على البشر—مفيد لكنه تمهيدي.",
+            "القيود تشمل كونه دراسة واحدة، والحاجة إلى التكرار، وضرورة تقييم السلامة والجرعة المثلى والتأثيرات طويلة الأمد قبل التوصية الأوسع.",
+            "هذا لا يروّج للعلاج الذاتي؛ يجب على الأشخاص استشارة مقدمي الرعاية الصحية بشأن اضطراب تعاطي الكحول والعلاجات المتاحة."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=this-ancient-herbal-remedy-could-make-it-easier-to-drink-less-alc-9657d65aeea6",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/this-ancient-herbal-remedy-could-make-it-easier-to-drink-less-alc-9657d65aeea6-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/this-ancient-herbal-remedy-could-make-it-easier-to-drink-less-alc-9657d65aeea6-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Standardized kudzu extract reduced binge‑drinking frequency in a 120‑person study.\nStory summary: Researchers at UC San Francisco studied 120 adults with alcohol use disorder and found that taking a standardized kudzu extract before anticipated heavy drinking episodes led to fewer binge‑drinking events compared with placebo, according to the report..\nCategory: Traditional & complementary medicine.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "could-eating-seaweed-help-lower-your-blood-pressure-58a83ddb6d46",
+      "category": "Nutrition & cardiovascular health",
+      "sourceName": "news-medical.net",
+      "sourceUrl": "https://www.news-medical.net/news/20261203/Could-eating-seaweed-help-lower-your-blood-pressure.aspx",
+      "sourceTitle": "Could eating seaweed help lower your blood pressure?",
+      "publishedAt": "Thu, 03 Dec 2026 19:21:00 -0500",
+      "languages": {
+        "en": {
+          "title": "Systematic review of human studies finds some favourable metabolic outcomes from whole seaweed, but evidence is mixed",
+          "summary": "A systematic review of 21 human studies reported that whole seaweed consumption may improve markers linked to metabolic syndrome—particularly blood pressure and blood lipids—with 71% of included studies reporting at least one favourable outcome. Most individual metabolic outcomes, however, showed no statistically significant change and study differences prevented firm conclusions about clinical benefits or effective intakes.",
+          "whyItMatters": "Seaweed could influence metabolic and cardiovascular markers in some studies, but heterogeneity across trials and limited consistent effects mean evidence is not definitive. Consumers and clinicians should view these findings as suggestive rather than conclusive and look for higher‑quality trials before making firm dietary recommendations.",
+          "takeaways": [
+            "Review of 21 human studies found some evidence that whole seaweed intake may favourably affect blood pressure and blood lipids, with 71% of studies reporting at least one positive outcome (news‑medical.net).",
+            "Most individual outcomes were not consistently statistically significant, and differences between studies limited conclusions about clinical benefit and effective doses.",
+            "Quality, duration, seaweed type and participant differences mean more rigorous, standardized trials are needed.",
+            "This evidence is preliminary and should not replace treatments for hypertension or cardiovascular disease."
+          ]
+        },
+        "es": {
+          "title": "Revisión sistemática de estudios humanos encuentra algunos resultados metabólicos favorables por consumo de algas enteras, pero la evidencia es heterogénea",
+          "summary": "Una revisión sistemática de 21 estudios en humanos informó que el consumo de algas enteras puede mejorar marcadores relacionados con el síndrome metabólico —particularmente la presión arterial y los lípidos sanguíneos—, con el 71% de los estudios incluidos reportando al menos un resultado favorable. Sin embargo, la mayoría de los resultados metabólicos individuales no mostraron cambios estadísticamente significativos y las diferencias entre estudios impidieron sacar conclusiones firmes sobre beneficios clínicos o ingestas efectivas.",
+          "whyItMatters": "Las algas podrían influir en marcadores metabólicos y cardiovasculares en algunos estudios, pero la heterogeneidad entre ensayos y los efectos inconsistentes limitan la evidencia. Consumidores y clínicos deben ver estos hallazgos como sugerentes más que concluyentes y esperar ensayos de mayor calidad antes de hacer recomendaciones dietéticas firmes.",
+          "takeaways": [
+            "Una revisión de 21 estudios humanos encontró cierta evidencia de que la ingesta de algas marinas enteras puede afectar favorablemente la presión arterial y los lípidos sanguíneos, con el 71% de los estudios informando al menos un resultado positivo.",
+            "La mayoría de los resultados individuales no fueron consistentemente estadísticamente significativos, y las diferencias entre estudios limitaron las conclusiones sobre beneficio clínico y dosis efectivas.",
+            "La calidad, la duración, el tipo de alga y las diferencias entre participantes implican la necesidad de ensayos más rigurosos y estandarizados.",
+            "Esta evidencia es preliminar y no debe sustituir tratamientos para la hipertensión o la enfermedad cardiovascular."
+          ]
+        },
+        "ru": {
+          "title": "Систематический обзор исследований на людях выявил некоторые благоприятные метаболические результаты после употребления цельных морских водорослей, но данные противоречивы",
+          "summary": "Систематический обзор 21 испытания на людях сообщил, что потребление цельных морских водорослей может улучшать маркёры, связанные с метаболическим синдромом — в частности артериальное давление и липидный профиль — при том, что в 71% включённых исследований сообщалось как минимум об одном благоприятном результате. Однако большинство отдельных метаболических показателей не демонстрировали статистически значимых изменений, а различия между исследованиями не позволяли сделать твёрдые выводы о клинической пользе или эффективных дозах.",
+          "whyItMatters": "Морские водоросли могут влиять на метаболические и сердечно‑сосудистые маркёры в некоторых исследованиях, но неоднородность данных и ограниченная согласованность результатов означают, что доказательства не являются окончательными. Потребители и клиницисты должны рассматривать эти находки как предварительные и ждать более качественных исследований перед формулированием твёрдых диетических рекомендаций.",
+          "takeaways": [
+            "Обзор 21 исследования на людях выявил некоторую поддержку влияния потребления цельных морских водорослей на снижение артериального давления и улучшение липидного профиля — в 71% исследований сообщалось по крайней мере об одном положительном результате.",
+            "Большинство отдельных исходов не были последовательно статистически значимыми, а различия между исследованиями ограничивали выводы о клинической пользе и эффективных дозах.",
+            "Качество исследований, их длительность, тип водорослей и особенности участников указывают на необходимость более строгих и стандартизированных испытаний.",
+            "Эти данные предварительные и не должны заменять лечение гипертензии или сердечно‑сосудистых заболеваний."
+          ]
+        },
+        "uk": {
+          "title": "Систематичний огляд людських досліджень виявляє деякі сприятливі метаболічні результати від споживання цілих морських водоростей, але докази неоднозначні",
+          "summary": "Систематичний огляд 21 людського дослідження повідомив, що вживання цілих морських водоростей може покращувати маркери, пов'язані з метаболічним синдромом — особливо кров'яний тиск і ліпіди крові — при цьому 71% включених досліджень повідомили щонайменше один сприятливий результат. Однак більшість окремих метаболічних показників не показали статистично значущих змін, і різниця між дослідженнями ускладнює остаточні висновки про клінічну користь чи ефективні дози.",
+          "whyItMatters": "Морські водорості можуть впливати на метаболічні і серцево‑судинні маркери в окремих дослідженнях, але гетерогенність випробувань і обмежена послідовність ефектів означають, що докази не є остаточними. Споживачам і клініцистам слід розглядати ці знахідки як підказки, а не висновки, і чекати на більш якісні дослідження перед тим, як робити тверді дієтичні рекомендації.",
+          "takeaways": [
+            "Огляд 21 людського дослідження виявив певні докази, що споживання цілих морських водоростей може позитивно впливати на кров'яний тиск та ліпідний профіль, причому 71% досліджень повідомили принаймні один позитивний результат.",
+            "Більшість окремих показників не були послідовно статистично значущими, а відмінності між дослідженнями обмежували висновки про клінічну користь та ефективні дози.",
+            "Якість, тривалість, тип водоростей та відмінності учасників означають, що потрібні більш строгі та стандартизовані випробування.",
+            "Ці докази є попередніми і не повинні замінювати лікування при гіпертонії чи серцево‑судинних захворюваннях."
+          ]
+        },
+        "fr": {
+          "title": "Revue systématique d'études humaines : certains effets métaboliques favorables avec les algues entières, mais les preuves sont mitigées",
+          "summary": "Une revue systématique de 21 études humaines a rapporté que la consommation d'algues entières pourrait améliorer des marqueurs liés au syndrome métabolique — en particulier la pression artérielle et les lipides sanguins — 71 % des études incluses ayant signalé au moins un résultat favorable. Toutefois, la plupart des résultats métaboliques individuels n'ont pas montré de changement statistiquement significatif et les différences entre les études empêchent de tirer des conclusions fermes sur les bénéfices cliniques ou les apports efficaces.",
+          "whyItMatters": "Les algues pourraient influencer certains marqueurs métaboliques et cardiovasculaires dans quelques études, mais l'hétérogénéité des essais et l'absence d'effets cohérents signifient que les preuves ne sont pas déterminantes. Consommateurs et cliniciens devraient considérer ces résultats comme suggestifs plutôt que conclusifs et attendre des essais de meilleure qualité avant de formuler des recommandations diététiques fermes.",
+          "takeaways": [
+            "La revue de 21 études humaines a trouvé des preuves que la consommation d'algues entières peut affecter favorablement la pression artérielle et les lipides sanguins, 71 % des études rapportant au moins un résultat positif.",
+            "La plupart des paramètres individuels n'étaient pas systématiquement significatifs, et les différences entre études limitaient les conclusions sur l'effet clinique et les doses efficaces.",
+            "La qualité, la durée, le type d'algues et la variabilité des participants signifient que des essais plus rigoureux et standardisés sont nécessaires.",
+            "Ces preuves sont préliminaires et ne doivent pas remplacer les traitements pour l'hypertension ou les maladies cardiovasculaires."
+          ]
+        },
+        "de": {
+          "title": "Systematische Übersichtsarbeit menschlicher Studien findet einige günstige Stoffwechseleffekte von ganzen Meeresalgen, die Evidenz ist jedoch uneinheitlich",
+          "summary": "Eine systematische Übersichtsarbeit zu 21 Humanstudien berichtete, dass der Verzehr ganzer Meeresalgen Marker des metabolischen Syndroms verbessern kann — insbesondere Blutdruck und Blutfette — wobei 71 % der eingeschlossenen Studien mindestens einen günstigen Befund berichteten. Die meisten einzelnen metabolischen Endpunkte zeigten jedoch keine statistisch signifikanten Veränderungen, und Unterschiede zwischen den Studien verhinderten eindeutige Schlussfolgerungen zu klinischen Vorteilen oder wirksamen Aufnahmemengen.",
+          "whyItMatters": "Meeresalgen könnten in einigen Studien Einfluss auf Stoffwechsel‑ und kardiovaskuläre Marker haben, aber Heterogenität zwischen den Studien und begrenzte konsistente Effekte bedeuten, dass die Evidenz nicht eindeutig ist. Konsumenten und Kliniker sollten diese Befunde als hinweisend, nicht als schlüssig ansehen und auf qualitativ hochwertigere Studien warten, bevor sie feste Ernährungsempfehlungen ableiten.",
+          "takeaways": [
+            "Eine Übersichtsarbeit von 21 Humanstudien fand Hinweise, dass der Verzehr ganzer Meeresalgen Blutdruck und Blutfette günstig beeinflussen kann; 71 % der Studien berichteten mindestens einen positiven Befund.",
+            "Die meisten einzelnen Outcomes waren nicht durchgängig statistisch signifikant, und Unterschiede zwischen den Studien schränken Schlussfolgerungen zu klinischem Nutzen und effektiven Dosen ein.",
+            "Qualität, Studiendauer, Algenart und Teilnehmerunterschiede erfordern strengere, standardisierte Studien.",
+            "Diese Evidenz ist vorläufig und sollte nicht anstelle von Therapien für Hypertonie oder Herz‑Kreislauf‑Erkrankungen genutzt werden."
+          ]
+        },
+        "pt-br": {
+          "title": "Revisão sistemática de estudos humanos encontra alguns efeitos metabólicos favoráveis de algas inteiras, mas evidência é mista",
+          "summary": "Uma revisão sistemática de 21 estudos em humanos relatou que o consumo de algas inteiras pode melhorar marcadores relacionados à síndrome metabólica — especialmente pressão arterial e lipídios sanguíneos — com 71% dos estudos incluídos reportando pelo menos um resultado favorável. No entanto, a maioria dos desfechos metabólicos individuais não apresentou mudança estatisticamente significativa e diferenças entre os estudos impediram conclusões firmes sobre benefícios clínicos ou doses eficazes.",
+          "whyItMatters": "Algas marinhas podem influenciar marcadores metabólicos e cardiovasculares em alguns estudos, mas a heterogeneidade entre ensaios e efeitos inconsistentes significam que a evidência não é definitiva. Consumidores e clínicos devem encarar esses achados como sugestivos e aguardar ensaios de maior qualidade antes de fazer recomendações dietéticas firmes.",
+          "takeaways": [
+            "Revisão de 21 estudos humanos encontrou alguma evidência de que o consumo de algas inteiras pode afetar favoravelmente pressão arterial e lipídios, com 71% dos estudos relatando pelo menos um resultado positivo.",
+            "A maioria dos desfechos individuais não foi consistentemente estatisticamente significativa, e diferenças entre estudos limitaram conclusões sobre benefício clínico e doses eficazes.",
+            "Qualidade, duração, tipo de alga e diferenças entre participantes indicam necessidade de ensaios mais rigorosos e padronizados.",
+            "Esta evidência é preliminar e não deve substituir tratamentos para hipertensão ou doenças cardiovasculares."
+          ]
+        },
+        "hu": {
+          "title": "Rendszeres áttekintés 21 emberi tanulmány alapján: az egész tengeri moszat néhány kedvező anyagcsere‑hatást mutat, de a bizonyíték vegyes",
+          "summary": "Egy 21 emberi vizsgálatot áttekintő szisztematikus áttekintés azt találta, hogy az egész tengeri moszat fogyasztása javíthat bizonyos, anyagcsere‑szindrómához kötődő markereket—különösen a vérnyomást és a vérzsírokat—; a bevont vizsgálatok 71%-a számolt be legalább egy kedvező eredményről. Ugyanakkor a legtöbb egyedi anyagcsere‑kimenetelt tekintve nem volt statisztikailag szignifikáns változás, és a vizsgálatok közötti különbségek megakadályozták a klinikai haszon vagy az ajánlható adagok egyértelmű megállapítását.",
+          "whyItMatters": "A tengeri moszat egyes vizsgálatokban befolyásolhatja az anyagcsere‑ és kardiovaszkuláris markereket, de a vizsgálatok heterogenitása és a következetes hatások korlátozott volta miatt a bizonyíték nem egyértelmű. A fogyasztóknak és a klinikusoknak ezeket az eredményeket inkább sejtetésként, mint végleges bizonyítékként kell kezelni, és magasabb minőségű kísérletekre van szükség, mielőtt határozott étrendi ajánlás adható.",
+          "takeaways": [
+            "21 emberi vizsgálat áttekintése szerint az egész tengeri moszat bevitele némi bizonyítékot mutatott a vérnyomásra és a vérzsírokra gyakorolt előnyös hatásra; a vizsgálatok 71%-a jelzett legalább egy pozitív eredményt (news‑medical.net).",
+            "A legtöbb egyedi kimenetel nem volt következetesen statisztikailag szignifikáns, és a vizsgálatok közötti különbségek korlátozzák a klinikai haszonról és az effektív dózisról levonható következtetéseket.",
+            "A vizsgálatok minősége, időtartama, a tengeri moszat típusa és a résztvevők különbségei miatt szükség van szigorúbb, standardizált kísérletekre.",
+            "Ezek a bizonyítékok előzetesek, és nem helyettesíthetik a hipertónia vagy a szív‑ és érrendszeri betegségek kezelését."
+          ]
+        },
+        "ar": {
+          "title": "مراجعة منهجية للدراسات البشرية تجد بعض نتائج استقلابية مواتية من استهلاك الطحالب البحرية الكاملة، لكن الدليل متباين",
+          "summary": "أفادت مراجعة منهجية لـ21 دراسة بشرية أن استهلاك الطحالب البحرية الكاملة قد يُحسّن مؤشرات مرتبطة بمتلازمة الأيض—وخاصة ضغط الدم والدهون الدموية—حيث أبلغت 71% من الدراسات المشمولة عن نتيجة واحدة على الأقل مواتية. ومع ذلك، فإن معظم النتائج الاستقلابية الفردية لم تظهر تغيرًا ذا دلالة إحصائية، واختلافات الدراسات منعت استخلاص استنتاجات قاطعة حول الفائدة السريرية أو الجرعات الفعّالة.",
+          "whyItMatters": "قد تؤثر الطحالب البحرية على مؤشرات استقلابية وقلبية وعائية في بعض الدراسات، لكن التغاير بين التجارب والآثار المتسقة المحدودة تعني أن الأدلة غير حاسمة. على المستهلكين والمهنيين الصحيين اعتبار هذه النتائج مؤشراً وليس دليلاً قاطعًا، ويجب انتظار دراسات أعلى جودة قبل تقديم توصيات غذائية ثابتة.",
+          "takeaways": [
+            "مراجعة 21 دراسة بشرية وجدت بعض الأدلة على أن تناول الطحالب البحرية الكاملة قد يؤثر بشكل إيجابي على ضغط الدم والدهون الدموية، حيث أبلغت 71% من الدراسات عن نتيجة إيجابية واحدة على الأقل (news‑medical.net).",
+            "لم تكن معظم النتائج الفردية متسقة أو ذات دلالة إحصائية، والاختلافات بين الدراسات حدّت من الاستنتاجات حول الفائدة السريرية والجرعات الفعالة.",
+            "جودة الدراسة والمدة ونوع الطحالب وخصائص المشاركين تعني أن هناك حاجة إلى تجارب أكثر صرامة ومعايير موحدة.",
+            "الأدلة أولية ولا ينبغي أن تحل محل العلاجات المعتمدة لارتفاع ضغط الدم أو أمراض القلب والأوعية الدموية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=could-eating-seaweed-help-lower-your-blood-pressure-58a83ddb6d46",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/could-eating-seaweed-help-lower-your-blood-pressure-58a83ddb6d46-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/could-eating-seaweed-help-lower-your-blood-pressure-58a83ddb6d46-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Systematic review of human studies finds some favourable metabolic outcomes from whole seaweed, but evidence is mixed.\nStory summary: A systematic review of 21 human studies reported that whole seaweed consumption may improve markers linked to metabolic syndrome—particularly blood pressure and blood lipids—with 71% of included studies reporting at least one favourable outcome. Most individual metabolic outcomes, however, showed no statistically significant change and study differences prevented firm conclusions about clinical benefits or effective intakes..\nCategory: Nutrition & cardiovascular health.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "physical-exercise-promotes-memory-improvements-via-extracellular--fdbf353b6383",
+      "category": "Neuroscience & exercise",
+      "sourceName": "nature.com",
+      "sourceUrl": "https://www.nature.com/articles/s43587-026-01261-5",
+      "sourceTitle": "Physical exercise promotes memory improvements via extracellular vesicles containing FNDC5/irisin in Alzheimer’s disease models",
+      "publishedAt": "2026-12-04",
+      "languages": {
+        "en": {
+          "title": "Exercise‑stimulated extracellular vesicles carrying FNDC5/irisin rescued memory in mouse Alzheimer’s models",
+          "summary": "A study in Nature Aging reports that extracellular vesicles released with exercise carry FNDC5/irisin and that these vesicles improved memory deficits in mouse models of Alzheimer’s disease; the protective effect was lost when FNDC5/irisin was depleted.",
+          "whyItMatters": "The work links a molecular signal induced by exercise to memory benefits in preclinical Alzheimer’s models, offering a possible mechanism connecting physical activity and brain health. These are animal‑model findings and do not directly demonstrate the same effects in humans.",
+          "takeaways": [
+            "In mouse models, exercise‑stimulated extracellular vesicles containing FNDC5/irisin were associated with improved memory function (Nature Aging).",
+            "Removing FNDC5/irisin prevented the benefit, suggesting a mechanistic role in the observed effect.",
+            "Findings are preclinical; translation to humans requires clinical research to confirm relevance, dosing, and safety.",
+            "The study helps explain how exercise could influence brain biology but does not imply a therapeutic product is ready for people."
+          ]
+        },
+        "es": {
+          "title": "Vesículas extracelulares estimuladas por ejercicio que transportan FNDC5/irisin restauraron la memoria en modelos de Alzheimer en ratones",
+          "summary": "Un estudio publicado en Nature Aging informa que las vesículas extracelulares liberadas con el ejercicio transportan FNDC5/irisin y que estas vesículas mejoraron los déficits de memoria en modelos murinos de la enfermedad de Alzheimer; el efecto protector se perdió cuando se eliminó FNDC5/irisin.",
+          "whyItMatters": "El trabajo vincula una señal molecular inducida por el ejercicio con beneficios de memoria en modelos preclínicos de Alzheimer, ofreciendo un posible mecanismo que conecta la actividad física y la salud cerebral. Son hallazgos en modelos animales y no demuestran directamente los mismos efectos en humanos.",
+          "takeaways": [
+            "En modelos de ratón, las vesículas extracelulares estimuladas por el ejercicio que contenían FNDC5/irisin se asociaron con mejoras en la función de la memoria (Nature Aging).",
+            "La eliminación de FNDC5/irisin impidió el beneficio, lo que sugiere un papel mecanístico en el efecto observado.",
+            "Los hallazgos son preclínicos; la traducción a humanos requiere investigación clínica para confirmar relevancia, dosis y seguridad.",
+            "El estudio ayuda a explicar cómo el ejercicio podría influir en la biología cerebral, pero no implica que exista ya un producto terapéutico listo para usarse en personas."
+          ]
+        },
+        "ru": {
+          "title": "Везикулы, стимулируемые физической нагрузкой и несущие FNDC5/иризин, восстановили память в мышиных моделях болезни Альцгеймера",
+          "summary": "Исследование в Nature Aging сообщает, что внеклеточные везикулы, высвобождаемые при физической активности, переносят FNDC5/иризин, и эти везикулы улучшали дефицит памяти в мышиных моделях болезни Альцгеймера; защитный эффект исчезал при депривации FNDC5/иризина.",
+          "whyItMatters": "Работа связывает молекулярный сигнал, вызванный физической активностью, с улучшением памяти в доклинических моделях Альцгеймера, предлагая возможный механизм, связывающий физические упражнения и здоровье мозга. Это результаты на животных моделях и они не демонстрируют прямо такие же эффекты у людей.",
+          "takeaways": [
+            "В мышиных моделях внеклеточные везикулы, стимуляция которых происходила при физической активности и которые содержали FNDC5/иризин, были связаны с улучшением памяти (Nature Aging).",
+            "Удаление FNDC5/иризина устраняло эффект, что указывает на его механистическую роль.",
+            "Результаты являются доклиническими; для переноса на людей требуется клиническое исследование для подтверждения релевантности, дозирования и безопасности.",
+            "Исследование помогает объяснить, как физическая активность может влиять на биологию мозга, но это не означает, что готово терапевтическое средство для людей."
+          ]
+        },
+        "uk": {
+          "title": "Позаклітинні везикули, індуковані вправами, що містять FNDC5/іризин, відновлювали пам'ять у мишачих моделях Альцгеймера",
+          "summary": "У дослідженні, опублікованому в Nature Aging, повідомляють, що позаклітинні везикули, вивільнені під час фізичної активності, несуть FNDC5/іризин і що ці везикули покращували дефіцити пам'яті в мишачих моделях хвороби Альцгеймера; захисний ефект зникав після виснаження FNDC5/іризину.",
+          "whyItMatters": "Робота пов'язує молекулярний сигнал, індукований вправами, із покращенням пам'яті в доклінічних моделях Альцгеймера, пропонуючи можливий механізм зв'язку між фізичною активністю та здоров'ям мозку. Це дослідження на тваринах і не доводить безпосередньо тих самих ефектів у людей.",
+          "takeaways": [
+            "У мишачих моделях позаклітинні везикули, стимульовані вправами і що містять FNDC5/іризин, були пов'язані з поліпшенням пам'яті (Nature Aging).",
+            "Видалення FNDC5/іризину усувало вигоду, що вказує на механістичну роль цього білка у спостережуваному ефекті.",
+            "Результати є доклінічними; для підтвердження релевантності, дози й безпеки у людей потрібні клінічні дослідження.",
+            "Дослідження допомагає пояснити, як фізична активність може впливати на біологію мозку, але не означає, що існує готовий лікувальний продукт для людей."
+          ]
+        },
+        "fr": {
+          "title": "Des vésicules extracellulaires stimulées par l'exercice portant FNDC5/irisine ont restauré la mémoire dans des modèles murins d'Alzheimer",
+          "summary": "Une étude publiée dans Nature Aging rapporte que des vésicules extracellulaires libérées lors de l'exercice transportent FNDC5/irisine et que ces vésicules ont amélioré les déficits de mémoire dans des modèles murins de la maladie d'Alzheimer ; l'effet protecteur disparaissait lorsque FNDC5/irisine était épuisée.",
+          "whyItMatters": "Le travail relie un signal moléculaire induit par l'exercice aux bénéfices sur la mémoire dans des modèles précliniques d'Alzheimer, offrant un mécanisme possible reliant activité physique et santé cérébrale. Ce sont des résultats sur des animaux et ils ne démontrent pas directement les mêmes effets chez l'homme.",
+          "takeaways": [
+            "Dans des modèles murins, des vésicules extracellulaires stimulées par l'exercice et contenant FNDC5/irisine ont été associées à une amélioration des fonctions mnésiques (Nature Aging).",
+            "La suppression de FNDC5/irisine empêchait le bénéfice, suggérant un rôle mécanistique.",
+            "Les conclusions sont précliniques ; la traduction chez l'humain nécessite des essais cliniques pour confirmer la pertinence, le dosage et la sécurité.",
+            "L'étude aide à expliquer comment l'exercice pourrait influencer la biologie cérébrale, mais ne signifie pas qu'un produit thérapeutique est prêt pour un usage humain."
+          ]
+        },
+        "de": {
+          "title": "Bewegungsstimulierende extrazelluläre Vesikel mit FNDC5/irisin verbesserten Gedächtnis in Maus‑Alzheimer‑Modellen",
+          "summary": "Eine Studie in Nature Aging berichtet, dass durch Bewegung freigesetzte extrazelluläre Vesikel FNDC5/irisin tragen und dass diese Vesikel Gedächtnisdefizite in Mausmodellen der Alzheimer‑Krankheit verbesserten; der Schutzeffekt ging verloren, wenn FNDC5/irisin entfernt wurde.",
+          "whyItMatters": "Die Arbeit verbindet ein durch Bewegung ausgelöstes molekulares Signal mit Gedächtnisvorteilen in präklinischen Alzheimer‑Modellen und liefert einen möglichen Mechanismus, wie körperliche Aktivität die Gehirngesundheit beeinflussen kann. Es handelt sich um Tierversuchs‑Ergebnisse und sie zeigen nicht direkt, dass dieselben Effekte beim Menschen auftreten.",
+          "takeaways": [
+            "In Mausmodellen waren durch Bewegung stimulierte extrazelluläre Vesikel mit FNDC5/irisin mit einer verbesserten Gedächtnisfunktion verbunden (Nature Aging).",
+            "Das Entfernen von FNDC5/irisin verhinderte den Nutzen, was auf eine mechanistische Rolle hindeutet.",
+            "Die Ergebnisse sind präklinisch; für die Übertragung auf Menschen sind klinische Studien nötig, um Relevanz, Dosierung und Sicherheit zu prüfen.",
+            "Die Studie trägt zum Verständnis bei, wie Bewegung die Gehirnbiologie beeinflussen könnte, bedeutet aber nicht, dass ein therapeutisches Produkt für Menschen bereitsteht."
+          ]
+        },
+        "pt-br": {
+          "title": "Vesículas extracelulares estimuladas por exercício carregando FNDC5/irisin restauraram memória em modelos murinos de Alzheimer",
+          "summary": "Um estudo publicado na Nature Aging relata que vesículas extracelulares liberadas com exercício contêm FNDC5/irisin e que essas vesículas melhoraram déficits de memória em modelos de Alzheimer em camundongos; o efeito protetor desapareceu quando FNDC5/irisin foi depletado.",
+          "whyItMatters": "O trabalho liga um sinal molecular induzido pelo exercício a benefícios de memória em modelos pré‑clínicos de Alzheimer, oferecendo um possível mecanismo que conecta atividade física e saúde cerebral. São achados em modelos animais e não demonstram diretamente os mesmos efeitos em humanos.",
+          "takeaways": [
+            "Em modelos de camundongo, vesículas extracelulares estimuladas por exercício contendo FNDC5/irisin associaram‑se a melhora da função de memória (Nature Aging).",
+            "A remoção de FNDC5/irisin impediu o benefício, sugerindo um papel mecanístico no efeito observado.",
+            "Os achados são pré‑clínicos; a tradução para humanos requer pesquisa clínica para confirmar relevância, dosagem e segurança.",
+            "O estudo ajuda a explicar como o exercício pode influenciar a biologia cerebral, mas não implica que um produto terapêutico esteja pronto para uso em pessoas."
+          ]
+        },
+        "hu": {
+          "title": "Mozgás által serkentett extracelluláris vezikulák FNDC5/irisin tartalommal helyreállították az emlékezetet egér Alzheimer‑modellekben",
+          "summary": "A Nature Aging közleménye szerint a mozgás hatására kibocsátott extracelluláris vezikulák FNDC5/irisin fehérjét hordoztak, és ezek a vezikulák javították az emlékezeti hiányosságokat Alzheimer‑kór egérmodelljeiben; a védő hatás megszűnt, amikor az FNDC5/irisin szintjét csökkentették.",
+          "whyItMatters": "A munka összekapcsol egy mozgás által indukált molekuláris jelzést az emlékezet javulásával preklinikai Alzheimer‑modellekben, ami egy lehetséges mechanizmust kínál a fizikai aktivitás és az agyi egészség közötti kapcsolat magyarázatára. Ezek állatkísérletes eredmények, és nem bizonyítják közvetlenül ugyanazokat a hatásokat emberekben.",
+          "takeaways": [
+            "Egérmodellekben a mozgás hatására felszabaduló, FNDC5/irisin‑t tartalmazó extracelluláris vezikulák összefüggésbe hozhatók az emlékezet javulásával (Nature Aging).",
+            "Az FNDC5/irisin eltávolítása megakadályozta a hasznot, ami mechanisztikus szerepre utalhat az észlelt hatásban.",
+            "Az eredmények preklinikaiak; az emberekre való átültetés klinikai kutatást igényel a relevancia, dózis és biztonság megerősítéséhez.",
+            "A tanulmány hozzájárul annak megértéséhez, hogyan befolyásolhatja a testmozgás az agy biológiáját, de nem jelenti azt, hogy kész terápiás termék áll rendelkezésre emberek számára."
+          ]
+        },
+        "ar": {
+          "title": "حويصلات خارج خلوية منشطّة بالتمارين تحمل FNDC5/irisin أعادت الذاكرة في نماذج فأرية لمرض الزهايمر",
+          "summary": "تفيد دراسة في مجلة Nature Aging أن الحويصلات خارج الخلوية التي تُطلِق أثناء التمرين تحمل FNDC5/irisin، وأن هذه الحويصلات حسّنت عجز الذاكرة في نماذج فأرية لمرض الزهايمر؛ وفقد التأثير الحامي عندما تم تقليل FNDC5/irisin.",
+          "whyItMatters": "تربط هذه الدراسة إشارة جزيئية موحّدة بالتمرين بفوائد على الذاكرة في نماذج ما قبل السريرية للزهايمر، وتعرض آلية محتملة تربط النشاط البدني بصحة الدماغ. هذه نتائج من تجارب حيوانية ولا تثبت مباشرة وجود نفس التأثيرات لدى البشر.",
+          "takeaways": [
+            "في نماذج الفئران، ارتبطت الحويصلات خارج الخلوية المنشطّة بالتمارين والتي تحتوي FNDC5/irisin بتحسّن وظائف الذاكرة (Nature Aging).",
+            "منع وجود FNDC5/irisin أزال الفائدة، ما يشير إلى دور آلي محتمل في التأثير المرصود.",
+            "النتائج قبل سريرية؛ يتطلب نقلها إلى البشر بحوثًا سريرية لتأكيد الصلة والجرعة والسلامة.",
+            "تساعد الدراسة في تفسير كيف يمكن للتمرين أن يؤثر على بيولوجيا الدماغ لكنها لا تعني وجود منتج علاجي جاهز للاستخدام البشري."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=physical-exercise-promotes-memory-improvements-via-extracellular--fdbf353b6383",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/physical-exercise-promotes-memory-improvements-via-extracellular-fdbf353b6383-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/physical-exercise-promotes-memory-improvements-via-extracellular-fdbf353b6383-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Exercise‑stimulated extracellular vesicles carrying FNDC5/irisin rescued memory in mouse Alzheimer’s models.\nStory summary: A study in Nature Aging reports that extracellular vesicles released with exercise carry FNDC5/irisin and that these vesicles improved memory deficits in mouse models of Alzheimer’s disease; the protective effect was lost when FNDC5/irisin was depleted..\nCategory: Neuroscience & exercise.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "type-2-diabetes-and-blood-biomarkers-linked-to-higher-dementia-ri-565cfdaa0aae",
+      "category": "Dementia risk & metabolic health",
+      "sourceName": "news.ki.se",
+      "sourceUrl": "https://news.ki.se/type-2-diabetes-and-blood-biomarkers-linked-to-higher-dementia-risk",
+      "sourceTitle": "Type 2 diabetes and blood biomarkers linked to higher dementia risk",
+      "publishedAt": "4 December, 2026",
+      "languages": {
+        "en": {
+          "title": "Study finds higher dementia risk in older adults with type 2 diabetes and certain blood biomarkers",
+          "summary": "Karolinska Institutet researchers reported in The Lancet eBioMedicine that older people with type 2 diabetes and elevated levels of specific blood biomarkers had a particularly high risk of developing dementia. The study aims to help interpret blood tests associated with Alzheimer’s disease in the context of diabetes.",
+          "whyItMatters": "Identifying interactions between metabolic disease and blood biomarkers for dementia could improve risk stratification and research into disease mechanisms. Such observational associations do not prove causation and should inform further investigation and clinical interpretation rather than immediate practice changes.",
+          "takeaways": [
+            "Older adults with type 2 diabetes and raised levels of certain blood biomarkers were found to have higher dementia risk in a study from Karolinska Institutet published in The Lancet eBioMedicine.",
+            "Findings may help researchers and clinicians interpret Alzheimer’s‑related blood tests when diabetes is present.",
+            "The report describes associations; it does not establish that the biomarkers cause dementia or that modifying them will change risk.",
+            "Further research is needed to validate biomarkers, understand mechanisms, and assess clinical utility."
+          ]
+        },
+        "es": {
+          "title": "Estudio halla mayor riesgo de demencia en adultos mayores con diabetes tipo 2 y ciertos biomarcadores sanguíneos",
+          "summary": "Investigadores del Karolinska Institutet informaron en The Lancet eBioMedicine que las personas mayores con diabetes tipo 2 y niveles elevados de determinados biomarcadores sanguíneos tenían un riesgo particularmente alto de desarrollar demencia. El estudio pretende ayudar a interpretar las pruebas sanguíneas asociadas con la enfermedad de Alzheimer en el contexto de la diabetes.",
+          "whyItMatters": "Identificar interacciones entre la enfermedad metabólica y los biomarcadores sanguíneos de demencia podría mejorar la estratificación del riesgo y la investigación de mecanismos de enfermedad. Tales asociaciones observacionales no prueban causalidad y deberían orientar investigaciones adicionales e interpretación clínica en lugar de cambios inmediatos en la práctica.",
+          "takeaways": [
+            "En un estudio del Karolinska Institutet publicado en The Lancet eBioMedicine, se encontró un mayor riesgo de demencia en adultos mayores con diabetes tipo 2 y niveles elevados de ciertos biomarcadores sanguíneos.",
+            "Los hallazgos pueden ayudar a investigadores y clínicos a interpretar las pruebas sanguíneas relacionadas con Alzheimer cuando está presente la diabetes.",
+            "El informe describe asociaciones; no establece que esos biomarcadores causen demencia ni que modificarlos vaya a cambiar el riesgo.",
+            "Se necesita más investigación para validar los biomarcadores, entender mecanismos y evaluar la utilidad clínica."
+          ]
+        },
+        "ru": {
+          "title": "Исследование выявляет повышенный риск деменции у пожилых людей с сахарным диабетом 2 типа и определёнными биомаркерами в крови",
+          "summary": "Исследователи из Каролинского института сообщили в The Lancet eBioMedicine, что пожилые люди с сахарным диабетом 2 типа и повышенным уровнем специфических биомаркеров в крови имели особенно высокий риск развития деменции. Цель исследования — помочь интерпретировать анализы крови, связанные с болезнью Альцгеймера, в контексте диабета.",
+          "whyItMatters": "Выявление взаимодействий между метаболическим заболеванием и биомаркерами крови для деменции может улучшить стратификацию риска и исследования механизмов заболевания. Наблюдательные ассоциации не доказывают причинности и должны стимулировать дальнейшее изучение и осторожную клиническую интерпретацию, а не немедленные изменения в практике.",
+          "takeaways": [
+            "В исследовании Каролинского института, опубликованном в The Lancet eBioMedicine, показано, что у пожилых людей с диабетом 2 типа и повышенными уровнями некоторых биомаркеров в крови риск деменции выше.",
+            "Результаты могут помочь исследователям и клиницистам интерпретировать тесты крови, связанные с Альцгеймером, когда у пациента есть диабет.",
+            "В отчёте описаны ассоциации; это не доказывает, что биомаркеры вызывают деменцию, и не значит, что их изменение снизит риск.",
+            "Необходимы дополнительные исследования для валидации биомаркеров, выяснения механизмов и оценки клинической полезности."
+          ]
+        },
+        "uk": {
+          "title": "Дослідження виявляє підвищений ризик деменції у літніх людей із діабетом 2‑го типу та певними біомаркерами крові",
+          "summary": "Дослідники з Karolinska Institutet повідомили в The Lancet eBioMedicine, що літні люди з діабетом 2‑го типу та підвищеними рівнями певних біомаркерів у крові мали особливо високий ризик розвитку деменції. Метою дослідження є допомога в інтерпретації аналізів крові, пов'язаних з хворобою Альцгеймера, у контексті діабету.",
+          "whyItMatters": "Виявлення взаємодій між метаболічними захворюваннями та кров'яними біомаркерами деменції може покращити стратифікацію ризику та дослідження механізмів хвороби. Такі спостережні асоціації не доводять причинності і мають слугувати підставою для подальших досліджень і клінічної інтерпретації, а не негайних змін у практиці.",
+          "takeaways": [
+            "У дослідженні Karolinska Institutet, опублікованому в The Lancet eBioMedicine, повідомлено, що літні дорослі з діабетом 2‑го типу та підвищеними рівнями певних біомаркерів крові мали вищий ризик деменції.",
+            "Результати можуть допомогти дослідникам і клініцистам інтерпретувати аналізи, пов'язані з Альцгеймером, коли присутній діабет.",
+            "Зв'язки, описані в звіті, є асоціативними; вони не доводять, що біомаркери викликають деменцію або що їх модифікація змінить ризик.",
+            "Потрібні подальші дослідження для валідації біомаркерів, розуміння механізмів та оцінки клінічної корисності."
+          ]
+        },
+        "fr": {
+          "title": "Une étude trouve un risque accru de démence chez les personnes âgées atteintes de diabète de type 2 et certains biomarqueurs sanguins",
+          "summary": "Des chercheurs de l'Institut Karolinska ont rapporté dans The Lancet eBioMedicine que des personnes âgées atteintes de diabète de type 2 et présentant des niveaux élevés de certains biomarqueurs sanguins avaient un risque particulièrement élevé de développer une démence. L'étude vise à aider à interpréter les tests sanguins associés à la maladie d'Alzheimer dans le contexte du diabète.",
+          "whyItMatters": "Identifier des interactions entre maladie métabolique et biomarqueurs sanguins de la démence pourrait améliorer la stratification du risque et la recherche sur les mécanismes de la maladie. De telles associations observationnelles ne prouvent pas la causalité et doivent orienter des investigations supplémentaires et l'interprétation clinique plutôt que des changements immédiats de pratique.",
+          "takeaways": [
+            "Des adultes plus âgés atteints de diabète de type 2 et présentant des niveaux élevés de certains biomarqueurs sanguins ont été trouvés à risque accru de démence dans une étude de l'Institut Karolinska publiée dans The Lancet eBioMedicine.",
+            "Ces résultats peuvent aider les chercheurs et cliniciens à interpréter les tests sanguins liés à Alzheimer en présence de diabète.",
+            "Le rapport décrit des associations ; il n'établit pas que les biomarqueurs causent la démence ni que les modifier réduirait le risque.",
+            "Des recherches supplémentaires sont nécessaires pour valider les biomarqueurs, comprendre les mécanismes et évaluer l'utilité clinique."
+          ]
+        },
+        "de": {
+          "title": "Studie findet erhöhtes Demenzrisiko bei älteren Menschen mit Typ‑2‑Diabetes und bestimmten Blut‑Biomarkern",
+          "summary": "Forscher des Karolinska Institutet berichteten in The Lancet eBioMedicine, dass ältere Menschen mit Typ‑2‑Diabetes und erhöhten Spiegeln bestimmter Blut‑Biomarker ein besonders hohes Risiko für die Entwicklung von Demenz hatten. Die Studie zielt darauf ab, die Interpretation von Bluttests, die mit Alzheimer‑Krankheit in Verbindung stehen, im Kontext von Diabetes zu verbessern.",
+          "whyItMatters": "Das Aufdecken von Wechselwirkungen zwischen Stoffwechselerkrankungen und Blut‑Biomarkern für Demenz könnte die Risikostratifizierung und die Forschung zu Krankheitsmechanismen verbessern. Beobachtende Assoziationen beweisen keine Kausalität und sollten eher weitere Untersuchungen sowie die klinische Interpretation informieren als zu sofortigen Praxisänderungen führen.",
+          "takeaways": [
+            "Ältere Erwachsene mit Typ‑2‑Diabetes und erhöhten Werten bestimmter Blut‑Biomarker wiesen in einer Studie des Karolinska Institutet ein höheres Demenzrisiko auf (The Lancet eBioMedicine).",
+            "Die Ergebnisse können Forschern und Klinikern helfen, Alzheimer‑bezogene Bluttests im Vorhandensein von Diabetes besser zu interpretieren.",
+            "Der Bericht beschreibt Assoziationen; er stellt nicht fest, dass die Biomarker Demenz verursachen oder dass deren Veränderung das Risiko beeinflusst.",
+            "Weitere Forschung ist nötig, um Biomarker zu validieren, Mechanismen zu verstehen und den klinischen Nutzen zu prüfen."
+          ]
+        },
+        "pt-br": {
+          "title": "Estudo encontra maior risco de demência em idosos com diabetes tipo 2 e certos biomarcadores sanguíneos",
+          "summary": "Pesquisadores do Karolinska Institutet relataram na The Lancet eBioMedicine que pessoas idosas com diabetes tipo 2 e níveis elevados de determinados biomarcadores sanguíneos apresentaram risco particularmente alto de desenvolver demência. O estudo busca ajudar a interpretar exames sanguíneos associados à doença de Alzheimer no contexto do diabetes.",
+          "whyItMatters": "Identificar interações entre doença metabólica e biomarcadores sanguíneos para demência pode aprimorar a estratificação de risco e a pesquisa sobre mecanismos da doença. Associações observacionais não provam causalidade e devem orientar investigações adicionais e a interpretação clínica, em vez de mudanças imediatas na prática.",
+          "takeaways": [
+            "Idosos com diabetes tipo 2 e níveis elevados de certos biomarcadores no sangue foram associados a maior risco de demência em estudo do Karolinska Institutet (The Lancet eBioMedicine).",
+            "Os achados podem ajudar pesquisadores e clínicos a interpretar testes sanguíneos relacionados à doença de Alzheimer quando o diabetes está presente.",
+            "O relatório descreve associações; não estabelece que os biomarcadores causam demência ou que modificá‑los alterará o risco.",
+            "Mais pesquisas são necessárias para validar biomarcadores, entender mecanismos e avaliar utilidade clínica."
+          ]
+        },
+        "hu": {
+          "title": "Tanulmány: magasabb demencia‑kockázat idősebbeknél 2‑es típusú cukorbetegség és bizonyos vérbiomarkerek esetén",
+          "summary": "A Karolinska Institutet kutatói a The Lancet eBioMedicine lapban arról számoltak be, hogy az idősebb emberek között azok, akiknél 2‑es típusú cukorbetegség és bizonyos vérbiomarkerek emelkedett szintjei voltak, különösen nagy demencia‑kockázatnak tűntek kitettek. A tanulmány célja, hogy segítse az Alzheimerhez kapcsolódó vértesztek értelmezését a cukorbetegség kontextusában.",
+          "whyItMatters": "A metabolikus betegségek és a demenciához kötött vérbiomarkerek közötti kölcsönhatások azonosítása javíthatja a kockázatstratifikációt és a betegségmechanizmusok kutatását. Az ilyen megfigyeléses összefüggések nem bizonyítják az okságot, és inkább további vizsgálatokhoz és klinikai értelmezéshez szolgálnak információként, mintsem azonnali változtatásokra a gyakorlatban.",
+          "takeaways": [
+            "Egy Karolinska Institutet által közölt The Lancet eBioMedicine‑ben megjelent tanulmány szerint az idősebb felnőttek között a 2‑es típusú cukorbetegség és bizonyos vérbiomarker‑emelkedések együtt magasabb demencia‑kockázattal jártak.",
+            "Az eredmények segíthetnek a kutatóknak és klinikusoknak az Alzheimerhez kötődő vértesztek értelmezésében, ha cukorbetegség is jelen van.",
+            "A jelentés összefüggéseket ír le; nem bizonyítja, hogy a biomarkerek demenciát okoznak, vagy hogy azok módosítása megváltoztatná a kockázatot.",
+            "További kutatás szükséges a biomarkerek validálásához, a mechanizmusok megértéséhez és a klinikai hasznosság felméréséhez."
+          ]
+        },
+        "ar": {
+          "title": "دراسة تجد مخاطر أعلى للخرف لدى كبار السن المصابين بمرض السكري من النوع الثاني وبعض مؤشرات الدم",
+          "summary": "أفاد باحثو معهد كارولينسكا في مجلة The Lancet eBioMedicine أن الأشخاص الأكبر سنًا الذين لديهم مرض السكري من النوع الثاني وارتفاعات في مستويات بعض مؤشرات الدم كانوا معرضين لخطر أعلى للإصابة بالخرف. تهدف الدراسة إلى مساعدة تفسير اختبارات الدم المرتبطة بالزهايمر في سياق وجود السكري.",
+          "whyItMatters": "قد يُحسّن تحديد التداخلات بين المرض الأيضي ومؤشرات الدم المتعلقة بالخرف تحديد المخاطر والبحث في آليات المرض. مثل هذه العلاقات الرصديّة لا تثبت السببية ويجب أن توجه المزيد من التحقيقات والتفسير السريري بدلاً من التغييرات الفورية في الممارسة الطبية.",
+          "takeaways": [
+            "وجدت دراسة من معهد كارولينسكا ونُشرت في The Lancet eBioMedicine أن كبار السن المصابين بمرض السكري من النوع الثاني وارتفاعات في بعض مؤشرات الدم كانوا مرتبطين بمخاطر أعلى للخرف.",
+            "قد تساعد النتائج الباحثين والأطباء في تفسير اختبارات الدم المتعلقة بالزهايمر عندما يكون السكري حاضرًا.",
+            "التقرير يصف ارتباطات؛ ولا يثبت أن هذه المؤشرات تسبب الخرف أو أن تعديلها سيغيّر المخاطر.",
+            "هناك حاجة لمزيد من البحث للتحقق من المؤشرات، وفهم الآليات، وتقييم المنفعة السريرية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=type-2-diabetes-and-blood-biomarkers-linked-to-higher-dementia-ri-565cfdaa0aae",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/type-2-diabetes-and-blood-biomarkers-linked-to-higher-dementia-ri-565cfdaa0aae-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/type-2-diabetes-and-blood-biomarkers-linked-to-higher-dementia-ri-565cfdaa0aae-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Study finds higher dementia risk in older adults with type 2 diabetes and certain blood biomarkers.\nStory summary: Karolinska Institutet researchers reported in The Lancet eBioMedicine that older people with type 2 diabetes and elevated levels of specific blood biomarkers had a particularly high risk of developing dementia. The study aims to help interpret blood tests associated with Alzheimer’s disease in the context of diabetes..\nCategory: Dementia risk & metabolic health.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "dogs-and-people-age-in-similar-ways-51ff84fc19c1",
+      "category": "Aging research models",
+      "sourceName": "lifespan.io",
+      "sourceUrl": "https://lifespan.io/dogs-and-people-age-in-similar-ways/",
+      "sourceTitle": "Dogs and People Age in Similar Ways",
+      "publishedAt": "Thu, 03 Dec 2026 21:12:54 +0000",
+      "languages": {
+        "en": {
+          "title": "Researchers find notable similarities between canine and human aging pathways",
+          "summary": "An article reports that researchers identified notable similarities in the biological pathways that characterize aging in dogs and humans. The piece discusses implications for choosing appropriate animal models in ageing research.",
+          "whyItMatters": "If certain molecular and pathway similarities between dogs and humans are robust, canine models may offer relevant insights for ageing research and translational studies. Relevance depends on the specific pathways, study designs, and how well findings generalize across breeds and human populations.",
+          "takeaways": [
+            "Researchers concluded there are significant overlaps in aging‑related biological pathways between dogs and humans (lifespan.io).",
+            "The choice of animal model matters: dogs may be useful for some ageing studies but differences remain that require careful consideration.",
+            "Translational value depends on validating findings across species and on study specifics such as breeds, sample sizes and measured endpoints.",
+            "This is a topic for research planning rather than direct clinical application."
+          ]
+        },
+        "es": {
+          "title": "Investigadores encuentran similitudes notables entre las vías de envejecimiento caninas y humanas",
+          "summary": "Un artículo informa que los investigadores identificaron similitudes destacables en las vías biológicas que caracterizan el envejecimiento en perros y en humanos. La pieza discute las implicaciones para elegir modelos animales adecuados en la investigación del envejecimiento.",
+          "whyItMatters": "Si ciertas semejanzas moleculares y de vías entre perros y humanos son sólidas, los modelos caninos pueden ofrecer información relevante para la investigación del envejecimiento y estudios traslacionales. La aplicabilidad depende de las vías específicas, los diseños de estudio y de hasta qué punto los hallazgos se generalizan entre razas y poblaciones humanas.",
+          "takeaways": [
+            "Los investigadores concluyeron que hay solapamientos significativos en vías biológicas relacionadas con el envejecimiento entre perros y humanos (lifespan.io).",
+            "La elección del modelo animal importa: los perros pueden ser útiles para algunos estudios sobre envejecimiento, pero persisten diferencias que requieren consideración cuidadosa.",
+            "El valor traslacional depende de validar hallazgos entre especies y de aspectos del estudio como razas, tamaños de muestra y parámetros medidos.",
+            "Se trata de un tema para la planificación de la investigación más que de una aplicación clínica directa."
+          ]
+        },
+        "ru": {
+          "title": "Исследователи находят заметные сходства между путями старения у собак и у людей",
+          "summary": "В статье сообщается, что исследователи выявили заметные сходства в биологических путях, характеризующих старение у собак и у людей. Материал обсуждает последствия для выбора подходящих животных моделей в исследованиях старения.",
+          "whyItMatters": "Если определённые молекулярные и сигнальные сходства между собаками и людьми устойчивы, канинные модели могут дать релевантные инсайты для исследований старения и трансляционных исследований. Применимость зависит от конкретных путей, дизайна исследований и того, насколько результаты обобщаются между породами и человеческими популяциями.",
+          "takeaways": [
+            "Исследователи пришли к выводу о существенном перекрытии биологических путей, связанных со старением, между собаками и людьми (lifespan.io).",
+            "Выбор животной модели имеет значение: собаки могут быть полезны для некоторых исследований старения, но остаются различия, требующие внимательного учёта.",
+            "Трансляционная ценность зависит от валидации результатов между видами и от деталей исследования, таких как породы, размеры выборки и измеряемые конечные точки.",
+            "Это вопрос планирования исследований, а не непосредственного клинического применения."
+          ]
+        },
+        "uk": {
+          "title": "Дослідники виявили помітні подібності між шляхами старіння у собак і людей",
+          "summary": "У статті повідомляється, що дослідники ідентифікували помітні подібності в біологічних шляхах, що характеризують старіння у собак і людей. Матеріал обговорює наслідки для вибору відповідних тваринних моделей у дослідженнях старіння.",
+          "whyItMatters": "Якщо певні молекулярні та шляхові подібності між собаками та людьми виявляться надійними, собачі моделі можуть надати релевантні відомості для досліджень старіння і трансляційних досліджень. Релевантність залежить від конкретних шляхів, дизайну досліджень і того, наскільки результати узагальнюються між породами і людськими популяціями.",
+          "takeaways": [
+            "Дослідники дійшли висновку, що існує значне перекриття шляхів, пов'язаних зі старінням, між собаками та людьми.",
+            "Вибір тваринної моделі має значення: собаки можуть бути корисні для деяких досліджень старіння, але залишаються відмінності, які треба враховувати.",
+            "Трансляційна цінність залежить від підтвердження результатів між видами та від специфіки досліджень, таких як породи, розміри вибірки і вимірювані кінцеві точки.",
+            "Це питання для планування досліджень, а не для прямого клінічного застосування."
+          ]
+        },
+        "fr": {
+          "title": "Des chercheurs trouvent des similitudes notables entre les voies du vieillissement chez le chien et chez l'humain",
+          "summary": "Un article rapporte que des chercheurs ont identifié des similitudes notables dans les voies biologiques caractérisant le vieillissement chez les chiens et les humains. Le texte évoque les implications pour le choix de modèles animaux appropriés en recherche sur le vieillissement.",
+          "whyItMatters": "Si certaines similitudes moléculaires et de voies entre chiens et humains sont robustes, les modèles canins pourraient offrir des informations pertinentes pour la recherche sur le vieillissement et les études translationnelles. La pertinence dépend des voies étudiées, des designs expérimentaux et de la généralisation entre races et populations humaines.",
+          "takeaways": [
+            "Les chercheurs ont conclu qu'il existe des recouvrements importants dans les voies liées au vieillissement entre chiens et humains.",
+            "Le choix du modèle animal est important : les chiens peuvent être utiles pour certaines études sur le vieillissement, mais des différences subsistent et doivent être prises en compte.",
+            "La valeur translationnelle dépend de la validation inter‑espèces et des détails des études, comme les races, les tailles d'échantillon et les critères mesurés.",
+            "Il s'agit d'un sujet pour la planification de la recherche plutôt que d'une application clinique directe."
+          ]
+        },
+        "de": {
+          "title": "Forscher finden bemerkenswerte Ähnlichkeiten zwischen altersbedingten Signalwegen von Hunden und Menschen",
+          "summary": "Ein Artikel berichtet, dass Forschende bemerkenswerte Gemeinsamkeiten in biologischen Signalwegen identifiziert haben, die das Altern bei Hunden und Menschen charakterisieren. Das Stück diskutiert die Implikationen für die Wahl geeigneter Tiermodelle in der Alternsforschung.",
+          "whyItMatters": "Wenn bestimmte molekulare und pathway‑ähnliche Ähnlichkeiten zwischen Hunden und Menschen robust sind, könnten canine Modelle relevante Einblicke für Alternsforschung und translationale Studien liefern. Die Relevanz hängt von den konkreten Signalwegen, Studiendesigns und der Frage ab, wie gut Befunde über Rassen hinweg und auf menschliche Populationen verallgemeinerbar sind.",
+          "takeaways": [
+            "Forscher fanden erhebliche Überschneidungen in alterungsbezogenen biologischen Signalwegen zwischen Hunden und Menschen (lifespan.io).",
+            "Die Wahl des Tiermodells ist wichtig: Hunde können für manche Altersstudien nützlich sein, doch Unterschiede bestehen weiterhin und erfordern sorgfältige Abwägung.",
+            "Der transnationale Wert hängt von der Validierung über Arten hinweg und von Studiendetails wie Rassen, Stichprobengrößen und gemessenen Endpunkten ab.",
+            "Dies ist ein Thema für Forschungsplanung, nicht für direkte klinische Anwendung."
+          ]
+        },
+        "pt-br": {
+          "title": "Pesquisadores encontram semelhanças notáveis entre vias de envelhecimento em cães e humanos",
+          "summary": "Um artigo relata que pesquisadores identificaram semelhanças notáveis nas vias biológicas que caracterizam o envelhecimento em cães e em humanos. A matéria discute implicações para a escolha de modelos animais apropriados na pesquisa sobre envelhecimento.",
+          "whyItMatters": "Se certas semelhanças moleculares e de vias entre cães e humanos forem robustas, modelos caninos podem oferecer insights relevantes para pesquisa sobre envelhecimento e estudos translationais. A relevância depende das vias específicas, dos desenhos dos estudos e de quão bem os achados se generalizam entre raças e populações humanas.",
+          "takeaways": [
+            "Pesquisadores concluíram que há sobreposições significativas em vias biológicas relacionadas ao envelhecimento entre cães e humanos (lifespan.io).",
+            "A escolha do modelo animal importa: cães podem ser úteis para alguns estudos de envelhecimento, mas diferenças permanecem e exigem consideração cuidadosa.",
+            "O valor translacional depende da validação entre espécies e de detalhes do estudo, como raças, tamanhos amostrais e desfechos medidos.",
+            "Trata‑se de um tema para planejamento de pesquisa, não de aplicação clínica direta."
+          ]
+        },
+        "hu": {
+          "title": "Kutatók jelentős hasonlóságokat találnak a kutyák és az emberek öregedési útvonalaiban",
+          "summary": "Egy cikk szerint a kutatók jelentős hasonlóságokat azonosítottak azokban a biológiai útvonalakban, amelyek az öregedést jellemzik kutyákban és emberekben. A szöveg azt tárgyalja, milyen következményekkel járhat ez az öregedéskutatás számára az állatmodell kiválasztásakor.",
+          "whyItMatters": "Ha bizonyos molekuláris és útvonali hasonlóságok a kutyák és az emberek között robusztusak, a kutyák hasznos betekintést adhatnak az öregedéskutatásban és a transzlációs vizsgálatokban. A relevancia azonban a konkrét útvonalaktól, a vizsgálati tervezéstől és attól függ, mennyire általánosíthatók az eredmények különböző fajtákra és emberi populációkra.",
+          "takeaways": [
+            "A kutatók megállapították, hogy jelentős átfedések vannak az öregedéshez kapcsolódó biológiai útvonalakban a kutyák és az emberek között (lifespan.io).",
+            "Az állatmodell megválasztása számít: bizonyos öregedéskutatásokhoz a kutyák hasznosak lehetnek, de továbbra is vannak különbségek, amelyeket figyelembe kell venni.",
+            "A transzlációs érték a fajok közötti megerősítéstől és a vizsgálati specifikumoktól függ, mint például a fajták, a mintanagyság és a mérési végpontok.",
+            "Ez a téma kutatási tervezés szempontjából fontos, nem közvetlen klinikai alkalmazásról szól."
+          ]
+        },
+        "ar": {
+          "title": "باحثون يجدون تشابهات ملحوظة بين مسارات الشيخوخة لدى الكلاب والبشر",
+          "summary": "تفيد مقالة أن باحثين حدّدوا تشابهات ملحوظة في المسارات البيولوجية التي تميز الشيخوخة لدى الكلاب والبشر. يناقش المقال دلالات ذلك على اختيار نماذج حيوانية مناسبة في أبحاث الشيخوخة.",
+          "whyItMatters": "إذا كانت بعض التشابهات الجزيئية والمسارات بين الكلاب والبشر قوية، فقد توفر نماذج الكلاب رؤى ذات صلة لأبحاث الشيخوخة والدراسات الانتقالية. تعتمد الأهمية على المسارات المحددة وتصميمات الدراسة ومدى تعميم النتائج عبر السلالات والسكان البشريين.",
+          "takeaways": [
+            "استنتج الباحثون وجود تداخلات مهمة في المسارات البيولوجية المرتبطة بالشيخوخة بين الكلاب والبشر (lifespan.io).",
+            "اختيار النموذج الحيواني مهم: قد تكون الكلاب مفيدة لبعض دراسات الشيخوخة لكن تبقى فروق تتطلب الانتباه.",
+            "القيمة الانتقالية تعتمد على التحقق عبر الأنواع وتفاصيل الدراسة مثل السلالات وحجم العينة ونقاط النهاية المقاسة.",
+            "هذا موضوع مفيد للتخطيط البحثي بدلاً من تطبيق سريري مباشر."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=dogs-and-people-age-in-similar-ways-51ff84fc19c1",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/dogs-and-people-age-in-similar-ways-51ff84fc19c1-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/dogs-and-people-age-in-similar-ways-51ff84fc19c1-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Researchers find notable similarities between canine and human aging pathways.\nStory summary: An article reports that researchers identified notable similarities in the biological pathways that characterize aging in dogs and humans. The piece discusses implications for choosing appropriate animal models in ageing research..\nCategory: Aging research models.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "i-study-wearables-here-are-the-health-metrics-i-track-and-the-one-42f64c4daef0",
+      "category": "Digital health & consumer guidance",
+      "sourceName": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133",
+      "sourceTitle": "I study wearables – here are the health metrics I track and the ones I treat cautiously",
+      "publishedAt": "2026-12-03T13:40:03Z",
+      "languages": {
+        "en": {
+          "title": "Researcher describes which wearable health metrics they track and which they view cautiously",
+          "summary": "An expert describes how health‑tracking tools can reveal daily patterns that support healthy behaviour, but also explains that such devices do not automatically make users healthier and that some metrics merit cautious interpretation.",
+          "whyItMatters": "Wearables are increasingly used by consumers and researchers; understanding which metrics are actionable and which are noisy or misleading can help people use data wisely. This is an informed opinion piece rather than a primary research report.",
+          "takeaways": [
+            "Wearables can help identify behavioural patterns but do not by themselves produce health benefits (theconversation.com).",
+            "Some tracked metrics are useful for individual behaviour change, while others require cautious interpretation due to measurement limits or clinical relevance.",
+            "This is expert commentary aimed at helping users and clinicians interpret wearable data, not a clinical guideline."
+          ]
+        },
+        "es": {
+          "title": "Investigador describe qué métricas de salud de los wearables sigue y cuáles trata con cautela",
+          "summary": "Un experto describe cómo las herramientas de seguimiento de la salud pueden revelar patrones diarios que favorecen comportamientos saludables, pero también explica que dichos dispositivos no hacen automáticamente a los usuarios más sanos y que algunas métricas merecen interpretación cautelosa.",
+          "whyItMatters": "Los wearables son cada vez más usados por consumidores e investigadores; entender qué métricas son accionables y cuáles son ruidosas o engañosas puede ayudar a las personas a usar los datos con criterio. Esto es un artículo de opinión informado y no un estudio primario.",
+          "takeaways": [
+            "Los wearables pueden ayudar a identificar patrones de comportamiento, pero por sí mismos no generan beneficios de salud.",
+            "Algunas métricas monitorizadas son útiles para el cambio de comportamiento individual, mientras que otras requieren interpretación cautelosa debido a límites de medición o relevancia clínica.",
+            "Es un comentario de un experto dirigido a ayudar a usuarios y clínicos a interpretar datos de dispositivos wearables, no una guía clínica."
+          ]
+        },
+        "ru": {
+          "title": "Исследователь описывает, какие показатели с носимых устройств он отслеживает, а к каким относится с осторожностью",
+          "summary": "Эксперт объясняет, как инструменты для отслеживания здоровья могут выявлять ежедневные шаблоны, поддерживающие здоровое поведение, но также подчёркивает, что такие устройства сами по себе не делают пользователей более здоровыми, и некоторые показатели требуют осторожной интерпретации.",
+          "whyItMatters": "Носимые устройства всё чаще используются потребителями и исследователями; понимание того, какие показатели полезны и какие являются шумными или вводящими в заблуждение, может помочь людям разумно использовать данные. Это мнение эксперта, а не первичное исследование.",
+          "takeaways": [
+            "Носимые устройства могут помочь выявлять поведенческие шаблоны, но сами по себе не приводят автоматически к улучшению здоровья.",
+            "Некоторые отслеживаемые показатели полезны для индивидуального изменения поведения, в то время как другие требуют осторожной интерпретации из‑за ограничений измерений или клинической релевантности.",
+            "Это экспертный комментарий, направленный на помощь пользователям и клиницистам в интерпретации данных носимых устройств, а не клиническое руководство."
+          ]
+        },
+        "uk": {
+          "title": "Дослідник описує, які метрики здоров'я він відстежує на носимих пристроях і які трактує обережно",
+          "summary": "Експерт розповідає, як інструменти відстеження здоров'я можуть виявляти щоденні патерни, що підтримують здорову поведінку, але також пояснює, що такі пристрої не роблять користувачів автоматично здоровішими і що деякі метрики потребують обережної інтерпретації.",
+          "whyItMatters": "Носимі пристрої дедалі частіше використовують споживачі й дослідники; розуміння того, які метрики є дієвими, а які — шумними або вводять в оману, може допомогти людям розумно користуватися даними. Це стаття з експертною думкою, а не первинне дослідження.",
+          "takeaways": [
+            "Носимі пристрої можуть допомогти виявляти поведінкові патерни, але самі по собі не забезпечують користь для здоров'я.",
+            "Деякі метрики корисні для індивідуальних змін поведінки, тоді як інші слід інтерпретувати обережно через обмеження вимірювань або клінічну релевантність.",
+            "Цей матеріал — експертна думка, покликана допомогти користувачам і клініцистам інтерпретувати дані з носимих пристроїв, а не клінічне керівництво."
+          ]
+        },
+        "fr": {
+          "title": "Un chercheur décrit les métriques de santé qu'il suit avec des objets connectés et celles qu'il interprète avec prudence",
+          "summary": "Un expert explique comment les outils de suivi de santé peuvent révéler des habitudes quotidiennes favorisant des comportements sains, mais précise aussi que ces appareils ne rendent pas automatiquement les utilisateurs plus sains et que certaines métriques méritent une interprétation prudente.",
+          "whyItMatters": "Les objets connectés sont de plus en plus utilisés par les consommateurs et les chercheurs ; comprendre quelles métriques sont exploitables et lesquelles sont bruitées ou trompeuses peut aider à utiliser les données de manière avisée. Il s'agit d'un article d'opinion informée plutôt que d'une étude primaire.",
+          "takeaways": [
+            "Les objets connectés peuvent aider à identifier des schémas comportementaux mais n'apportent pas à eux seuls des bénéfices pour la santé.",
+            "Certaines métriques suivies sont utiles pour le changement de comportement individuel, tandis que d'autres nécessitent une interprétation prudente en raison de limites de mesure ou de pertinence clinique.",
+            "Il s'agit d'un commentaire d'expert visant à aider utilisateurs et cliniciens à interpréter les données des wearables, et non d'une directive clinique."
+          ]
+        },
+        "de": {
+          "title": "Forscher beschreibt, welche Gesundheitsmetriken von Wearables er verfolgt und welche er vorsichtig betrachtet",
+          "summary": "Ein Experte erläutert, wie Gesundheits‑Tracking‑Tools tägliche Muster aufzeigen können, die gesundes Verhalten unterstützen, erklärt aber auch, dass solche Geräte nicht automatisch Nutzer gesünder machen und einige Metriken vorsichtig zu interpretieren sind.",
+          "whyItMatters": "Wearables werden von Konsumenten und Forschern zunehmend genutzt; zu wissen, welche Metriken handlungsrelevant und welche verrauscht oder irreführend sind, kann Menschen helfen, Daten sinnvoll zu nutzen. Es handelt sich um einen Meinungs‑/Kommentarbeitrag, nicht um einen primären Forschungsbericht.",
+          "takeaways": [
+            "Wearables können Verhaltensmuster aufzeigen, führen aber nicht automatisch zu gesundheitlichen Verbesserungen (theconversation.com).",
+            "Einige gemessene Metriken sind nützlich für individuelles Verhaltenstracking, andere sollten aufgrund von Messgrenzen oder fraglicher klinischer Relevanz vorsichtig interpretiert werden.",
+            "Der Beitrag ist fachkundige Kommentierung, die Nutzern und Klinikern helfen soll, Wearable‑Daten zu interpretieren, und stellt keine klinische Leitlinie dar."
+          ]
+        },
+        "pt-br": {
+          "title": "Pesquisador descreve quais métricas de saúde de wearables ele acompanha e quais trata com cautela",
+          "summary": "Um especialista descreve como ferramentas de rastreamento de saúde podem revelar padrões diários que apoiam comportamentos saudáveis, mas também explica que esses dispositivos não tornam os usuários automaticamente mais saudáveis e que algumas métricas merecem interpretação cautelosa.",
+          "whyItMatters": "Wearables são cada vez mais usados por consumidores e pesquisadores; entender quais métricas são acionáveis e quais são ruidosas ou enganosas pode ajudar as pessoas a usar os dados de forma sensata. Trata‑se de um artigo de opinião informado, não de um estudo primário.",
+          "takeaways": [
+            "Wearables podem ajudar a identificar padrões comportamentais, mas não geram por si só benefícios de saúde (theconversation.com).",
+            "Algumas métricas monitoradas são úteis para mudanças de comportamento individual, enquanto outras requerem interpretação cautelosa devido a limitações de medição ou relevância clínica.",
+            "É um comentário de especialista destinado a ajudar usuários e clínicos a interpretar dados de wearables, não uma diretriz clínica."
+          ]
+        },
+        "hu": {
+          "title": "Kutató leírja, mely hordozható egészségmérő mutatókat követi és melyeket kezeli óvatosan",
+          "summary": "Egy szakértő ismerteti, hogyan tudják a viselhető egészségfigyelő eszközök feltárni a napi mintákat, amelyek támogathatják az egészséges viselkedést, ugyanakkor azt is kifejti, hogy az ilyen eszközök önmagukban nem teszik egészségesebbé a felhasználókat, és egyes mutatókat óvatosan kell értelmezni.",
+          "whyItMatters": "A viselhető eszközöket egyre többen használják fogyasztók és kutatók; annak ismerete, mely mutatók hasznosak és melyek zajosak vagy megtévesztők, segíthet az adatok bölcs használatában. Ez egy szakértői véleménycikk, nem elsődleges kutatási jelentés.",
+          "takeaways": [
+            "A viselhető eszközök segíthetnek viselkedési minták azonosításában, de önmagukban nem garantálják az egészségjavulást (theconversation.com).",
+            "Egyes mért mutatók hasznosak lehetnek egyéni viselkedésváltoztatáshoz, míg másokat óvatosan kell értelmezni mérési korlátok vagy klinikai relevancia miatt.",
+            "Ez egy szakértői kommentár, amely a felhasználóknak és klinikusoknak szóló értelmezési segítséget nyújt, nem pedig klinikai irányelv."
+          ]
+        },
+        "ar": {
+          "title": "باحث يصف مؤشرات الصحة التي يتتبعها في الأجهزة القابلة للارتداء وتلك التي يتعامل معها بحذر",
+          "summary": "يصف خبير كيف يمكن لأدوات تتبع الصحة القابلة للارتداء أن تكشف أنماطًا يومية تدعم السلوك الصحي، لكنه يوضح أيضًا أن هذه الأجهزة لا تجعل المستخدمين بالضرورة أكثر صحة تلقائيًا وأن بعض المؤشرات تستدعي تفسيرًا حذرًا.",
+          "whyItMatters": "تزداد استخدامات الأجهزة القابلة للارتداء بين المستهلكين والباحثين؛ وفهم المؤشرات القابلة للتطبيق وتلك الصاخبة أو المضللة يمكن أن يساعد الناس على استخدام البيانات بحكمة. هذا مقال رأي مطّلع وليس تقرير بحثي أساسي.",
+          "takeaways": [
+            "يمكن للأجهزة القابلة للارتداء أن تساعد في تحديد أنماط السلوك لكنها لا تنتج فوائد صحية بحد ذاتها (theconversation.com).",
+            "بعض المؤشرات المتتبعة مفيدة لتغيير السلوك الفردي، بينما يحتاج بعضها الآخر إلى تفسير حذر بسبب حدود القياس أو الصلة السريرية.",
+            "هذا تعليق خبير يهدف إلى مساعدة المستخدمين والمهنيين الصحيين على تفسير بيانات الأجهزة القابلة للارتداء، وليس دليلًا سريريًا."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=i-study-wearables-here-are-the-health-metrics-i-track-and-the-one-42f64c4daef0",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/i-study-wearables-here-are-the-health-metrics-i-track-and-the-one-42f64c4daef0-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/i-study-wearables-here-are-the-health-metrics-i-track-and-the-one-42f64c4daef0-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Researcher describes which wearable health metrics they track and which they view cautiously.\nStory summary: An expert describes how health‑tracking tools can reveal daily patterns that support healthy behaviour, but also explains that such devices do not automatically make users healthier and that some metrics merit cautious interpretation..\nCategory: Digital health & consumer guidance.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
     {
       "id": "exercise-intervention-reduced-burden-of-non-permanent-afib-41ecfe1e6a7e",
       "category": "cardiovascular / exercise intervention",
@@ -2053,6 +2972,237 @@
       "imageProvider": "openai",
       "imageModel": "gpt-image-2",
       "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Language models help narrow candidate bile acids; experimental validation defines confirmed metabolites.\nStory summary: Yang et al. used a language model and chemical filters to reduce over 500,000 candidate bile acid structures to about 3,900, then experimentally evaluated human fecal samples. They annotated 144 bile acids, supported 67 assignments with reference or pseudo-reference standards, and resolved some previously uncharacterized structures, illustrating how AI can guide metabolite discovery while experimental evidence establishes identities..\nCategory: metabolism / AI-enabled discovery.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "breastmilk-as-a-messenger-of-maternal-mental-health-4ef9fb24cfc4",
+      "category": "Maternal & developmental neuroscience",
+      "sourceName": "cell.com",
+      "sourceUrl": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00492-4?rss=yes",
+      "sourceTitle": "Breastmilk as a messenger of maternal mental health",
+      "publishedAt": "2026-12-01",
+      "languages": {
+        "en": {
+          "title": "Study links maternal stress, breastmilk small extracellular vesicles and offspring hippocampal development",
+          "summary": "Wei and colleagues report that maternal stress can influence offspring cognition via small extracellular vesicles (sEVs) in breastmilk. The sEVs carried microRNAs that the authors found disrupted hippocampal neuron maturation and circuit integration in their experiments.",
+          "whyItMatters": "The findings suggest lactation may be a sensitive period during which maternal psychological state could affect aspects of early brain development. The research identifies a biological pathway for investigation but requires careful interpretation about human relevance and causality.",
+          "takeaways": [
+            "Researchers report that breastmilk‑derived sEVs can carry microRNAs linked to altered hippocampal neuron maturation and offspring cognition (Cell Metabolism).",
+            "Study highlights a potential mechanism by which maternal stress might influence early brain development during lactation.",
+            "Details such as species studied, experimental design and applicability to human populations are important—this does not establish clinical recommendations.",
+            "This work points to avenues for further research rather than immediate changes to maternal care guidance."
+          ]
+        },
+        "es": {
+          "title": "Estudio vincula estrés materno, pequeñas vesículas extracelulares de la leche materna y el desarrollo del hipocampo en la descendencia",
+          "summary": "Wei y colegas informan que el estrés materno puede influir en la cognición de la descendencia a través de pequeñas vesículas extracelulares (sEVs) en la leche materna. Las sEVs transportaban microARNs que los autores encontraron alteraban la maduración de las neuronas del hipocampo y la integración de circuitos en sus experimentos.",
+          "whyItMatters": "Los hallazgos sugieren que la lactancia podría ser un periodo sensible durante el cual el estado psicológico materno podría afectar aspectos del desarrollo cerebral temprano. La investigación identifica una vía biológica para investigar, pero requiere una interpretación cuidadosa sobre la relevancia humana y la causalidad.",
+          "takeaways": [
+            "Investigadores informan que las sEVs derivadas de la leche materna pueden transportar microARNs vinculados a alteraciones en la maduración de neuronas del hipocampo y la cognición de la descendencia (Cell Metabolism).",
+            "El estudio destaca un posible mecanismo por el que el estrés materno podría influir en el desarrollo cerebral temprano durante la lactancia.",
+            "Detalles como la especie estudiada, el diseño experimental y la aplicabilidad a poblaciones humanas son importantes: esto no establece recomendaciones clínicas.",
+            "Este trabajo abre vías para futuras investigaciones más que para cambios inmediatos en las pautas de cuidado materno."
+          ]
+        },
+        "ru": {
+          "title": "Исследование связывает материнский стресс, малые внеклеточные везикулы грудного молока и развитие гиппокампа у потомства",
+          "summary": "Вэй и коллеги сообщают, что материнский стресс может влиять на когнитивные функции потомства через малые внеклеточные везикулы (sEVs) в грудном молоке. Везикулы несли микроРНК, которые, по данным авторов, нарушали созревание нейронов гиппокампа и интеграцию сетей в их экспериментах.",
+          "whyItMatters": "Результаты указывают на то, что период лактации может быть чувствительным периодом, в течение которого психологическое состояние матери может влиять на раннее развитие мозга. Исследование выявляет биологический путь для дальнейшего изучения, но требует осторожной интерпретации в отношении применимости к людям и причинно‑следственных выводов.",
+          "takeaways": [
+            "Исследователи сообщают, что sEVs из грудного молока могут переносить микроРНК, связанные с изменениями в созревании нейронов гиппокампа и когнитивными функциями потомства (Cell Metabolism).",
+            "Исследование подчёркивает возможный механизм, посредством которого материнский стресс мог бы влиять на раннее развитие мозга во время лактации.",
+            "Важны такие детали, как вид, использованный в исследовании, дизайн эксперимента и применимость к человеческим популяциям — это не устанавливает клинические рекомендации.",
+            "Эта работа предполагает направления для дальнейших исследований, а не немедленные изменения в рекомендациях по уходу за матерью."
+          ]
+        },
+        "uk": {
+          "title": "Дослідження пов'язує материнський стрес, маленькі позаклітинні везикули грудного молока і розвиток гіпокампу у нащадків",
+          "summary": "Вей та співавтори повідомляють, що материнський стрес може впливати на когнітивні функції потомства через маленькі позаклітинні везикули (sEV) у грудному молоці. Ці sEV містили мікроРНК, які, за висновками авторів, порушували дозрівання нейронів гіпокампу та інтеграцію у мережі в їхніх експериментах.",
+          "whyItMatters": "Отримані дані вказують, що лактація може бути чутливим періодом, під час якого психологічний стан матері може впливати на ранній розвиток мозку. Дослідження виявляє біологічний шлях для подальшого вивчення, але потребує обережної інтерпретації щодо релевантності для людей і причинно-наслідкових висновків.",
+          "takeaways": [
+            "Дослідники повідомляють, що sEV із грудного молока можуть переносити мікроРНК, пов'язані зі змінами у дозріванні нейронів гіпокампу та когнітивними показниками у нащадків (Cell Metabolism).",
+            "Дослідження висвітлює потенційний механізм, через який материнський стрес може впливати на ранній розвиток мозку під час лактації.",
+            "Важливі деталі — види, дизайн експериментів та застосованість до людських популяцій — потребують уваги; це не встановлює клінічних рекомендацій.",
+            "Робота відкриває напрями для подальших досліджень, а не вимагає негайних змін у практиках догляду за матерями."
+          ]
+        },
+        "fr": {
+          "title": "Lait maternel comme messager de la santé mentale maternelle : stress, petites vésicules extracellulaires et développement hippocampique de la progéniture",
+          "summary": "Wei et ses collègues rapportent que le stress maternel peut influencer la cognition de la progéniture via de petites vésicules extracellulaires (sEV) présentes dans le lait maternel. Ces sEV contenaient des microARN que les auteurs ont trouvé perturbateurs pour la maturation des neurones de l'hippocampe et leur intégration dans les circuits dans leurs expériences.",
+          "whyItMatters": "Les résultats suggèrent que l'allaitement peut être une période sensible pendant laquelle l'état psychologique maternel pourrait affecter certains aspects du développement cérébral précoce. La recherche identifie une voie biologique à investiguer, mais doit être interprétée avec prudence quant à sa pertinence humaine et aux liens de causalité.",
+          "takeaways": [
+            "Les chercheurs rapportent que les sEV dérivées du lait maternel peuvent transporter des microARN liés à une altération de la maturation des neurones hippocampiques et à la cognition de la progéniture (Cell Metabolism).",
+            "L'étude met en évidence un mécanisme potentiel par lequel le stress maternel pourrait influencer le développement cérébral précoce pendant l'allaitement.",
+            "Des détails tels que les espèces étudiées, le design expérimental et l'applicabilité aux populations humaines sont importants — cela n'établit pas de recommandations cliniques.",
+            "Ce travail ouvre des pistes pour des recherches ultérieures plutôt que des changements immédiats dans les conseils aux mères."
+          ]
+        },
+        "de": {
+          "title": "Studie verknüpft maternalen Stress, kleine extrazelluläre Vesikel in Muttermilch und hippocampale Entwicklung der Nachkommen",
+          "summary": "Wei und Kollegen berichten, dass mütterlicher Stress die Kognition der Nachkommen über kleine extrazelluläre Vesikel (sEVs) in der Muttermilch beeinflussen kann. Die sEVs enthielten microRNAs, die in den Experimenten die Reifung hippocampaler Neurone und deren Schaltkreis‑Integration störten.",
+          "whyItMatters": "Die Ergebnisse deuten darauf hin, dass das Stillen eine sensible Phase sein könnte, in der der psychische Zustand der Mutter Aspekte der frühen Gehirnentwicklung beeinflussen kann. Die Forschung benennt einen biologischen Weg, der weiter untersucht werden sollte, erfordert aber vorsichtige Interpretation bezüglich Relevanz und Kausalität beim Menschen.",
+          "takeaways": [
+            "Die Forschenden berichten, dass aus der Muttermilch stammende sEVs microRNAs tragen können, die mit veränderter Reifung hippocampaler Neurone und der Kognition der Nachkommen in Verbindung stehen (Cell Metabolism).",
+            "Die Studie hebt einen potenziellen Mechanismus hervor, über den maternaler Stress während der Laktation frühe Gehirnentwicklung beeinflussen könnte.",
+            "Wichtige Details sind z. B. die untersuchten Arten, das experimentelle Design und die Übertragbarkeit auf Menschen — dies begründet keine klinischen Empfehlungen.",
+            "Diese Arbeit weist auf weitere Forschungsfelder hin und ist nicht als Grundlage für sofortige Änderungen in der Beratung zur mütterlichen Betreuung gedacht."
+          ]
+        },
+        "pt-br": {
+          "title": "Estudo relaciona estresse materno, pequenas vesículas extracelulares no leite materno e desenvolvimento do hipocampo na prole",
+          "summary": "Wei e colegas relatam que o estresse materno pode influenciar a cognição da prole por meio de pequenas vesículas extracelulares (sEVs) presentes no leite materno. As sEVs carregavam microRNAs que, nos experimentos dos autores, atrapalharam a maturação de neurônios do hipocampo e a integração em circuitos.",
+          "whyItMatters": "Os achados sugerem que a lactação pode ser um período sensível em que o estado psicológico materno pode afetar aspectos do desenvolvimento cerebral precoce. A pesquisa identifica uma via biológica a ser investigada, mas requer interpretação cuidadosa quanto à relevância humana e à causalidade.",
+          "takeaways": [
+            "Pesquisadores relatam que sEVs derivadas do leite materno podem carregar microRNAs ligados a alterações na maturação de neurônios do hipocampo e na cognição da prole (Cell Metabolism).",
+            "O estudo destaca um possível mecanismo pelo qual o estresse materno poderia influenciar o desenvolvimento cerebral precoce durante a lactação.",
+            "Detalhes como espécies estudadas, desenho experimental e aplicabilidade a populações humanas são importantes — isto não estabelece recomendações clínicas.",
+            "O trabalho aponta caminhos para pesquisas futuras, em vez de mudanças imediatas nas orientações de cuidado materno."
+          ]
+        },
+        "hu": {
+          "title": "Tanulmány összekapcsolja a maternális stresszt, az anyatej kisméretű extracelluláris vezikuláit és az utód hipokampális fejlődését",
+          "summary": "Wei és munkatársai arról számolnak be, hogy az anya stressze befolyásolhatja az utód kognícióját az anyatejben található kisméretű extracelluláris vezikulák (sEV‑ek) útján. Az sEV‑ek mikroRNS‑eket hordoztak, amelyekről a szerzők azt találták, hogy kísérleti körülmények között megzavarták a hipokampális neuronok érését és körintegrációját.",
+          "whyItMatters": "Az eredmények arra utalnak, hogy a szoptatás érzékeny időszak lehet, amikor az anya pszichológiai állapota befolyásolhat bizonyos korai agyi fejlődési folyamatokat. A kutatás egy biológiai útvonalat azonosít további vizsgálatokhoz, de a humán relevancia és okság tekintetében óvatos értelmezést igényel.",
+          "takeaways": [
+            "A kutatók arról számoltak be, hogy az anyatejből származó sEV‑ek mikroRNS‑eket hordozhatnak, amelyek összefüggésbe hozhatók a hipokampális neuronok érésének és az utód kogníciójának megváltozásával (Cell Metabolism).",
+            "A tanulmány kiemel egy potenciális mechanizmust, amelyen keresztül az anya stressze befolyásolhatja a korai agyi fejlődést a szoptatás időszakában.",
+            "Fontosak a részletek, például a vizsgált faj, a kísérleti felépítés és az emberi populációkra való alkalmazhatóság—ez nem állít fel klinikai ajánlásokat.",
+            "A munka további kutatási irányokat nyit meg, nem pedig azonnali változtatásokat a maternális ellátásban."
+          ]
+        },
+        "ar": {
+          "title": "دراسة تربط ضغط الأم الحامل وحويصلات صغيرة خارج الخلايا في حليب الثدي وتطور الحُصين لدى النسل",
+          "summary": "يبلغ واي وزملاؤه أن ضغط الأم يمكن أن يؤثر على إدراك النسل عبر الحويصلات الصغيرة خارج الخلايا (sEVs) الموجودة في حليب الثدي. حملت هذه الحويصلات جزيئات microRNA والتي وجد المؤلفون أنها تعطل نضج الخلايا العصبية في الحصين واندماجها في الدارات العصبية في تجاربهم.",
+          "whyItMatters": "تشير النتائج إلى أن الإرضاع قد يكون فترة حساسة يمكن أن تؤثر فيها الحالة النفسية للأم على جوانب من تطور الدماغ المبكر. تحدد الدراسة مسارًا بيولوجيًا يستحق البحث، لكنها تتطلب تفسيرًا حذرًا فيما يتعلق بالملاءمة البشرية والسببية.",
+          "takeaways": [
+            "أبلغ الباحثون أن الحويصلات الصغيرة خارج الخلايا المأخوذة من حليب الثدي يمكن أن تحمل microRNA مرتبطة بتغيير نضج خلايا الحصين وترتبط بتغيرات في إدراك النسل (Cell Metabolism).",
+            "تُبرز الدراسة آلية محتملة يمكن أن يؤثر عبرها ضغط الأم على التطور المبكر للدماغ أثناء الإرضاع.",
+            "تفاصيل مثل الأنواع المدروسة وتصميم التجارب وإمكانية التطبيق على البشر مهمة—هذه النتائج لا تؤسس لتوصيات طبية.",
+            "تفتح الدراسة مجالات لمزيد من البحث بدلاً من التسبب في تغيّر فوري في رعاية الأمهات."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "sourceImageUrl": "",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=breastmilk-as-a-messenger-of-maternal-mental-health-4ef9fb24cfc4",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/breastmilk-as-a-messenger-of-maternal-mental-health-4ef9fb24cfc4-share.svg",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/breastmilk-as-a-messenger-of-maternal-mental-health-4ef9fb24cfc4-share.svg",
+      "imageProvider": "share-card-svg"
+    },
+    {
+      "id": "pregnancy-alters-brain-waste-clearance-for-2-years-postpartum-d92d57db903c",
+      "category": "Neuroscience (maternal brain)",
+      "sourceName": "neurosciencenews.com",
+      "sourceUrl": "https://neurosciencenews.com/pregnancy-alters-brain-waste-clearance-for-2-years-postpartum/",
+      "sourceTitle": "Pregnancy Alters Brain Waste Clearance for 2 Years Postpartum",
+      "publishedAt": "Mon, 30 Nov 2026 19:00:41 +0000",
+      "languages": {
+        "en": {
+          "title": "Research shows pregnancy changes how the maternal brain clears waste for up to two years postpartum",
+          "summary": "Researchers report that pregnancy reroutes fluid pathways involved in clearing waste from the maternal brain: while cerebrospinal fluid production returns to pre‑pregnancy levels after childbirth, microscopic drainage channels remained enlarged for up to two years postpartum, according to the article.",
+          "whyItMatters": "These physiological changes extend the understanding of postpartum brain remodeling and could be relevant to maternal brain health and recovery. The mechanisms and clinical implications require further study before linking these findings to symptoms or long‑term outcomes.",
+          "takeaways": [
+            "Study authors describe persistent enlargement of microscopic brain drainage channels for up to two years after childbirth, even though cerebrospinal fluid production resets (neurosciencenews.com).",
+            "Findings add to knowledge of long‑lasting maternal brain changes following pregnancy.",
+            "Clinical significance for cognition, mood or neurological risk is not established and needs targeted research.",
+            "This report informs basic science and prompts further investigation, not clinical guidance."
+          ]
+        },
+        "es": {
+          "title": "Investigación muestra que el embarazo altera la eliminación de desechos del cerebro materno hasta dos años después del parto",
+          "summary": "Investigadores informan que el embarazo redirige las vías de fluidos implicadas en la eliminación de desechos del cerebro materno: mientras la producción de líquido cefalorraquídeo vuelve a los niveles previos al embarazo tras el parto, canales microscópicos de drenaje permanecieron agrandados hasta dos años después del parto, según el artículo.",
+          "whyItMatters": "Estos cambios fisiológicos amplían la comprensión del remodelado cerebral posparto y podrían ser relevantes para la salud y recuperación del cerebro materno. Los mecanismos y las implicaciones clínicas requieren más estudio antes de vincular estos hallazgos con síntomas o resultados a largo plazo.",
+          "takeaways": [
+            "Los autores describen una dilatación persistente de canales microscópicos de drenaje cerebral hasta dos años después del parto, aunque la producción de líquido cefalorraquídeo se restablece.",
+            "Los hallazgos amplían el conocimiento sobre cambios duraderos en el cerebro materno tras el embarazo.",
+            "La importancia clínica para la cognición, el estado de ánimo o el riesgo neurológico no está establecida y requiere investigación dirigida.",
+            "Este informe aporta información para la ciencia básica y plantea la necesidad de más estudios, no guía clínica."
+          ]
+        },
+        "ru": {
+          "title": "Исследование показывает, что беременность изменяет механизмы удаления «мусора» из материнского мозга до двух лет после родов",
+          "summary": "Исследователи сообщают, что беременность перенаправляет пути движения жидкости, участвующие в удалении продуктов обмена из материнского мозга: хотя производство спинномозговой жидкости возвращается к доказательным уровням после родов, микроскопические дренажные каналы оставались расширенными до двух лет после родов, согласно статье.",
+          "whyItMatters": "Эти физиологические изменения расширяют понимание перестройки мозга в послеродовом периоде и могут иметь значение для здоровья и восстановления материнского мозга. Механизмы и клинические последствия требуют дальнейшего изучения, прежде чем связывать эти находки с симптомами или долгосрочными исходами.",
+          "takeaways": [
+            "Авторы описывают стойкое расширение микроскопических дренажных каналов мозга в течение до двух лет после родов, несмотря на восстановление производства спинномозговой жидкости.",
+            "Результаты дополняют знания о долгосрочных изменениях в материнском мозге после беременности.",
+            "Клиническая значимость для когнитивных функций, настроения или неврологического риска не установлена и требует целевых исследований.",
+            "Отчёт представляет интерес для фундаментальной науки и побуждает к дальнейшему изучению, но не является клиническим руководством."
+          ]
+        },
+        "uk": {
+          "title": "Дослідження показує, що вагітність змінює очищення мозку матері до двох років після пологів",
+          "summary": "Дослідники повідомляють, що вагітність перепрямовує шляхи рідини, залучені в очищенні відходів із мозку матері: хоча продукція спинномозкової рідини повертається до довагітного рівня після пологів, мікроскопічні дренажні канали залишалися збільшеними до двох років після пологів, згідно зі статтею.",
+          "whyItMatters": "Ці фізіологічні зміни розширюють уявлення про перебудову мозку післяпологового періоду і можуть мати значення для здоров'я та відновлення мозку матері. Механізми та клінічні наслідки потребують додаткового вивчення, перш ніж пов'язувати ці знахідки із симптомами або довгостроковими результатами.",
+          "takeaways": [
+            "Автори описують стійке розширення мікроскопічних дренажних каналів мозку до двох років після пологів, хоча продукція спинномозкової рідини відновлюється.",
+            "Результати додають знань про довготривалі зміни материнського мозку після вагітності.",
+            "Клінічне значення для когнітивних функцій, настрою або ризику неврологічних захворювань не встановлено і потребує цілеспрямованих досліджень.",
+            "Цей звіт інформує базову науку і стимулює подальші дослідження, а не служить клінічними рекомендаціями."
+          ]
+        },
+        "fr": {
+          "title": "La grossesse modifie l'élimination des déchets du cerveau maternel pendant jusqu'à deux ans après l'accouchement",
+          "summary": "Des chercheurs rapportent que la grossesse réoriente les voies liquides impliquées dans l'élimination des déchets du cerveau maternel : alors que la production de liquide cérébro‑spinal revient aux niveaux pré‑grossesse après l'accouchement, des canaux de drainage microscopiques restaient élargis jusqu'à deux ans postpartum, selon l'article.",
+          "whyItMatters": "Ces changements physiologiques étendent la compréhension du remodelage cérébral postnatal et pourraient être pertinents pour la santé et la récupération du cerveau maternel. Les mécanismes et les implications cliniques nécessitent des études supplémentaires avant d'associer ces constatations à des symptômes ou des conséquences à long terme.",
+          "takeaways": [
+            "Les auteurs décrivent un élargissement persistant des canaux de drainage microscopiques du cerveau jusqu'à deux ans après l'accouchement, même si la production de liquide cérébro‑spinal se rétablit.",
+            "Ces résultats enrichissent les connaissances sur les changements durables du cerveau maternel après la grossesse.",
+            "La signification clinique pour la cognition, l'humeur ou le risque neurologique n'est pas établie et nécessite des recherches ciblées.",
+            "Ce rapport informe la science fondamentale et appelle à des investigations supplémentaires, il ne constitue pas une recommandation clinique."
+          ]
+        },
+        "de": {
+          "title": "Forschung zeigt, dass Schwangerschaft die Abfallbeseitigung im mütterlichen Gehirn bis zu zwei Jahre nach der Geburt verändert",
+          "summary": "Forscher berichten, dass die Schwangerschaft Flüssigkeitswege umleitet, die an der Beseitigung von Abfallstoffen im mütterlichen Gehirn beteiligt sind: Während die Produktion von Gehirn‑Rückenmarksflüssigkeit nach der Geburt auf das Vor‑Schwangerschafts‑Niveau zurückkehrt, blieben mikroskopische Abflusskanäle bis zu zwei Jahre postpartum erweitert, so der Artikel.",
+          "whyItMatters": "Diese physiologischen Veränderungen erweitern das Verständnis von postpartalen Umstrukturierungen des Gehirns und könnten für die Gesundheit und Erholung des mütterlichen Gehirns relevant sein. Mechanismen und klinische Implikationen müssen jedoch weiter untersucht werden, bevor diese Befunde mit Symptomen oder langfristigen Ergebnissen in Verbindung gebracht werden.",
+          "takeaways": [
+            "Studienautoren beschreiben eine anhaltende Vergrößerung mikroskopischer Abflusskanäle im Gehirn für bis zu zwei Jahre nach der Geburt, obwohl die Produktion der Gehirn‑Rückenmarksflüssigkeit wieder zurückgeht (neurosciencenews.com).",
+            "Die Befunde erweitern das Wissen über langanhaltende Veränderungen im mütterlichen Gehirn nach einer Schwangerschaft.",
+            "Die klinische Bedeutung für Kognition, Stimmung oder neurologisches Risiko ist nicht geklärt und erfordert gezielte Forschung.",
+            "Der Bericht dient der Grundlagenforschung und regt weitere Untersuchungen an, ist aber keine klinische Empfehlung."
+          ]
+        },
+        "pt-br": {
+          "title": "Pesquisa mostra que gravidez altera a remoção de resíduos do cérebro materno por até dois anos pós‑parto",
+          "summary": "Pesquisadores relatam que a gravidez redireciona vias de fluido envolvidas na limpeza de resíduos do cérebro materno: enquanto a produção de líquido cefalorraquidiano volta aos níveis pré‑gravidez após o parto, canais de drenagem microscópicos permaneceram dilatados por até dois anos pós‑parto, segundo o artigo.",
+          "whyItMatters": "Essas alterações fisiológicas ampliam a compreensão da remodelação cerebral pós‑parto e podem ser relevantes para a saúde e recuperação do cérebro materno. Os mecanismos e implicações clínicas requerem mais estudo antes de se ligar esses achados a sintomas ou desfechos de longo prazo.",
+          "takeaways": [
+            "Autores descrevem dilatação persistente de canais de drenagem microscópicos do cérebro por até dois anos após o parto, mesmo com a produção de líquido cefalorraquidiano retornando (neurosciencenews.com).",
+            "Os achados acrescentam conhecimento sobre mudanças duradouras no cérebro materno após a gravidez.",
+            "A significância clínica para cognição, humor ou risco neurológico não está estabelecida e precisa de pesquisa direcionada.",
+            "O relatório informa a ciência básica e estimula investigações adicionais, não constitui orientação clínica."
+          ]
+        },
+        "hu": {
+          "title": "Kutatás: a terhesség megváltoztatja az anyai agy hulladékeltávolítását akár két évvel a szülés után is",
+          "summary": "A kutatók arról számoltak be, hogy a terhesség átirányítja az anyai agy hulladékeltávolításában részt vevő folyadékútvonalakat: míg a cerebrospinális folyadék termelése a szülést követően visszaállt a terhesség előtti szintre, a mikroszkopikus elvezető csatornák tágult állapota akár két évig fennmaradt, az összefoglaló szerint.",
+          "whyItMatters": "Ezek a fiziológiai változások bővítik a posztpartum agyi átalakulásról alkotott ismereteket, és relevánsak lehetnek az anyai agy egészsége és regenerálódása szempontjából. A mechanizmusokat és a klinikai következményeket további vizsgálatok nélkül nem szabad összekapcsolni tünetekkel vagy hosszú távú kockázatokkal.",
+          "takeaways": [
+            "A szerzők olyan tartós mikroszkopikus elvezető csatorna‑tágulatokat írnak le, amelyek akár két évig megmaradnak a szülés után, miközben a cerebrospinális folyadék termelése visszaállt (neurosciencenews.com).",
+            "Az eredmények hozzájárulnak a terhesség utáni hosszabb távú anyai agyi változások megértéséhez.",
+            "A kognícióra, hangulatra vagy neurológiai kockázatra gyakorolt klinikai jelentőség nincs bizonyítva és célzott kutatást igényel.",
+            "A beszámoló az alapkutatást táplálja és további vizsgálatokat ösztönöz, nem ad klinikai útmutatást."
+          ]
+        },
+        "ar": {
+          "title": "بحث يظهر أن الحمل يغيّر كيفية تصفية دماغ الأم للنفايات لمدة تصل إلى عامين بعد الولادة",
+          "summary": "يبلغ الباحثون أن الحمل يعيد توجيه مسارات السوائل المشاركة في إزالة النفايات من دماغ الأم: بينما يعود إنتاج السائل الدماغي الشوكي إلى مستويات ما قبل الحمل بعد الولادة، ظلت قنوات التصريف المجهرية متوسعة لمدة تصل إلى عامين بعد الولادة، بحسب المقال.",
+          "whyItMatters": "توسّع هذه التغيرات الفسيولوجية فهم إعادة تشكيل دماغ الأم بعد الولادة وقد تكون ذات صلة بصحة الدماغ واستعادته. تتطلب الآليات والآثار السريرية مزيدًا من الدراسة قبل ربط هذه النتائج بأعراض أو نتائج طويلة الأمد.",
+          "takeaways": [
+            "يصف الباحثون توسعًا مستمرًا في قنوات تصريف مجهرية في الدماغ لمدة تصل إلى عامين بعد الولادة، رغم أن إنتاج السائل الدماغي الشوكي عاد إلى طبيعته (neurosciencenews.com).",
+            "تضيف النتائج معلومات حول التغيرات طويلة الأمد في دماغ الأم بعد الحمل.",
+            "لم يتم إثبات الأهمية السريرية على الإدراك أو المزاج أو خطر الأمراض العصبية وتحتاج إلى بحوث موجهة.",
+            "هذه النتيجة تغذي العلوم الأساسية وتحث على مزيد من التحقيقات، ولا تُعد إرشادًا سريريًا."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=pregnancy-alters-brain-waste-clearance-for-2-years-postpartum-d92d57db903c",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/pregnancy-alters-brain-waste-clearance-for-2-years-postpartum-d92d57db903c-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/pregnancy-alters-brain-waste-clearance-for-2-years-postpartum-d92d57db903c-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Research shows pregnancy changes how the maternal brain clears waste for up to two years postpartum.\nStory summary: Researchers report that pregnancy reroutes fluid pathways involved in clearing waste from the maternal brain: while cerebrospinal fluid production returns to pre‑pregnancy levels after childbirth, microscopic drainage channels remained enlarged for up to two years postpartum, according to the article..\nCategory: Neuroscience (maternal brain).\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
     },
     {
       "id": "cellular-link-connects-circadian-rhythms-to-alzheimer-s-5d6dd4649ce0",
@@ -148441,6 +149591,270 @@
     }
   ],
   "motivationalStories": [
+    {
+      "id": "2026-12-04-motivation-1-story-1",
+      "category": "planning",
+      "languages": {
+        "en": {
+          "title": "Evening prep makes mornings simpler",
+          "story": "Maya used to rush breakfasts and grab whatever was quick before school runs. When she started spending 10 minutes each evening packing lunches and noting items in her log, mornings became calmer and she avoided last-minute choices that felt chaotic. Tracking helped her see which packed combinations kept everyone satisfied through the morning, so she repeated the wins and let go of what didn’t work. It’s not about perfection — it’s about building one small routine that clears mental space and makes daily choices easier.",
+          "habit": "Pack lunches and log them the night before.",
+          "appCta": "Open Calorie Bank Credit and track today to try evening prep."
+        },
+        "es": {
+          "title": "Preparar por la noche hace las mañanas más llevaderas",
+          "story": "Marta solía improvisar desayunos y salir corriendo. Cuando empezó a dedicar 10 minutos cada noche a preparar las comidas y anotarlas en el registro, las mañanas se volvieron más tranquilas: dejó de tomar decisiones apresuradas y descubrió combinaciones que funcionaban mejor para la familia. El seguimiento le mostró patrones útiles, así que repitió lo que funcionó y descartó lo que no. No se trata de hacerlo perfecto, sino de crear una pequeña rutina que simplifica el día a día.",
+          "habit": "Prepara y registra las comidas la noche anterior.",
+          "appCta": "Abre Calorie Bank Credit y regístrate hoy para probar la preparación nocturna."
+        },
+        "ru": {
+          "title": "Вечерняя подготовка упрощает утро",
+          "story": "Анна раньше суетилась по утрам, собирая завтрак на бегу. Поставив себе задачу уделять 10 минут вечером на сбор ланчей и запись того, что она кладёт, она заметила, что утро стало спокойнее, а спонтанные решения исчезли. Ведение учёта помогло увидеть, какие сочетания продуктов надолго насыщают, и повторять удачные варианты. Речь не о совершенстве, а о простой привычке, которая освобождает ум и делает повседневные выборы проще.",
+          "habit": "Собирайте еду и записывайте её вечером.",
+          "appCta": "Откройте Calorie Bank Credit и начните записывать сегодня."
+        },
+        "uk": {
+          "title": "Вечірня підготовка робить ранки простішими",
+          "story": "Олена раніше кидалася з приготуванням сніданку перед школою. Коли вона почала витрачати 10 хвилин ввечері на пакування обідів і внесення їх у журнал, ранки стали спокійнішими: зникли панічні рішення, а з’явилися перевірені варіанти їжі, які тримають ситість. Ведення записів допомогло помітити, що працює, а що ні. Це не про ідеальність — це про просту звичку, яка допомагає розвантажити думки й робить вибір легшим.",
+          "habit": "Збирайте обіди й заносьте їх у додаток ввечері.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть вести облік сьогодні."
+        },
+        "fr": {
+          "title": "Préparer le soir rend les matins plus doux",
+          "story": "Claire préparait souvent les petits-déjeuners à la dernière minute. En consacrant 10 minutes chaque soir à préparer les repas à emporter et à les noter dans son suivi, ses matins sont devenus plus sereins et mieux organisés. Le suivi lui a permis de repérer les associations qui tenaient jusqu’au déjeuner et de recommencer celles qui fonctionnaient. Il ne s’agit pas de viser la perfection, mais d’adopter une petite routine qui allège l’esprit et facilite les choix quotidiens.",
+          "habit": "Préparez et enregistrez vos repas la veille au soir.",
+          "appCta": "Ouvrez Calorie Bank Credit et enregistrez vos repas dès aujourd’hui."
+        },
+        "de": {
+          "title": "Abendliche Vorbereitung macht den Morgen leichter",
+          "story": "Anna hat früher morgens oft schnell etwas zusammengepackt. Seit sie abends zehn Minuten nutzt, um Lunchpakete vorzubereiten und die Inhalte zu protokollieren, sind die Morgen ruhiger geworden. Das Protokollieren zeigte ihr, welche Kombinationen länger satt machen, sodass sie die guten Varianten wiederholte. Es geht nicht um Perfektion, sondern um eine kleine Routine, die den Kopf freimacht und tägliche Entscheidungen erleichtert.",
+          "habit": "Bereite Mahlzeiten vor und notiere sie am Vorabend.",
+          "appCta": "Öffne Calorie Bank Credit und starte heute mit dem Tracken."
+        },
+        "pt-br": {
+          "title": "Preparar à noite deixa as manhãs mais leves",
+          "story": "Mariana costumava improvisar o café correndo. Quando passou a dedicar 10 minutos à noite para montar as marmitas e registrar o que colocava, as manhãs ficaram mais calmas e ela evitou escolhas de última hora. O registro ajudou a perceber quais combinações mantinham a família satisfeita pela manhã, então ela repetiu os acertos e descartou o que não funcionou. Não é sobre perfeição — é sobre criar uma rotina simples que facilita as decisões do dia a dia.",
+          "habit": "Monte e registre as refeições na noite anterior.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje para testar a preparação noturna."
+        },
+        "hu": {
+          "title": "Az esti előkészítés megkönnyíti a reggeleket",
+          "story": "Anna korábban reggel kapkodva készítette a reggelit. Amióta minden este 10 percet szán arra, hogy összeállítsa az ebédet és beírja a naplóba, nyugodtabbak lettek a reggelek, és kevesebb az elhamarkodott döntés. A naplózás megmutatta, mely összeállítások tartják jóllakottan a családot, így ezeket újra alkalmazza. Nem a tökéletességről van szó, hanem egy kis rutinnal felszabadítani a gondolatokat és egyszerűbbé tenni a napi döntéseket.",
+          "habit": "Készítsd elő és jegyezd le az étkezést előző este.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet, és kezdj el ma naplót vezetni."
+        },
+        "ar": {
+          "title": "التحضير مساءً يجعل الصباح أسهل",
+          "story": "مروة كانت تجهز الإفطار على عجل قبل توصيل الأطفال. عندما أقَرّت تخصيص 10 دقائق كل مساء لتحضير الوجبات وتسجيل محتواها، أصبحت الصُّبحيات أكثر هدوءًا وتجنبت الاختيارات المتسرعة. ساعدها التتبع على معرفة التركيبات التي تبقي العائلة مشبعة في الصباح فكررت الأنسب وتخلت عن غير المناسب. الفكرة ليست الكمال، بل عادة صغيرة تُريح الذهن وتجعل اتخاذ الخيارات اليومية أبسط.",
+          "habit": "حضّر وسجل الوجبات في المساء قبل النوم.",
+          "appCta": "افتح Calorie Bank Credit وسجّل اليوم لتجرب التحضير المسائي."
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-1-story-1-motivation-1.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-1-story-1-motivation-1.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Evening prep makes mornings simpler.\nStory: Maya used to rush breakfasts and grab whatever was quick before school runs. When she started spending 10 minutes each evening packing lunches and noting items in her log, mornings became calmer and she avoided last-minute choices that felt chaotic. Tracking helped her see which packed combinations kept everyone satisfied through the morning, so she repeated the wins and let go of what didn’t work. It’s not about perfection — it’s about building one small routine that clears mental space and makes daily choices easier..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-04-motivation-2-story-2",
+      "category": "honest-logging",
+      "languages": {
+        "en": {
+          "title": "Honest logs reveal real habits",
+          "story": "Liam tended to skip logging weekend snacks because he felt they were 'minor.' After he started adding every bite—coffee-shop croissants, shared fries, a late-night cookie—his food diary finally matched his week. Seeing the full picture helped him notice triggers like longer TV evenings leading to extra snacking. Instead of judging himself, he used that insight to add a small plan: a labeled snack box or an extra glass of water before dessert. Consistent, honest logging became a tool for awareness, not punishment.",
+          "habit": "Log every snack within an hour so your diary stays complete.",
+          "appCta": "Open Calorie Bank Credit and track today to try honest logging."
+        },
+        "es": {
+          "title": "Registrar con honestidad muestra tus hábitos",
+          "story": "Sergio solía omitir los snacks del fin de semana porque los veía como 'insignificantes'. Cuando empezó a anotar cada bocado—el croissant de la cafetería, las papas compartidas, una galleta nocturna—su registro reflejó la semana real. Ver todo le permitió detectar desencadenantes, como noches largas frente al televisor. Sin juicios, usó esa información para preparar una caja de snacks controlados y beber un vaso de agua antes del postre. Registrar con honestidad se volvió una herramienta para tomar conciencia.",
+          "habit": "Anota cada snack en la hora siguiente para mantener el registro completo.",
+          "appCta": "Abre Calorie Bank Credit y registra hoy para probar el registro honesto."
+        },
+        "ru": {
+          "title": "Честные записи показывают настоящие привычки",
+          "story": "Иван часто не вносил небольшие перекусы по выходным, считая их неважными. Однажды он стал записывать каждую маленькую покупку — круассан из кафе, долю картошки, позднюю печенье — и дневник стал соответствовать реальной неделе. В итоге он увидел триггеры: долгие вечера перед телевизором вызывали больше перекусов. Без упрёков он составил простой план — коробка с порционными перекусами или стакан воды перед десертом. Честное ведение стало инструментом осознанности, а не наказания.",
+          "habit": "Записывайте каждый перекус в течение часа, чтобы дневник был полным.",
+          "appCta": "Откройте Calorie Bank Credit и начните вести запись сегодня."
+        },
+        "uk": {
+          "title": "Чесні записи показують реальні звички",
+          "story": "Іван рідко заносив у журнал дрібні перекуси на вихідних, бо вважав їх неважливими. Коли він почав фіксувати кожен шматочок — круасан з кав’ярні, частку картоплі фрі, нічне печиво — журнал нарешті відобразив справжній тиждень. Він помітив тригери: тривалі вечори перед телевізором призводили до додаткових перекусів. Без осуду він склав простий план — коробка з порціями або склянка води перед десертом. Чесне ведення стало інструментом усвідомленості, а не покарання.",
+          "habit": "Фіксуйте кожен перекус протягом години, щоб журнал був повним.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть вести записи вже сьогодні."
+        },
+        "fr": {
+          "title": "Des notes honnêtes révèlent vos habitudes",
+          "story": "Lucas omettait souvent d’enregistrer les petites envies du week-end, les jugeant « insignifiantes ». Quand il a commencé à noter chaque bouchée — croissant du café, frites partagées, biscuit tardif — son carnet a enfin reflété vraiment sa semaine. Il a repéré des déclencheurs, comme les soirées longues devant la télé qui entraînaient plus de grignotages. Sans se juger, il a mis en place un petit plan : une boîte de snacks portionnés ou un verre d’eau avant le dessert. L’enregistrement honnête est devenu un outil de conscience.",
+          "habit": "Enregistrez chaque en-cas dans l’heure pour garder un carnet fidèle.",
+          "appCta": "Ouvrez Calorie Bank Credit et enregistrez dès aujourd’hui pour tester l’honnêteté du suivi."
+        },
+        "de": {
+          "title": "Ehrliche Einträge zeigen echte Gewohnheiten",
+          "story": "Lukas hat Wochenend-Snacks oft nicht eingetragen, weil sie ihm „klein“ vorkamen. Als er anfing, jeden Bissen zu notieren — Croissant aus dem Café, geteilte Pommes, ein Keks abends — stimmte sein Tagebuch endlich mit der Realität überein. Er erkannte Auslöser: lange Fernsehabende führten zu mehr Snacking. Ohne sich zu verurteilen, machte er einen kleinen Plan: eine Snackdose mit Portionen oder ein Glas Wasser vor dem Nachtisch. Ehrliches Tracking wurde für ihn ein Werkzeug der Achtsamkeit, nicht der Schuld.",
+          "habit": "Trage jeden Snack innerhalb einer Stunde ein, damit dein Tagebuch komplett bleibt.",
+          "appCta": "Öffne Calorie Bank Credit und starte heute mit ehrlichem Tracking."
+        },
+        "pt-br": {
+          "title": "Registros honestos mostram hábitos reais",
+          "story": "Lucas costumava não registrar snacks de fim de semana porque os achava 'pequenos'. Quando passou a anotar cada mordida — croissant do café, batatas compartilhadas, um biscoito tarde da noite — seu diário finalmente refletiu a semana de verdade. Ele percebeu gatilhos, como noites longas vendo TV que levavam a mais beliscar. Sem se julgar, criou um plano simples: uma caixa de lanches por porção ou um copo de água antes da sobremesa. O registro honesto virou uma ferramenta de percepção, não de punição.",
+          "habit": "Registre cada snack em até uma hora para manter o diário completo.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje para experimentar o registro honesto."
+        },
+        "hu": {
+          "title": "Őszinte naplózás feltárja a szokásokat",
+          "story": "Levente a hétvégi nassolásokat gyakran nem jegyezte fel, mert „kicsiknek” gondolta őket. Amikor elkezdte minden falatot beírni — a kávézó croissant-ját, a közösen fogyasztott hasábburgonyát, egy késő esti sütit — a napló tükrözni kezdte a valós hetet. Felismerte a kiváltó okokat: a hosszú tévézések extra nassoláshoz vezettek. Bírálat helyett készített egy egyszerű tervet: adagolt nasi-doboz vagy egy pohár víz desszert előtt. Az őszinte naplózás az önismeret eszközévé vált.",
+          "habit": "Jegyezd fel minden nassolást egy órán belül, hogy a naplód teljes legyen.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma őszintén naplózni."
+        },
+        "ar": {
+          "title": "السجلات الصادقة تكشف العادات الحقيقية",
+          "story": "ليام كان يتجاهل عادةً تسجيل الوجبات الخفيفة في عطلة نهاية الأسبوع لأنها تبدو له «صغيرة». عندما بدأ بتدوين كل لقمة — كرواسون المقهى، البطاطس المشتركة، قطعة بسكويت متأخرة — أصبح دفتره يعكس أسبوعه الحقيقي. لاحظ محفزات مثل السهر أمام التلفاز الذي يؤدي إلى المزيد من الوجبات الخفيفة. بدلًا من لوم نفسه، وضع خطة بسيطة: علبة وجبات خفيفة مقسمة أو كوب ماء قبل الحلوى. التسجيل الصادق أصبح وسيلة للوعي، لا للعقاب.",
+          "habit": "سجّل كل وجبة خفيفة خلال ساعة ليكون دفترك كاملاً.",
+          "appCta": "افتح Calorie Bank Credit وسجّل اليوم لتجربة التسجيل الصادق."
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-2-story-2-motivation-2.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-2-story-2-motivation-2.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Honest logs reveal real habits.\nStory: Liam tended to skip logging weekend snacks because he felt they were 'minor.' After he started adding every bite—coffee-shop croissants, shared fries, a late-night cookie—his food diary finally matched his week. Seeing the full picture helped him notice triggers like longer TV evenings leading to extra snacking. Instead of judging himself, he used that insight to add a small plan: a labeled snack box or an extra glass of water before dessert. Consistent, honest logging became a tool for awareness, not punishment..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-04-motivation-3-story-3",
+      "category": "patterns",
+      "languages": {
+        "en": {
+          "title": "Spotting patterns that affect your days",
+          "story": "Fatima works rotating shifts and used to accept random energy slumps as 'just part of it.' When she started tracking meals and how she felt afterward, patterns emerged: heavier dinners before a night shift left her sluggish, while a balanced salad with a protein source kept her steadier. She didn’t overhaul everything—she experimented with one evening change at a time and kept notes on what helped. Tracking became a simple way to test ideas and choose what to repeat, guided by her own experience rather than guesswork.",
+          "habit": "Check your log once a week for one pattern in energy or mood.",
+          "appCta": "Open Calorie Bank Credit and track today to spot your patterns."
+        },
+        "es": {
+          "title": "Detectar patrones que influyen en tu día",
+          "story": "Fátima trabaja por turnos rotativos y antes aceptaba los bajones de energía como algo normal. Empezó a registrar lo que comía y cómo se sentía después, y aparecieron patrones: cenas pesadas antes del turno nocturno la dejaban lenta, mientras que una ensalada con proteína la mantenía más estable. No cambió todo a la vez: probó una modificación por vez y anotó los resultados. El seguimiento le sirvió para probar ideas y repetir lo que le funcionaba, guiada por su propia experiencia.",
+          "habit": "Revisa tu registro una vez a la semana para identificar un patrón de energía o ánimo.",
+          "appCta": "Abre Calorie Bank Credit y registra hoy para descubrir tus patrones."
+        },
+        "ru": {
+          "title": "Найти закономерности, которые влияют на день",
+          "story": "Фатима работает по сменам и раньше списывала упадок сил на ритм графика. Начав записывать еду и самочувствие после приёма пищи, она заметила закономерности: тяжёлая еда перед ночной сменой делала её вялой, а салат с белком давал более стабильную энергию. Она не меняла всё сразу, а пробовала по одной правке и отмечала, что помогает. Ведение записей стало способом проверить идеи и повторять удачные решения на основе собственного опыта.",
+          "habit": "Оглядывай журнал раз в неделю, чтобы найти один паттерн энергии или настроения.",
+          "appCta": "Откройте Calorie Bank Credit и начните сегодня, чтобы заметить свои закономерности."
+        },
+        "uk": {
+          "title": "Помітити шаблони, що впливають на день",
+          "story": "Фатіма працює по змінному графіку і раніше списувала спад енергії на робочий режим. Коли вона почала фіксувати їжу та самопочуття після неї, виявилися закономірності: важкі вечері перед нічною зміною робили її млявою, а салат із білком давав більш стабільну енергію. Вона не змінювала все одразу, а експериментувала з однією зміною і записувала результати. Ведення журналу стало способом перевіряти і повторювати робочі рішення на основі власного досвіду.",
+          "habit": "Переглянь журнал раз на тиждень, щоб знайти один патерн енергії або настрою.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть сьогодні, щоб помітити свої шаблони."
+        },
+        "fr": {
+          "title": "Repérer les schémas qui impactent vos journées",
+          "story": "Fatima travaille en horaires alternés et acceptait autrefois les baisses d’énergie comme inévitables. En notant ses repas et son ressenti après, elle a repéré des schémas : un dîner lourd avant une nuit de travail la rendait lente, alors qu’une salade équilibrée avec une source de protéine la maintenait plus stable. Elle n’a pas tout changé d’un coup, mais testé un ajustement à la fois et noté les effets. Le suivi est devenu un moyen simple d’expérimenter et de répéter ce qui fonctionne réellement pour elle.",
+          "habit": "Consultez votre journal une fois par semaine pour repérer un schéma d’énergie ou d’humeur.",
+          "appCta": "Ouvrez Calorie Bank Credit et commencez le suivi aujourd’hui pour repérer vos schémas."
+        },
+        "de": {
+          "title": "Muster erkennen, die deinen Tag beeinflussen",
+          "story": "Fatima arbeitet in wechselnden Schichten und nahm Energietiefs als gegeben hin. Als sie begann, Mahlzeiten und ihr Befinden danach zu notieren, zeigten sich Muster: schwere Abendessen vor Nachtschichten machten sie träge, ein ausgewogener Salat mit Protein hielt sie stabiler. Sie änderte nicht alles auf einmal, sondern probierte eine kleine Änderung nach der anderen und notierte die Ergebnisse. Tracking wurde für sie ein einfacher Weg, Ideen zu testen und das zu wiederholen, was wirklich hilft.",
+          "habit": "Schau dir einmal pro Woche dein Protokoll an und suche nach einem Muster bei Energie oder Stimmung.",
+          "appCta": "Öffne Calorie Bank Credit und starte heute mit dem Erkennen deiner Muster."
+        },
+        "pt-br": {
+          "title": "Perceber padrões que afetam seu dia",
+          "story": "Fátima trabalha em turnos e antes aceitava os picos e quedas de energia como parte do trabalho. Ao começar a registrar refeições e como se sentia depois, surgiram padrões: jantares pesados antes do turno da noite a deixavam lenta, enquanto uma salada equilibrada com proteína mantinha a energia mais estável. Ela não mudou tudo de uma vez — testou uma mudança por vez e anotou o que ajudou. O registro virou uma maneira simples de testar ideias e repetir o que funciona para ela.",
+          "habit": "Cheque seu registro uma vez por semana para encontrar um padrão de energia ou humor.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje para identificar seus padrões."
+        },
+        "hu": {
+          "title": "A mintázatok észrevétele, amelyek befolyásolják a napod",
+          "story": "Fátima váltott műszakban dolgozik, és korábban elfogadta az energiaingadozásokat. Amikor elkezdte rögzíteni az étkezéseket és az utána érzett állapotot, mintázatok jelentek meg: a nehéz vacsorák éjszakai műszak előtt leverté tették, míg egy fehérjét tartalmazó könnyű saláta egyenletesebb energiát adott. Nem változtatott mindent egyszerre, hanem egy-egy apró módosítást próbált ki és jegyzeteiben követte az eredményeket. A naplózás egyszerű módja lett az ötletek tesztelésének.",
+          "habit": "Nézd át a naplódat hetente egyszer, és keresd meg az egyik energia- vagy hangulatmintát.",
+          "appCta": "Nyisd meg a Calorie Bank Credit alkalmazást és kezdj el ma követni a mintákat."
+        },
+        "ar": {
+          "title": "التعرّف على أنماط تؤثر في يومك",
+          "story": "فاطمة تعمل بنظام النوبات الدورية وكانت تعتبر الانهيارات الطاقية أمراً طبيعياً. عندما بدأت بتتبع وجباتها وشعورها بعدها، ظهرت أنماط: الوجبات الثقيلة قبل نوبة ليلية جعلتها متثاقلة، بينما السلطة المتوازنة مع مصدر بروتين أبقت طاقتها أكثر استقراراً. لم تغير كل شيء دفعة واحدة، بل جربت تعديلًا واحدًا في كل مرة وسجلت ما أفادها. أصبح التتبع وسيلة بسيطة لاختبار الأفكار واختيار ما ينجح استنادًا لتجربتها نفسها.",
+          "habit": "راجع سجلّك مرة في الأسبوع للبحث عن نمط واحد في الطاقة أو المزاج.",
+          "appCta": "افتح Calorie Bank Credit وابدأ بالتتبع اليوم لاكتشاف أنماطك."
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-3-story-3-motivation-3.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-3-story-3-motivation-3.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Spotting patterns that affect your days.\nStory: Fatima works rotating shifts and used to accept random energy slumps as 'just part of it.' When she started tracking meals and how she felt afterward, patterns emerged: heavier dinners before a night shift left her sluggish, while a balanced salad with a protein source kept her steadier. She didn’t overhaul everything—she experimented with one evening change at a time and kept notes on what helped. Tracking became a simple way to test ideas and choose what to repeat, guided by her own experience rather than guesswork..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-04-motivation-4-story-4",
+      "category": "small-adjustments",
+      "languages": {
+        "en": {
+          "title": "One small swap, steady progress",
+          "story": "Marco was overwhelmed by advice and big changes until he tried one tiny experiment: swapping one sugary drink a day for water or a flavored sparkling alternative and noting it in his tracker. He logged how that swap made him feel across a week—less afternoon slump, a small saving in extra snacks—and decided whether to keep it. The point wasn’t a rigid rule but a small, reversible tweak informed by his own entries. Over time, these little experiments added up and felt manageable because he chose them.",
+          "habit": "Make one small swap at a meal and log how you feel afterward.",
+          "appCta": "Open Calorie Bank Credit and track today to try a small swap."
+        },
+        "es": {
+          "title": "Un pequeño cambio para avanzar con calma",
+          "story": "Marco se sentía abrumado por los consejos y los cambios grandes hasta que probó un experimento sencillo: sustituir una bebida azucarada al día por agua o una alternativa con gas y registrar el cambio. Anotó cómo se sentía durante la semana—menos bajón por la tarde, menos antojos—y decidió si mantenerlo. No era una regla estricta, sino un ajuste pequeño y reversible basado en sus propias observaciones. Con el tiempo, esos pequeños experimentos sumaron y resultaron manejables porque él los eligió.",
+          "habit": "Haz un pequeño cambio en una comida y registra cómo te sientes después.",
+          "appCta": "Abre Calorie Bank Credit y registra hoy para probar un pequeño cambio."
+        },
+        "ru": {
+          "title": "Маленькая замена — постепенный прогресс",
+          "story": "Максим был перегружен советами и крупными изменениями, пока не попробовал маленький эксперимент: заменить одну сладкую газировку в день на воду или газированную воду с вкусом и записывать это в трекере. Он фиксировал, как это влияет на самочувствие в течение недели — меньше спада после обеда, меньше перекусов — и решал, стоит ли продолжать. Это не была строгая установка, а небольшая обратимая правка, основанная на собственных записях. Со временем такие мелочи складывались в управляемый прогресс.",
+          "habit": "Сделайте одну небольшую замену в приёме пищи и запишите, как вы себя чувствуете после.",
+          "appCta": "Откройте Calorie Bank Credit и начните отслеживать сегодня, чтобы попробовать небольшую замену."
+        },
+        "uk": {
+          "title": "Одна невелика заміна — стабільний прогрес",
+          "story": "Микола відчував перевантаження порадами та великими змінами, поки не зробив один простий експеримент: замінив одну солодку газовану напій щодня на воду або газовану воду зі смаком і записував це в додатку. Він фіксував, як почувається протягом тижня — менше «спаду» вдень, менше перекусів — і вирішував, чи залишати зміну. Це не було суворим правилом, а невеликим зворотним кроком, основаним на власних записах. З часом такі маленькі кроки склалися в керований прогрес.",
+          "habit": "Зробіть одну невелику заміну в їжі й запишіть, як ви почуваєтесь після.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть сьогодні, щоб спробувати невелику заміну."
+        },
+        "fr": {
+          "title": "Un petit changement, un progrès régulier",
+          "story": "Marc était submergé par les conseils et les grands changements jusqu’à ce qu’il essaie un petit test : remplacer une boisson sucrée par jour par de l’eau ou une eau gazeuse aromatisée et le noter dans son suivi. Il a relevé son ressenti pendant la semaine — moins de creux l’après‑midi, moins d’envies — puis a choisi s’il voulait poursuivre. Ce n’était pas une règle stricte mais un ajustement réversible, guidé par ses propres observations. Petit à petit, ces expériences sont devenues gérables et utiles.",
+          "habit": "Faites une petite substitution dans un repas et notez comment vous vous sentez après.",
+          "appCta": "Ouvrez Calorie Bank Credit et enregistrez aujourd’hui pour tester une petite substitution."
+        },
+        "de": {
+          "title": "Ein kleiner Tausch, stetiger Fortschritt",
+          "story": "Marco fühlte sich von Ratschlägen und großen Veränderungen überfordert, bis er ein kleines Experiment wagte: ein zuckerhaltiges Getränk am Tag gegen Wasser oder ein aromatisiertes Sprudelwasser zu tauschen und das im Tracker zu notieren. Er beobachtete, wie er sich über die Woche fühlte — weniger Nachmittagstief, weniger zusätzliche Snacks — und entschied dann, ob er dabei bleiben wollte. Es ging nicht um strenge Regeln, sondern um eine kleine, reversible Änderung, basierend auf seinen eigenen Einträgen. Solche Kleinigkeiten summierten sich mit der Zeit.",
+          "habit": "Tausche eine Kleinigkeit bei einer Mahlzeit aus und notiere, wie du dich danach fühlst.",
+          "appCta": "Öffne Calorie Bank Credit und beginne heute, um einen kleinen Tausch auszuprobieren."
+        },
+        "pt-br": {
+          "title": "Uma pequena troca, progresso constante",
+          "story": "Marco se sentia sobrecarregado por conselhos e mudanças drásticas até testar um experimento simples: trocar uma bebida açucarada por dia por água ou uma opção com gás e anotar no rastreador. Ele registrou como se sentiu durante a semana — menos queda de energia à tarde, menos lanches extras — e decidiu se mantinha a troca. Não era uma regra rígida, mas um ajuste pequeno e reversível baseado em suas próprias anotações. Aos poucos, esses pequenos testes foram somando e ficaram manejáveis porque foram escolhas dele.",
+          "habit": "Faça uma pequena troca em uma refeição e registre como você se sente depois.",
+          "appCta": "Abra Calorie Bank Credit e registre hoje para testar uma pequena troca."
+        },
+        "hu": {
+          "title": "Egy apró csere, folyamatos haladás",
+          "story": "Márk tanácsok és nagy változtatások miatt érezte magát túlterheltnek, míg ki nem próbált egy kicsi kísérletet: napi egy cukros ital helyett vizet vagy ízesített szénsavas vizet választott, és beírta a naplójába. Egy hét alatt figyelte, hogy érzi magát — kevesebb délutáni energiaesés, kevesebb extra nasi — és eldöntötte, akarja‑e folytatni. Nem volt szigorú szabály, inkább egy visszafordítható apró módosítás a saját bejegyzések alapján. Idővel ezek a kis lépések összeadódnak.",
+          "habit": "Cserélj ki egy apróságot egy étkezésnél, és jegyezd fel, hogyan érzed magad utána.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet, és kezdj el ma naplót vezetni egy kis cseréhez."
+        },
+        "ar": {
+          "title": "تغيير بسيط، تقدم مستقر",
+          "story": "ماركو كان يشعر بالإرهاق من النصائح والتغييرات الكبيرة حتى جرّب تجربة بسيطة: استبدال مشروب سكري واحد يوميًا بالماء أو بمشروب غازي بنكهة، وتسجيل ذلك في المتتبع. سجّل كيف أثّر هذا الاستبدال على حالته خلال أسبوع—انخفاض في التعرّض للاكتئاب بعد الظهر، وانخفاض في الوجبات الخفيفة—ثم قرّر ما إذا كان يستمر. لم تكن قاعدة صارمة بل تعديل صغير قابل للعكس مبني على ملاحظاته الخاصة. بمرور الوقت، تراكمت هذه التجارب الصغيرة وشعرت بأنها قابلة للإدارة لأنها كانت خياراته.",
+          "habit": "قم بتغيير صغير في وجبة وسجّل كيف تشعر بعدها.",
+          "appCta": "افتح Calorie Bank Credit وسجّل اليوم لتجربة تغيير بسيط."
+        }
+      },
+      "generatedAt": "2026-12-04T15:20:54.105Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-4-story-4-motivation-4.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-04-motivation-4-story-4-motivation-4.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: One small swap, steady progress.\nStory: Marco was overwhelmed by advice and big changes until he tried one tiny experiment: swapping one sugary drink a day for water or a flavored sparkling alternative and noting it in his tracker. He logged how that swap made him feel across a week—less afternoon slump, a small saving in extra snacks—and decided whether to keep it. The point wasn’t a rigid rule but a small, reversible tweak informed by his own entries. Over time, these little experiments added up and felt manageable because he chose them..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
     {
       "id": "2026-12-03-motivation-1-story-1",
       "category": "planning",
