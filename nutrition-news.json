@@ -1,8 +1,820 @@
 {
-  "generatedAt": "2026-12-06T16:00:47.213Z",
+  "generatedAt": "2026-12-07T20:04:37.254Z",
   "sourceCount": 35,
   "availableSourceCount": 35,
   "articles": [
+    {
+      "id": "cancer-linked-mutation-can-lengthen-short-telomeres-and-rescue-bl-9f1493b6ca69",
+      "category": "regeneration and stem cells",
+      "sourceName": "medicalxpress.com",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-cancer-linked-mutation-lengthen-short.html",
+      "sourceTitle": "Cancer-linked mutation can lengthen short telomeres and rescue blood stem cells",
+      "publishedAt": "Mon, 07 Dec 2026 14:20:12 EST",
+      "languages": {
+        "en": {
+          "title": "Cancer-associated telomerase mutation found to restore telomere length in blood stem cells (lab study)",
+          "summary": "Johns Hopkins Medicine researchers report in Cell Stem Cell that an acquired mutation linked with cancer can restore telomerase levels and lengthen very short telomeres, producing protective effects for hematopoietic (blood) stem cells in the reported settings.",
+          "whyItMatters": "This laboratory-focused finding highlights a molecular mechanism that can both promote cell survival in short‑telomere contexts and is associated with cancer; it may inform basic research on aging, blood disorders and oncology, but it does not establish a safe therapeutic approach for humans.",
+          "takeaways": [
+            "Study reported by Johns Hopkins Medicine and published in Cell Stem Cell; described effects on hematopoietic stem cells rather than clinical outcomes.",
+            "The mutation increases telomerase activity and lengthens short telomeres in the experimental systems reported.",
+            "Because the same mutation has links to cancer, findings raise complex trade-offs between cellular rescue and oncogenic risk.",
+            "Results are preclinical; translation to human treatments would require extensive further research and safety evaluation."
+          ]
+        },
+        "es": {
+          "title": "Mutación de telomerasa asociada al cáncer encontrada que restaura la longitud de telómeros en células madre sanguíneas (estudio de laboratorio)",
+          "summary": "Investigadores de Johns Hopkins Medicine informan en Cell Stem Cell que una mutación adquirida vinculada al cáncer puede restaurar los niveles de telomerasa y alargar telómeros muy cortos, produciendo efectos protectores para las células madre hematopoyéticas (de la sangre) en los sistemas experimentales descritos.",
+          "whyItMatters": "Este hallazgo centrado en el laboratorio destaca un mecanismo molecular que puede favorecer la supervivencia celular en contextos de telómeros cortos y que además está asociado con el cáncer; puede orientar la investigación básica sobre envejecimiento, trastornos sanguíneos y oncología, pero no establece un enfoque terapéutico seguro para humanos.",
+          "takeaways": [
+            "Estudio reportado por Johns Hopkins Medicine y publicado en Cell Stem Cell; describe efectos sobre células madre hematopoyéticas más que resultados clínicos.",
+            "La mutación aumenta la actividad de la telomerasa y alarga telómeros cortos en los sistemas experimentales señalados.",
+            "Dado que la misma mutación tiene vínculos con el cáncer, los hallazgos plantean un balance complejo entre la rescate celular y el riesgo oncológico.",
+            "Los resultados son preclínicos; la traducción a tratamientos humanos requeriría mucha más investigación y evaluación de seguridad."
+          ]
+        },
+        "ru": {
+          "title": "Мутация теломеразы, связанная с раком, восстановила длину теломер в кроветворных стволовых клетках (лабораторное исследование)",
+          "summary": "Исследователи из Johns Hopkins Medicine сообщают в Cell Stem Cell, что приобретённая мутация, связанная с раком, может восстановить уровни теломеразы и удлинить очень короткие теломеры, оказывая защитное действие на гематопоэтические (кроветворные) стволовые клетки в описанных экспериментальных системах.",
+          "whyItMatters": "Это лабораторное наблюдение выявляет молекулярный механизм, который может поддерживать выживание клеток при коротких теломерах и одновременно связан с раком; оно может информировать фундаментальные исследования старения, заболеваний крови и онкологии, но не устанавливает безопасный терапевтический подход для людей.",
+          "takeaways": [
+            "Исследование представлено Johns Hopkins Medicine и опубликовано в Cell Stem Cell; описывает эффекты на гематопоэтические стволовые клетки, а не клинические результаты.",
+            "Мутация повышает активность теломеразы и удлиняет короткие теломеры в описанных экспериментальных системах.",
+            "Поскольку та же мутация связана с онкогенностью, результаты указывают на сложные компромиссы между восстановлением клеток и риском развития рака.",
+            "Результаты являются доклиническими; перевод в человека потребует значительных дополнительных исследований и оценки безопасности."
+          ]
+        },
+        "uk": {
+          "title": "Мутація, повʼязана з раком, виявлена такою, що відновлює довжину теломер у кровотворних стовбурових клітинах (лабораторне дослідження)",
+          "summary": "Дослідники Johns Hopkins Medicine повідомляють у Cell Stem Cell, що придбана мутація, повʼязана з раком, може відновлювати рівні теломерази та подовжувати дуже короткі теломери, забезпечуючи захисні ефекти для гемопоетичних (кровотворних) стовбурових клітин у наведених експериментальних умовах.",
+          "whyItMatters": "Цей лабораторно орієнтований результат висвітлює молекулярний механізм, який може одночасно сприяти виживанню клітин у контексті коротких теломер і бути повʼязаним з раком; він може бути корисним для базових досліджень віку, кровотворних розладів і онкології, але не встановлює безпечного терапевтичного підходу для людей.",
+          "takeaways": [
+            "Дослідження повідомлене Johns Hopkins Medicine і опубліковане в Cell Stem Cell; описує впливи на гемопоетичні стовбурові клітини, а не клінічні результати.",
+            "Мутація підвищує активність теломерази та подовжує короткі теломери в описаних експериментальних системах.",
+            "Оскільки та сама мутація має звʼязки з раком, результати вказують на складні компроміси між порятунком клітин і онкогенним ризиком.",
+            "Результати є преклінічними; перенесення на людські методи лікування вимагатиме значно більшого дослідження та оцінки безпеки."
+          ]
+        },
+        "fr": {
+          "title": "Une mutation associée au cancer retrouve la longueur des télomères dans des cellules souches sanguines (étude en laboratoire)",
+          "summary": "Des chercheurs de Johns Hopkins Medicine rapportent dans Cell Stem Cell qu’une mutation acquise liée au cancer peut restaurer les niveaux de télomérase et allonger des télomères très courts, exerçant des effets protecteurs sur les cellules souches hématopoïétiques (sanguines) dans les conditions expérimentales rapportées.",
+          "whyItMatters": "Cette découverte réalisée en laboratoire met en évidence un mécanisme moléculaire qui peut à la fois favoriser la survie cellulaire dans des contextes de télomères courts et être associé au cancer ; elle peut éclairer la recherche fondamentale sur le vieillissement, les troubles sanguins et l’oncologie, mais n’établit pas une approche thérapeutique sûre pour les humains.",
+          "takeaways": [
+            "Étude rapportée par Johns Hopkins Medicine et publiée dans Cell Stem Cell ; elle décrit des effets sur les cellules souches hématopoïétiques plutôt que des résultats cliniques.",
+            "La mutation augmente l’activité de la télomérase et allonge les télomères courts dans les systèmes expérimentaux décrits.",
+            "Comme la même mutation est liée au cancer, les résultats soulèvent des arbitrages complexes entre le sauvetage cellulaire et le risque oncologique.",
+            "Les résultats sont précliniques ; leur transposition en traitements humains nécessiterait des recherches supplémentaires approfondies et une évaluation de la sécurité."
+          ]
+        },
+        "de": {
+          "title": "Krebs-assoziierte Telomerase‑Mutation stellt Telomerlänge in Blutstammzellen wieder her (Laborexperiment)",
+          "summary": "Forscher der Johns Hopkins Medicine berichten in Cell Stem Cell, dass eine erworbene Mutation, die mit Krebs in Verbindung gebracht wird, die Telomerase‑Spiegel wiederherstellen und sehr kurze Telomere verlängern kann, wodurch in den beschriebenen experimentellen Bedingungen schützende Effekte für hämatopoetische (Blut‑)Stammzellen entstanden.",
+          "whyItMatters": "Dieser laborbezogene Befund zeigt einen molekularen Mechanismus, der in kurz‑Telomer‑Kontexten das Überleben von Zellen fördern kann und zugleich mit Krebs assoziiert ist; er kann die Grundlagenforschung zu Altern, Bluterkrankungen und Onkologie informieren, stellt aber keinen sicheren therapeutischen Ansatz für Menschen dar.",
+          "takeaways": [
+            "Studie von Johns Hopkins Medicine, veröffentlicht in Cell Stem Cell; beschriebene Effekte beziehen sich auf hämatopoetische Stammzellen, nicht auf klinische Ergebnisse.",
+            "Die Mutation steigert die Telomerase‑Aktivität und verlängert in den berichteten experimentellen Systemen sehr kurze Telomere.",
+            "Da dieselbe Mutation mit Krebs in Verbindung steht, zeigen die Ergebnisse komplexe Abwägungen zwischen zellulärem Rettungseffekt und onkogenem Risiko auf.",
+            "Die Resultate sind präklinisch; eine Übertragung auf menschliche Behandlungen würde umfangreiche weitere Forschung und Sicherheitsbewertungen erfordern."
+          ]
+        },
+        "pt-br": {
+          "title": "Mutação associada ao câncer restaura comprimento de telômeros em células‑tronco sanguíneas (estudo em laboratório)",
+          "summary": "Pesquisadores da Johns Hopkins Medicine relatam na Cell Stem Cell que uma mutação adquirida ligada ao câncer pode restaurar os níveis de telomerase e alongar telômeros muito curtos, produzindo efeitos protetores para células‑tronco hematopoéticas (sanguíneas) nas condições experimentais descritas.",
+          "whyItMatters": "Esta descoberta em laboratório destaca um mecanismo molecular que pode tanto promover a sobrevivência celular em contextos de telômeros curtos quanto estar associado ao câncer; pode orientar pesquisas básicas sobre envelhecimento, doenças sanguíneas e oncologia, mas não estabelece uma abordagem terapêutica segura para humanos.",
+          "takeaways": [
+            "Estudo relatado pela Johns Hopkins Medicine e publicado na Cell Stem Cell; os efeitos descritos referem‑se a células‑tronco hematopoéticas, não a desfechos clínicos.",
+            "A mutação aumenta a atividade da telomerase e alonga telômeros muito curtos nos sistemas experimentais relatados.",
+            "Como a mesma mutação tem ligações com o câncer, os achados evidenciam trade‑offs complexos entre resgate celular e risco oncogênico.",
+            "Os resultados são pré‑clínicos; a tradução para tratamentos em humanos exigiria muitas pesquisas adicionais e avaliação de segurança."
+          ]
+        },
+        "hu": {
+          "title": "Rákkal kapcsolatos telomerázmutációról jelentették, hogy visszaállítja a telomerhosszt vérképző őssejtekben (laboratóriumi tanulmány)",
+          "summary": "A Johns Hopkins Medicine kutatói a Cell Stem Cell folyóiratban számolnak be arról, hogy egy, rákkal kapcsolatba hozott szerzett mutáció képes helyreállítani a telomeráz szintjét és meghosszabbítani nagyon rövid telomereket, ami védő hatást eredményezett a vizsgált körülmények között a hematopoetikus (vérképző) őssejtek számára.",
+          "whyItMatters": "Ez a laboratóriumi eredmény rámutat egy molekuláris mechanizmusra, amely rövid telomerek esetén elősegítheti a sejtek túlélését, ugyanakkor összefüggésbe hozható a rákkal; hasznos lehet alapkutatások számára az öregedés, vérbetegségek és onkológia területén, de nem igazol biztonságos terápiás megközelítést embereknek.",
+          "takeaways": [
+            "A vizsgálatot a Johns Hopkins Medicine közölte és a Cell Stem Cellben jelent meg; hatásokat hematopoetikus őssejteken írtak le, nem klinikai eredményeket.",
+            "A mutáció növelte a telomeráz aktivitását és meghosszabbította a nagyon rövid telomereket a jelentett kísérleti rendszerekben.",
+            "Mivel ugyanaz a mutáció rákhoz köthető, az eredmények összetett kompromisszumokat vetnek fel a sejtek megmentése és az onkogén kockázat között.",
+            "Az eredmények preklinikai jellegűek; az emberi kezelésekre történő átültetéshez további kiterjedt kutatásra és biztonsági értékelésre lenne szükség."
+          ]
+        },
+        "ar": {
+          "title": "طفرة مرتبطة بالسرطان في التيلوميراز وُجد أنها تستعيد طول التيلوميرات في خلايا جذعية دموية (دراسة مخبرية)",
+          "summary": "يفيد باحثو جونز هوبكنز ميديسن في مجلة Cell Stem Cell أن طفرة مكتسبة مرتبطة بالسرطان قد تعيد مستويات التيلوميراز وتطيل التيلوميرات القصيرة جدًا، ما أحدث تأثيرات وقائية على خلايا الدم الجذعية التكوينية في الظروف التي نُقلت عنها النتائج.",
+          "whyItMatters": "تُبرز هذه النتيجة المخبرية آلية جزيئية قد تساهم في بقاء الخلايا عند وجود تيلوميرات قصيرة، وفي الوقت نفسه ترتبط بالسرطان؛ قد تفيد في أبحاث أساسية حول الشيخوخة واضطرابات الدم والسرطان، لكنها لا تثبت نهجًا علاجيًا آمنًا للبشر.",
+          "takeaways": [
+            "أفادت جونز هوبكنز ميديسن عن الدراسة ونُشرت في Cell Stem Cell؛ وُصفت التأثيرات على خلايا جذعية دموية وليس على نتائج سريرية.",
+            "الطفرة زادت نشاط التيلوميراز وطالت التيلوميرات القصيرة في الأنظمة التجريبية المبلَّغ عنها.",
+            "بما أن نفس الطفرة مرتبطة بالسرطان، تطرح النتائج موازنة معقدة بين إنقاذ الخلايا ومخاطر التحول الأورامي.",
+            "النتائج قبل سريرية؛ تحويلها إلى علاجات بشرية يتطلب مزيدًا كبيرًا من البحوث وتقييمات السلامة."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=cancer-linked-mutation-can-lengthen-short-telomeres-and-rescue-bl-9f1493b6ca69",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/cancer-linked-mutation-can-lengthen-short-telomeres-and-rescue-bl-9f1493b6ca69-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/cancer-linked-mutation-can-lengthen-short-telomeres-and-rescue-bl-9f1493b6ca69-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Cancer-associated telomerase mutation found to restore telomere length in blood stem cells (lab study).\nStory summary: Johns Hopkins Medicine researchers report in Cell Stem Cell that an acquired mutation linked with cancer can restore telomerase levels and lengthen very short telomeres, producing protective effects for hematopoietic (blood) stem cells in the reported settings..\nCategory: regeneration and stem cells.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "singapore-study-highlights-role-of-potassium-in-managing-hyperten-f10966f54fa9",
+      "category": "blood vessels and cardiovascular health",
+      "sourceName": "news-medical.net",
+      "sourceUrl": "https://www.news-medical.net/news/20261207/Singapore-study-highlights-role-of-potassium-in-managing-hypertension.aspx",
+      "sourceTitle": "Singapore study highlights role of potassium in managing hypertension",
+      "publishedAt": "Mon, 07 Dec 2026 13:41:49 -0500",
+      "languages": {
+        "en": {
+          "title": "Individualised potassium supplementation lowered blood pressure and muscle sodium in small hypertensive study",
+          "summary": "Researchers from Changi General Hospital and Duke‑NUS report that 40 people with hypertension who received tailored potassium supplements to raise intake toward the normal range showed lower blood pressure and reduced muscle sodium levels in the study described.",
+          "whyItMatters": "The results add to evidence that potassium intake can influence blood pressure and sodium handling in the body; because this was a small, individually adjusted supplementation study, findings are promising but preliminary and do not prove long‑term benefits or safety across broader populations.",
+          "takeaways": [
+            "Human study of 40 patients with hypertension using individualized potassium supplements.",
+            "Observed reductions in blood pressure and muscle sodium after increasing potassium toward normal range.",
+            "Small sample size and short‑term interventions limit generalisability; effects may vary by underlying health and medications.",
+            "Clinical decisions about supplements should consider overall diet, kidney function and concurrent drugs; this report does not replace medical advice."
+          ]
+        },
+        "es": {
+          "title": "Suplementación individualizada con potasio redujo la presión arterial y el sodio muscular en pequeño estudio de hipertensión",
+          "summary": "Investigadores del Changi General Hospital y Duke‑NUS informan que 40 personas con hipertensión que recibieron suplementos de potasio ajustados individualmente para aumentar la ingesta hacia el rango normal mostraron menor presión arterial y niveles reducidos de sodio en el músculo en el estudio descrito.",
+          "whyItMatters": "Los resultados se suman a la evidencia de que la ingesta de potasio puede influir en la presión arterial y el manejo del sodio en el organismo; dado que fue un estudio pequeño con suplementación ajustada individualmente, los hallazgos son prometedores pero preliminares y no prueban beneficios a largo plazo ni seguridad en poblaciones más amplias.",
+          "takeaways": [
+            "Estudio humano con 40 pacientes hipertensos que recibieron suplementos individualizados de potasio.",
+            "Se observaron reducciones en la presión arterial y en el sodio muscular tras aumentar el potasio hacia el rango normal.",
+            "El tamaño muestral pequeño y la intervención a corto plazo limitan la generalizabilidad; los efectos pueden variar según la salud subyacente y los medicamentos.",
+            "Las decisiones clínicas sobre suplementos deben considerar la dieta global, la función renal y medicamentos concomitantes; este informe no sustituye el consejo médico."
+          ]
+        },
+        "ru": {
+          "title": "Индивидуализированное добавление калия снизило артериальное давление и мышечный натрий в небольшом исследовании при гипертонии",
+          "summary": "Исследователи из Changi General Hospital и Duke‑NUS сообщают, что 40 человек с гипертонией, получавшие подобранные индивидуально добавки калия с целью доведения потребления до нормального диапазона, продемонстрировали снижение артериального давления и уменьшение уровня натрия в мышцах в описанном исследовании.",
+          "whyItMatters": "Результаты добавляют доказательств того, что употребление калия может влиять на артериальное давление и регулирование натрия в организме; поскольку это было небольшое исследование с индивидуальной корректировкой добавок, выводы многообещающие, но предварительные и не доказывают долгосрочную пользу или безопасность для широкой популяции.",
+          "takeaways": [
+            "Клиническое исследование 40 пациентов с гипертонией, использовавших индивидуализированные добавки калия.",
+            "Наблюдалось снижение артериального давления и уровня натрия в мышцах после увеличения потребления калия до нормального диапазона.",
+            "Небольшой размер выборки и краткосрочность вмешательства ограничивают обобщаемость; эффекты могут зависеть от сопутствующих заболеваний и лекарств.",
+            "Клинические решения о приёме добавок должны учитывать общий рацион, функцию почек и сопутствующие препараты; этот отчёт не заменяет медицинскую консультацию."
+          ]
+        },
+        "uk": {
+          "title": "Індивідуалізована добавка калію знизила артеріальний тиск і рівень натрію в мʼязах у невеликому дослідженні хворих на гіпертонію",
+          "summary": "Дослідники з Changi General Hospital та Duke‑NUS повідомили, що 40 людей з гіпертонією, які отримували індивідуалізовані добавки калію для підвищення споживання до нормального діапазону, продемонстрували зниження артеріального тиску та зменшення рівня натрію в мʼязах у описаному дослідженні.",
+          "whyItMatters": "Результати додають доказів, що споживання калію може впливати на артеріальний тиск і обробку натрію в організмі; оскільки це було невелике дослідження з індивідуальним регулюванням добавок, результати багатообіцяючі, але попередні й не доводять довгострокових переваг або безпечності в ширших популяціях.",
+          "takeaways": [
+            "Дослідження людей включало 40 пацієнтів з гіпертонією та застосування індивідуалізованих добавок калію.",
+            "Після підвищення калію до нормального діапазону спостерігали зниження артеріального тиску та зменшення натрію в мʼязах.",
+            "Малий розмір вибірки та короткострокові втручання обмежують узагальнюваність; ефекти можуть відрізнятися залежно від стану здоровʼя та ліків.",
+            "Клінічні рішення щодо добавок повинні враховувати загальну дієту, функцію нирок та супутні ліки; цей звіт не замінює медичні поради."
+          ]
+        },
+        "fr": {
+          "title": "Une supplémentation en potassium individualisée a réduit la pression artérielle et le sodium musculaire dans une petite étude chez des hypertendus",
+          "summary": "Des chercheurs du Changi General Hospital et du Duke‑NUS rapportent que 40 personnes hypertendues ayant reçu des suppléments de potassium adaptés individuellement pour augmenter l’apport vers une plage normale ont présenté une pression artérielle plus basse et des niveaux de sodium musculaire réduits dans l’étude décrite.",
+          "whyItMatters": "Les résultats s’ajoutent aux preuves que l’apport en potassium peut influencer la pression artérielle et le traitement du sodium par l’organisme ; comme il s’agit d’une petite étude avec supplémentation ajustée individuellement, les résultats sont prometteurs mais préliminaires et ne prouvent pas des bénéfices ou une sécurité à long terme dans des populations plus larges.",
+          "takeaways": [
+            "Étude humaine de 40 patients hypertendus utilisant des suppléments de potassium individualisés.",
+            "Réductions observées de la pression artérielle et du sodium musculaire après augmentation du potassium vers une plage normale.",
+            "La petite taille de l’échantillon et les interventions à court terme limitent la généralisabilité ; les effets peuvent varier selon l’état de santé et les médicaments concomitants.",
+            "Les décisions cliniques sur les suppléments doivent prendre en compte l’alimentation globale, la fonction rénale et les traitements en cours ; ce rapport ne remplace pas un avis médical."
+          ]
+        },
+        "de": {
+          "title": "Individualisierte Kalium‑Supplementierung senkte Blutdruck und Muskel‑Natrium in kleiner Hypertensionsstudie",
+          "summary": "Forscher des Changi General Hospital und Duke‑NUS berichten, dass 40 Menschen mit Bluthochdruck, die individuell angepasste Kaliumpräparate erhielten, um die Zufuhr in Richtung Normalbereich zu erhöhen, in der beschriebenen Studie einen niedrigeren Blutdruck und reduzierte Muskel‑Natriumwerte zeigten.",
+          "whyItMatters": "Die Ergebnisse tragen zur Evidenz bei, dass die Kaliumzufuhr Blutdruck und Natriumverarbeitung im Körper beeinflussen kann; da es sich um eine kleine, individuell angepasste Supplementierungsstudie handelt, sind die Resultate vielversprechend, aber vorläufig und beweisen keine langfristigen Vorteile oder Sicherheit in breiteren Populationen.",
+          "takeaways": [
+            "Kleine Humanstudie mit 40 Patientinnen und Patienten mit Bluthochdruck, die individualisierte Kaliumsupplemente erhielten.",
+            "Beobachtete Reduktionen von Blutdruck und Muskel‑Natrium nach Anhebung der Kaliumzufuhr in Richtung Normalbereich.",
+            "Kleine Stichprobe und kurzfristige Interventionen schränken die Verallgemeinerbarkeit ein; die Effekte können je nach zugrundeliegendem Gesundheitszustand und Medikamenten variieren.",
+            "Klinische Entscheidungen zu Supplementen sollten die Gesamternährung, Nierenfunktion und begleitende Medikamente berücksichtigen; dieser Bericht ersetzt keine medizinische Beratung."
+          ]
+        },
+        "pt-br": {
+          "title": "Suplementação individualizada de potássio reduziu pressão arterial e sódio muscular em pequeno estudo com hipertensos",
+          "summary": "Pesquisadores do Changi General Hospital e do Duke‑NUS relatam que 40 pessoas com hipertensão que receberam suplementos de potássio ajustados individualmente, para elevar a ingestão em direção à faixa normal, apresentaram pressão arterial mais baixa e níveis reduzidos de sódio muscular no estudo descrito.",
+          "whyItMatters": "Os resultados acrescentam evidências de que a ingestão de potássio pode influenciar a pressão arterial e o manejo do sódio no organismo; por se tratar de um estudo pequeno com suplementação ajustada individualmente, os achados são promissores, porém preliminares e não comprovam benefícios ou segurança a longo prazo em populações mais amplas.",
+          "takeaways": [
+            "Estudo em humanos com 40 pacientes hipertensos usando suplementos de potássio individualizados.",
+            "Reduções observadas na pressão arterial e no sódio muscular após aumento do potássio em direção à faixa normal.",
+            "A amostra pequena e as intervenções de curto prazo limitam a generalização; os efeitos podem variar conforme saúde subjacente e medicamentos em uso.",
+            "Decisões clínicas sobre suplementos devem considerar a dieta global, a função renal e medicamentos concomitantes; este relatório não substitui aconselhamento médico."
+          ]
+        },
+        "hu": {
+          "title": "Személyre szabott káliumpótlás csökkentette a vérnyomást és az izom nátriumszintjét kis magasvérnyomásos vizsgálatban",
+          "summary": "A Changi General Hospital és a Duke‑NUS kutatói arról számolnak be, hogy 40 magasvérnyomásos résztvevőnél, akiknél egyénre szabott káliumpótlást alkalmaztak az ajánlott tartomány felé növelés céljából, a vizsgálatban alacsonyabb vérnyomást és csökkent izombeli nátriumszinteket észleltek.",
+          "whyItMatters": "Az eredmények megerősítik, hogy a káliumbevitel befolyásolhatja a vérnyomást és a szervezet nátriumkezelését; mivel ez egy kis, egyénre szabott pótlást vizsgáló tanulmány volt, az eredmények ígéretesek, de előzetesek, és nem igazolják a hosszú távú előnyöket vagy a széles körű biztonságosságot.",
+          "takeaways": [
+            "Emberi vizsgálat 40 magasvérnyomásos beteg bevonásával, egyénre szabott káliumpótlást alkalmazva.",
+            "A kálium növelése az ajánlott tartomány felé csökkentett vérnyomást és izombeli nátriumszinteket eredményezett a megfigyelések szerint.",
+            "A kis minta és a rövid távú beavatkozás korlátozza az általánosíthatóságot; az eredmények a háttérbetegségektől és gyógyszerektől függően változhatnak.",
+            "A kiegészítésekkel kapcsolatos klinikai döntéseknél figyelembe kell venni az összes étrendet, a vesefunkciót és az egyidejű gyógyszereket; ez a közlemény nem helyettesíti az orvosi tanácsot."
+          ]
+        },
+        "ar": {
+          "title": "تعويض البوتاسيوم المخصص خفض ضغط الدم وصوديوم العضلات في دراسة صغيرة لمرضى ارتفاع ضغط الدم",
+          "summary": "أفاد باحثون من مستشفى تشانجي العام وDuke‑NUS أن 40 شخصًا مصابًا بارتفاع ضغط الدم حصلوا على مكملات بوتاسيوم مكيَّفة لرفع الاستهلاك نحو النطاق الطبيعي، وأظهرت الدراسة هبوطًا في ضغط الدم وانخفاضًا في مستويات الصوديوم في العضلات.",
+          "whyItMatters": "تدعم النتائج فكرة أن تناول البوتاسيوم يمكن أن يؤثر على ضغط الدم ومعالجة الصوديوم في الجسم؛ ولأن الدراسة صغيرة ومعتمدة على تعديل جرعات فردية، فإن النتائج مبشرة لكنها تمهيدية ولا تثبت فوائد أو سلامة طويلة الأمد عبر مجموعات أوسع.",
+          "takeaways": [
+            "دراسة بشرية شملت 40 مريضًا بارتفاع ضغط الدم استخدمت تعويض بوتاسيوم مخصّصًا لكل فرد.",
+            "لوحظ انخفاض في ضغط الدم ومستويات صوديوم العضلات بعد زيادة البوتاسيوم نحو النطاق الطبيعي.",
+            "حجم العينة الصغير والتداخل قصير الأمد يحدّان من إمكانية تعميم النتائج؛ قد تختلف الآثار حسب الحالات الصحية والأدوية المصاحبة.",
+            "عند اتخاذ قرارات سريرية بشأن المكملات يجب مراعاة النظام الغذائي العام ووظيفة الكلى والأدوية المصاحبة؛ هذا التقرير لا يغني عن المشورة الطبية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=singapore-study-highlights-role-of-potassium-in-managing-hyperten-f10966f54fa9",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/singapore-study-highlights-role-of-potassium-in-managing-hyperten-f10966f54fa9-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/singapore-study-highlights-role-of-potassium-in-managing-hyperten-f10966f54fa9-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Individualised potassium supplementation lowered blood pressure and muscle sodium in small hypertensive study.\nStory summary: Researchers from Changi General Hospital and Duke‑NUS report that 40 people with hypertension who received tailored potassium supplements to raise intake toward the normal range showed lower blood pressure and reduced muscle sodium levels in the study described..\nCategory: blood vessels and cardiovascular health.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "how-the-brain-blends-vocal-rhythm-and-grammar-in-speech-17c3ae9cc6f0",
+      "category": "neuroscience and brain science",
+      "sourceName": "neurosciencenews.com",
+      "sourceUrl": "https://neurosciencenews.com/speech-meaning-neuroscience-32461/",
+      "sourceTitle": "How the Brain Blends Vocal Rhythm and Grammar in Speech",
+      "publishedAt": "Mon, 07 Dec 2026 18:41:01 +0000",
+      "languages": {
+        "en": {
+          "title": "Brain activity during natural storytelling suggests prosody and grammar are interdependent",
+          "summary": "Researchers who recorded brain responses while people listened to natural stories found evidence that the brain does not process vocal rhythm (prosody) and sentence structure (grammar) in isolation; instead, information from each domain helps interpret the other, according to the reported recordings.",
+          "whyItMatters": "Understanding how multiple speech features are integrated in real listening conditions can inform models of language processing and may have implications for diagnosing and treating communication disorders, but the report describes neural recordings rather than clinical trials.",
+          "takeaways": [
+            "Study used recordings of brain activity during natural-story listening to examine speech processing.",
+            "Findings indicate interactive processing between prosody and grammar rather than strictly separate pathways.",
+            "Results advance basic neuroscience of language; implications for therapy or technology require further applied research.",
+            "This is observational neuroscience work—causal claims about behaviour or treatment effects are premature."
+          ]
+        },
+        "es": {
+          "title": "Actividad cerebral durante narración natural sugiere que prosodia y gramática son interdependientes",
+          "summary": "Investigadores que registraron respuestas cerebrales mientras personas escuchaban historias naturales hallaron evidencia de que el cerebro no procesa la prosodia (ritmo vocal) y la estructura de la oración (gramática) de forma aislada; según las grabaciones reportadas, la información de cada dominio ayuda a interpretar la otra.",
+          "whyItMatters": "Comprender cómo se integran múltiples características del habla en condiciones reales de escucha puede informar modelos del procesamiento del lenguaje y puede tener implicaciones para el diagnóstico y tratamiento de trastornos de la comunicación, pero el informe describe registros neuronales más que ensayos clínicos.",
+          "takeaways": [
+            "El estudio utilizó registros de actividad cerebral durante la escucha de historias naturales para examinar el procesamiento del habla.",
+            "Los hallazgos indican un procesamiento interactivo entre prosodia y gramática en lugar de vías estrictamente separadas.",
+            "Los resultados avanzan la neurociencia básica del lenguaje; sus implicaciones para terapia o tecnología requieren investigación aplicada adicional.",
+            "Se trata de trabajo observacional en neurociencia: las afirmaciones causales sobre comportamiento o efectos terapéuticos son prematuras."
+          ]
+        },
+        "ru": {
+          "title": "Активность мозга при естественном рассказывании показывает взаимозависимость просодии и грамматики",
+          "summary": "Исследователи, регистрировавшие ответы мозга у людей, слушавших естественные рассказы, обнаружили данные о том, что мозг не обрабатывает речевой ритм (просодию) и синтаксическую структуру (грамматику) по отдельности; согласно зарегистрированным данным, информация из каждой области помогает интерпретировать другую.",
+          "whyItMatters": "Понимание того, как интегрируются разные характеристики речи в реальных условиях слушания, может помочь создать модели обработки языка и потенциально повлиять на диагностику и лечение нарушений коммуникации, но в отчёте описаны нейронные записи, а не клинические испытания.",
+          "takeaways": [
+            "В исследовании использовались записи активности мозга при прослушивании естественных рассказов для изучения обработки речи.",
+            "Результаты указывают на интерактивную обработку просодии и грамматики, а не на строго разделённые пути.",
+            "Это продвижение в фундаментальной нейронауке языка; выводы для терапии или технологий требуют дальнейших прикладных исследований.",
+            "Это наблюдательная нейронаучная работа — делать причинно-следственные выводы о поведении или лечебном эффекте преждевременно."
+          ]
+        },
+        "uk": {
+          "title": "Активність мозку під час природного оповідання вказує на взаємозалежність просодії та граматики",
+          "summary": "Дослідники, які записували відповіді мозку під час прослуховування природних оповідань, виявили докази того, що мозок не обробляє вокальний ритм (просодію) та структуру речень (граматику) ізольовано; натомість інформація з кожної області допомагає тлумачити іншу, згідно з наведеними записами.",
+          "whyItMatters": "Розуміння того, як кілька мовних ознак інтегруються в реальних умовах слухання, може інформувати моделі обробки мови і мати наслідки для діагностики та лікування порушень комунікації, але звіт описує нейронні записи, а не клінічні випробування.",
+          "takeaways": [
+            "Дослідження використало записи активності мозку під час прослуховування природних оповідань для вивчення обробки мовлення.",
+            "Результати вказують на інтерактивну обробку між просодією та граматикою, а не на суворо розділені шляхи.",
+            "Робота розвиває базову нейронауку мови; наслідки для терапії або технологій вимагають подальших прикладних досліджень.",
+            "Це спостережна нейронаукова робота — причинні твердження про поведінку або лікування передчасні."
+          ]
+        },
+        "fr": {
+          "title": "L’activité cérébrale lors de récits naturels suggère une interdépendance entre prosodie et grammaire",
+          "summary": "Des chercheurs ayant enregistré les réponses cérébrales pendant l’écoute d’histoires naturelles ont trouvé des éléments indiquant que le cerveau ne traite pas la rythmique vocale (prosodie) et la structure des phrases (grammaire) de façon isolée ; au contraire, l’information de chaque domaine aide à interpréter l’autre, selon les enregistrements rapportés.",
+          "whyItMatters": "Comprendre comment plusieurs caractéristiques de la parole sont intégrées en conditions d’écoute réelles peut informer les modèles de traitement du langage et avoir des implications pour le diagnostic et le traitement des troubles de la communication, mais le rapport décrit des enregistrements neuronaux plutôt que des essais cliniques.",
+          "takeaways": [
+            "Étude utilisant des enregistrements d’activité cérébrale lors de l’écoute d’histoires naturelles pour examiner le traitement de la parole.",
+            "Les résultats indiquent un traitement interactif entre prosodie et grammaire plutôt que des voies strictement séparées.",
+            "Ces résultats font progresser les connaissances de base en neuroscience du langage ; les implications pour la thérapie ou la technologie nécessitent des recherches appliquées supplémentaires.",
+            "Il s’agit d’un travail d’observation en neurosciences — les affirmations causales sur le comportement ou l’effet des traitements sont prématurées."
+          ]
+        },
+        "de": {
+          "title": "Gehirnaktivität beim natürlichen Erzählen legt nahe, dass Prosodie und Grammatik voneinander abhängig sind",
+          "summary": "Forscher, die Hirnantworten aufgezeichnet haben, während Menschen natürlichen Geschichten lauschten, fanden Hinweise darauf, dass das Gehirn vokalen Rhythmus (Prosodie) und Satzstruktur (Grammatik) nicht isoliert verarbeitet; stattdessen helfen Informationen aus beiden Bereichen, einander zu interpretieren, so die berichteten Aufzeichnungen.",
+          "whyItMatters": "Zu verstehen, wie mehrere Sprachmerkmale in realen Hörsituationen integriert werden, kann Modelle der Sprachverarbeitung informieren und mögliche Auswirkungen auf Diagnose und Behandlung von Kommunikationsstörungen haben; der Bericht beschreibt jedoch neuronale Aufzeichnungen und keine klinischen Studien.",
+          "takeaways": [
+            "Studie nutzte Aufzeichnungen der Gehirnaktivität beim Zuhören natürlicher Geschichten, um Sprachverarbeitung zu untersuchen.",
+            "Die Befunde deuten auf eine interaktive Verarbeitung von Prosodie und Grammatik hin, statt strikt getrennte Bahnen.",
+            "Ergebnisse fördern die Grundlagenneuroscience der Sprache; Auswirkungen auf Therapie oder Technik erfordern weitere angewandte Forschung.",
+            "Es handelt sich um beobachtende neurowissenschaftliche Arbeit—kausale Aussagen über Verhalten oder Behandlungseffekte sind verfrüht."
+          ]
+        },
+        "pt-br": {
+          "title": "Atividade cerebral durante narração natural sugere que prosódia e gramática são interdependentes",
+          "summary": "Pesquisadores que registraram respostas cerebrais enquanto pessoas ouviam histórias naturais encontraram evidências de que o cérebro não processa ritmo vocal (prosódia) e estrutura de sentenças (gramática) de forma isolada; em vez disso, informações de cada domínio ajudam a interpretar o outro, segundo os registros relatados.",
+          "whyItMatters": "Entender como múltiplas características da fala são integradas em condições de escuta reais pode informar modelos de processamento de linguagem e ter implicações para diagnóstico e tratamento de distúrbios da comunicação, mas o relatório descreve gravações neurais e não ensaios clínicos.",
+          "takeaways": [
+            "Estudo usou registros de atividade cerebral durante a escuta de histórias naturais para examinar o processamento da fala.",
+            "Os achados indicam processamento interativo entre prosódia e gramática, em vez de vias estritamente separadas.",
+            "Resultados avançam a neurociência básica da linguagem; implicações para terapia ou tecnologia exigem pesquisas aplicadas adicionais.",
+            "Trata‑se de trabalho observacional em neurociência—afirmar causalidade sobre comportamento ou efeitos de tratamento é prematuro."
+          ]
+        },
+        "hu": {
+          "title": "Agytevékenység természetes történetmesélés közben: a prozódia és a nyelvtan kölcsönösen hatnak egymásra",
+          "summary": "Kutatók, akik agyi válaszokat rögzítettek embereknél természetes történetek hallgatása közben, arra találtak bizonyítékot, hogy az agy nem dolgozza fel elkülönülve a beszéd ritmusát (prozódiát) és a mondatszerkezetet (nyelvtant); e helyett az egyik terület információi segítik a másik értelmezését a jelentett felvételek szerint.",
+          "whyItMatters": "Az, hogy miként integrálja az agy a több beszédjellemzőt valós hallgatási körülmények között, hozzájárulhat a nyelvfeldolgozás modellezéséhez, és hatással lehet a kommunikációs zavarok diagnosztikájára vagy kezelésére, de a jelentés idegrögzítéseket ír le, nem klinikai vizsgálatokat.",
+          "takeaways": [
+            "A tanulmány természetes történethallgatás közbeni agyi aktivitásfelvételeket használva vizsgálta a beszédfeldolgozást.",
+            "Az eredmények interaktív feldolgozást jeleznek a prozódia és a nyelvtan között, nem pedig szigorúan elkülönült útvonalakat.",
+            "Az eredmények az alapvető idegtudományhoz adnak hozzáismeretet a nyelvről; terápiás vagy technológiai alkalmazásokhoz további alkalmazott kutatás szükséges.",
+            "Ez megfigyeléses idegtudományi munka—ok-okozati állítások a viselkedésre vagy kezelési hatásokra még koraiak."
+          ]
+        },
+        "ar": {
+          "title": "نشاط الدماغ أثناء السرد الطبيعي يوحي بأن الانغام والنحو مترابطان",
+          "summary": "سجّل باحثون استجابات دماغية لدى أشخاص يستمعون إلى قصص طبيعية ووجدوا أدلة على أن الدماغ لا يعالج إيقاع الصوت (تجويد/نبرة الكلام) وبنية الجملة (النحو) بمعزل عن بعضهما؛ بل تساعد معلومات كل مجال في تفسير الأخرى وفقًا للتسجيلات المبلَّغ عنها.",
+          "whyItMatters": "فهم كيفية دمج ميزات متعددة للصوت أثناء الاستماع الواقعي يمكن أن يثري نماذج معالجة اللغة وقد يكون له تداعيات في تشخيص وعلاج اضطرابات الاتصال، لكن التقرير يصف تسجيلات عصبية وليس تجارب سريرية.",
+          "takeaways": [
+            "استخدمت الدراسة تسجيلات نشاط الدماغ أثناء الاستماع إلى قصص طبيعية لفحص معالجة الكلام.",
+            "تشير النتائج إلى معالجة تفاعلية بين التجويد والنحو بدلاً من مسارات منفصلة تمامًا.",
+            "تقدّم النتائج فهمًا أساسيًا لعلم أعصاب اللغة؛ والتطبيقات العلاجية أو التكنولوجية تتطلب أبحاثًا تطبيقية إضافية.",
+            "هذا عمل ملاحظي في علم الأعصاب—الادعاءات السببية حول السلوك أو أثر العلاجات ما تزال مبكرة."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=how-the-brain-blends-vocal-rhythm-and-grammar-in-speech-17c3ae9cc6f0",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/how-the-brain-blends-vocal-rhythm-and-grammar-in-speech-17c3ae9cc6f0-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/how-the-brain-blends-vocal-rhythm-and-grammar-in-speech-17c3ae9cc6f0-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Brain activity during natural storytelling suggests prosody and grammar are interdependent.\nStory summary: Researchers who recorded brain responses while people listened to natural stories found evidence that the brain does not process vocal rhythm (prosody) and sentence structure (grammar) in isolation; instead, information from each domain helps interpret the other, according to the reported recordings..\nCategory: neuroscience and brain science.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "biomarker-shows-promise-in-testicular-germ-cell-tumors-a468761c0237",
+      "category": "cancer prevention and treatment",
+      "sourceName": "medpagetoday.com",
+      "sourceUrl": "https://www.medpagetoday.com/meetingcoverage/suo/124163",
+      "sourceTitle": "Biomarker Shows Promise in Testicular Germ Cell Tumors",
+      "publishedAt": "Mon, 07 Dec 2026 11:55:56 -0500",
+      "languages": {
+        "en": {
+          "title": "microRNA‑371a‑3p (miR‑371) reported as an accurate biomarker for testicular germ cell tumours in meeting studies",
+          "summary": "Two studies presented at a meeting, summarized by MedPage Today, suggested that circulating microRNA‑371a‑3p could be an accurate biomarker for identifying testicular germ cell tumours; presenters noted strong performance in the datasets discussed.",
+          "whyItMatters": "A reliable blood biomarker could improve diagnosis and monitoring for testicular germ cell tumours and reduce reliance on invasive procedures, but meeting reports usually describe early or interim results that need peer‑review and validation in larger, independent cohorts before clinical adoption.",
+          "takeaways": [
+            "Evidence comes from two studies presented at a medical meeting rather than final peer‑reviewed publications described in the summary.",
+            "miR‑371 showed promising accuracy in the reported datasets, potentially aiding detection and management of testicular germ cell tumours.",
+            "Further validation, standardisation of assays and assessment in diverse clinical settings are needed before routine clinical use.",
+            "Meeting presentations can highlight promising leads but are not definitive proof of clinical effectiveness."
+          ]
+        },
+        "es": {
+          "title": "microARN‑371a‑3p (miR‑371) reportado como biomarcador preciso para tumores germinales testiculares en estudios presentados en reunión",
+          "summary": "Dos estudios presentados en una reunión, resumidos por MedPage Today, sugirieron que la microARN circulante microRNA‑371a‑3p podría ser un biomarcador preciso para identificar tumores germinales testiculares; los presentadores señalaron un buen desempeño en los conjuntos de datos discutidos.",
+          "whyItMatters": "Un biomarcador sanguíneo fiable podría mejorar el diagnóstico y el seguimiento de los tumores germinales testiculares y reducir la dependencia de procedimientos invasivos, pero los informes de reuniones suelen describir resultados tempranos o interinos que necesitan revisión por pares y validación en cohortes mayores e independientes antes de su adopción clínica.",
+          "takeaways": [
+            "La evidencia proviene de dos estudios presentados en una reunión médica en lugar de publicaciones finales revisadas por pares descritas en el resumen.",
+            "miR‑371 mostró una precisión prometedora en los conjuntos de datos reportados, con potencial para ayudar en la detección y manejo de tumores germinales testiculares.",
+            "Se necesita validación adicional, estandarización de ensayos y evaluación en distintos entornos clínicos antes del uso rutinario.",
+            "Las presentaciones en reuniones pueden señalar direcciones prometedoras, pero no constituyen prueba definitiva de eficacia clínica."
+          ]
+        },
+        "ru": {
+          "title": "microRNA‑371a‑3p (miR‑371) сообщается как точный биомаркер для тестикулярных герминативных опухолей в докладах на конференции",
+          "summary": "Два исследования, представленные на конференции и суммированные MedPage Today, предположили, что циркулирующая микроРНК‑371a‑3p может быть точным биомаркером для выявления тестикулярных герминативных опухолей; докладчики отметили высокую эффективность в обсуждавшихся наборах данных.",
+          "whyItMatters": "Надёжный биомаркер в крови мог бы улучшить диагностику и мониторинг тестикулярных герминативных опухолей и снизить зависимость от инвазивных процедур, но доклады на конференциях обычно отражают ранние или предварительные результаты, которые требуют рецензирования и валидации в больших независимых когортах перед клиническим применением.",
+          "takeaways": [
+            "Данные получены из двух исследований, представленных на медицинской конференции, а не из окончательных публикаций, прошедших рецензирование.",
+            "miR‑371 продемонстрировала многообещающую точность в обсуждаемых наборах данных, потенциально помогая в обнаружении и управлении герминативными опухолями яичка.",
+            "Требуются дальнейшая валидация, стандартизация тестов и оценка в разнообразных клинических условиях перед рутинным использованием.",
+            "Доклады на конференциях могут указывать на перспективные направления, но не являются окончательным доказательством клинической эффективности."
+          ]
+        },
+        "uk": {
+          "title": "мікроРНК‑371a‑3p (miR‑371) повідомляється як точний біомаркер для герміногенних пухлин яєчка у дослідженнях, представлених на конференції",
+          "summary": "Дві роботи, представлені на науковому засіданні і підсумовані MedPage Today, припустили, що циркулююча мікроРНК‑371a‑3p може бути точним біомаркером для виявлення герміногенних пухлин яєчка; доповідачі відзначали високу продуктивність у наведених наборах даних.",
+          "whyItMatters": "Надійний біомаркер у крові міг би покращити діагностику та моніторинг герміногенних пухлин яєчка і зменшити залежність від інвазивних процедур, але повідомлення з конференцій зазвичай описують ранні або проміжні результати, які потребують рецензії та валідації в більших незалежних когортах перед клінічним впровадженням.",
+          "takeaways": [
+            "Докази походять з двох досліджень, представлених на медичному засіданні, а не з остаточних рецензованих публікацій.",
+            "miR‑371 показала обнадійливу точність у наведених наборах даних, потенційно допомагаючи у виявленні та веденні герміногенних пухлин яєчка.",
+            "Необхідні подальша валідація, стандартизація тестів та оцінка в різних клінічних умовах перед рутинним використанням.",
+            "Доповіді на конференціях можуть вказувати на перспективні напрями, але не є остаточним доказом клінічної ефективності."
+          ]
+        },
+        "fr": {
+          "title": "microARN‑371a‑3p (miR‑371) rapporté comme biomarqueur précis pour les tumeurs germinales testiculaires dans des études présentées en congrès",
+          "summary": "Deux études présentées lors d’un congrès, résumées par MedPage Today, ont suggéré que le microARN circulant miR‑371a‑3p pourrait être un biomarqueur précis pour l’identification des tumeurs germinales testiculaires ; les intervenants ont noté de bonnes performances dans les jeux de données discutés.",
+          "whyItMatters": "Un biomarqueur sanguin fiable pourrait améliorer le diagnostic et le suivi des tumeurs germinales testiculaires et réduire le recours à des procédures invasives, mais les rapports de congrès décrivent généralement des résultats précoces ou intermédiaires qui nécessitent une évaluation par les pairs et une validation dans des cohortes plus larges et indépendantes avant adoption clinique.",
+          "takeaways": [
+            "Les preuves proviennent de deux études présentées lors d’un congrès médical plutôt que d’articles finaux évalués par les pairs.",
+            "miR‑371 a montré une précision prometteuse dans les jeux de données rapportés, ce qui pourrait aider à la détection et à la prise en charge des tumeurs germinales testiculaires.",
+            "Une validation supplémentaire, la standardisation des essais et une évaluation en situations cliniques diverses sont nécessaires avant un usage routinier.",
+            "Les communications en congrès peuvent mettre en lumière des pistes prometteuses mais ne constituent pas une preuve définitive d’efficacité clinique."
+          ]
+        },
+        "de": {
+          "title": "microRNA‑371a‑3p (miR‑371) in Tagungsstudien als genauer Biomarker für Hodengewebstumoren berichtet",
+          "summary": "Zwei auf einer Tagung vorgestellte Studien, zusammengefasst von MedPage Today, legen nahe, dass zirkulierende microRNA‑371a‑3p ein genauer Biomarker zur Identifizierung von Hodentumoren des Keimzelltumor‑Typs sein könnte; Vortragende berichteten von guter Leistung in den diskutierten Datensätzen.",
+          "whyItMatters": "Ein verlässlicher Blut‑Biomarker könnte Diagnose und Überwachung von Keimzelltumoren des Hodens verbessern und die Abhängigkeit von invasiven Verfahren verringern; Tagungsberichte beschreiben jedoch meist frühe oder vorläufige Ergebnisse, die vor klinischer Anwendung einer Peer‑Review und Validierung in größeren, unabhängigen Kohorten bedürfen.",
+          "takeaways": [
+            "Die Evidenz stammt aus zwei Studien, die auf einer medizinischen Tagung vorgestellt wurden, und nicht aus endgültigen Peer‑Review‑Publikationen, wie in der Zusammenfassung beschrieben.",
+            "miR‑371 zeigte in den berichteten Datensätzen vielversprechende Genauigkeit und könnte die Erkennung und das Management von Keimzelltumoren des Hodens unterstützen.",
+            "Weitere Validierung, Standardisierung der Tests und Bewertung in verschiedenen klinischen Umgebungen sind vor routinemäßigem Einsatz erforderlich.",
+            "Tagungspräsentationen können vielversprechende Hinweise liefern, sind aber kein endgültiger Beweis für klinische Wirksamkeit."
+          ]
+        },
+        "pt-br": {
+          "title": "microRNA‑371a‑3p (miR‑371) relatada como biomarcador preciso para tumores germinativos testiculares em estudos apresentados em congresso",
+          "summary": "Dois estudos apresentados em um congresso, resumidos pela MedPage Today, sugeriram que a microRNA circulante miR‑371a‑3p pode ser um biomarcador preciso para identificar tumores germinativos testiculares; os apresentadores notaram bom desempenho nos conjuntos de dados discutidos.",
+          "whyItMatters": "Um biomarcador sanguíneo confiável poderia melhorar o diagnóstico e o acompanhamento de tumores germinativos testiculares e reduzir a dependência de procedimentos invasivos; porém, relatórios de congressos geralmente descrevem resultados iniciais ou provisórios que precisam de revisão por pares e validação em coortes maiores e independentes antes da adoção clínica.",
+          "takeaways": [
+            "As evidências vêm de dois estudos apresentados em um congresso médico, e não de publicações finais revisadas por pares, conforme descrito no resumo.",
+            "miR‑371 apresentou precisão promissora nos conjuntos de dados relatados, potencialmente auxiliando a detecção e o manejo de tumores germinativos testiculares.",
+            "São necessários mais estudos de validação, padronização dos ensaios e avaliação em diferentes contextos clínicos antes do uso rotineiro.",
+            "Apresentações em congressos podem destacar pistas promissoras, mas não constituem prova definitiva de eficácia clínica."
+          ]
+        },
+        "hu": {
+          "title": "A microRNA‑371a‑3p (miR‑371) konferencián bemutatott adatok szerint pontos biomarker lehet a herei csírasejtes daganatokhoz",
+          "summary": "Két, egy konferencián bemutatott tanulmányról számolt be a MedPage Today; ezek szerint a keringő microRNA‑371a‑3p jelölő pontos biomarkerként használható a herei csírasejtes daganatok azonosítására, és az előadók erős teljesítményt jeleztek az általuk tárgyalt adatkészletekben.",
+          "whyItMatters": "Egy megbízható véralapú biomarker javíthatná a herei csírasejtes daganatok diagnózisát és követését, csökkentve az invazív beavatkozások szükségességét, de a konferenciaanyagok általában korai vagy ideiglenes eredményeket mutatnak, amelyeket lektorált publikációkban és nagyobb, független kohortokban kell megerősíteni a klinikai bevezetés előtt.",
+          "takeaways": [
+            "A bizonyíték két, orvosi konferencián bemutatott tanulmányból származik, nem pedig végleges, lektorált publikációkból a összefoglaló szerint.",
+            "A miR‑371 ígéretes pontosságot mutatott a bemutatott adatkészletekben, ami segítheti a herei csírasejtes daganatok felderítését és kezelését.",
+            "További érvényesítésre, a vizsgálatok standardizálására és különböző klinikai környezetekben történő értékelésre van szükség a rutinszerű alkalmazás előtt.",
+            "A konferenciaelőadások ígéretes irányokat jelezhetnek, de nem tekinthetők végleges bizonyítéknak a klinikai hatékonyságról."
+          ]
+        },
+        "ar": {
+          "title": "ذكرت دراستان في مؤتمر أن microRNA‑371a‑3p (miR‑371) قد يكون علامة حيوية دقيقة لأورام الخلايا الجرثومية الخصوية",
+          "summary": "قدمت دراستان في مؤتمر—ووردت خلاصة ذلك عبر MedPage Today—تشيران إلى أن microRNA‑371a‑3p المتداول في الدم قد يكون علامة حيوية دقيقة لتحديد أورام الخلايا الجرثومية الخصوية؛ وأشار مقدمو العروض إلى أداء قوي في مجموعات البيانات التي نوقشت.",
+          "whyItMatters": "قد يحسّن وجود علامة حيوية دموية موثوقة تشخيص ومراقبة أورام الخلايا الجرثومية الخصوية ويقلل الاعتماد على إجراءات غازية، لكن تقارير المؤتمرات عادةً ما تعرض نتائج مبكرة أو مؤقتة تحتاج إلى مراجعة النظراء والتحقق في مجموعات أكبر ومستقلة قبل اعتمادها سريريًا.",
+          "takeaways": [
+            "الأدلة تأتي من دراستين عُرضتا في مؤتمر طبي، وليستا منشورات نهائية مُراجعة من قبل النظراء بحسب الملخص.",
+            "أظهرت miR‑371 دقة واعدة في مجموعات البيانات المبلغ عنها، مما قد يساعد في كشف وإدارة أورام الخلايا الجرثومية الخصوية.",
+            "مطلوب مزيد من التحقق، وتوحيد التحاليل، وتقييم في بيئات سريرية متنوعة قبل الاستخدام الروتيني.",
+            "عرض المؤتمرات يمكن أن يبرز مسارات واعدة لكنه ليس دليلاً قاطعًا على الفعالية السريرية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=biomarker-shows-promise-in-testicular-germ-cell-tumors-a468761c0237",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/biomarker-shows-promise-in-testicular-germ-cell-tumors-a468761c0237-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/biomarker-shows-promise-in-testicular-germ-cell-tumors-a468761c0237-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: microRNA‑371a‑3p (miR‑371) reported as an accurate biomarker for testicular germ cell tumours in meeting studies.\nStory summary: Two studies presented at a meeting, summarized by MedPage Today, suggested that circulating microRNA‑371a‑3p could be an accurate biomarker for identifying testicular germ cell tumours; presenters noted strong performance in the datasets discussed..\nCategory: cancer prevention and treatment.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "scientists-discover-a-surprising-source-of-protein-we-ve-been-thr-943abba471a3",
+      "category": "nutrition",
+      "sourceName": "sciencedaily.com",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
+      "sourceTitle": "Scientists discover a surprising source of protein we’ve been throwing away",
+      "publishedAt": "Mon, 07 Dec 2026 04:47:47 EST",
+      "languages": {
+        "en": {
+          "title": "Common marigold flowers identified as a potential heat‑resistant plant protein source (food science research)",
+          "summary": "Researchers report that discarded marigold flowers may provide a heat‑resistant, flavor‑enhancing, textural plant protein ingredient, suggesting a possible new sustainable source after processing described in the report.",
+          "whyItMatters": "Exploring non‑traditional plant protein sources could diversify food supply and reduce waste; however, food‑science demonstrations of ingredient potential need nutritional analysis, safety testing, scaling and sensory evaluation before consumer application.",
+          "takeaways": [
+            "Report describes potential of marigold flower biomass as a plant protein ingredient with heat resistance and texture benefits.",
+            "Findings are at the food‑science/ingredient research stage—nutritional content, allergenicity and large‑scale feasibility require further study.",
+            "Using discarded flowers could reduce waste, but processing and regulatory approval would be necessary for food use.",
+            "This is not a consumer recommendation; more evidence on safety and nutrition is needed before commercialisation."
+          ]
+        },
+        "es": {
+          "title": "Flores comunes de caléndula identificadas como posible fuente de proteína vegetal resistente al calor (investigación en ciencia de alimentos)",
+          "summary": "Investigadores reportan que flores de caléndula desechadas podrían proporcionar un ingrediente proteico vegetal resistente al calor, que mejora el sabor y la textura, sugiriendo una posible nueva fuente sostenible tras el procesamiento descrito en el informe.",
+          "whyItMatters": "Explorar fuentes de proteína vegetal no tradicionales podría diversificar el suministro de alimentos y reducir el desperdicio; sin embargo, las demostraciones en ciencia de alimentos sobre el potencial de un ingrediente requieren análisis nutricional, pruebas de seguridad, escalado y evaluación sensorial antes de su aplicación al consumidor.",
+          "takeaways": [
+            "El informe describe el potencial de la biomasa de flores de caléndula como ingrediente proteico vegetal con resistencia al calor y beneficios de textura.",
+            "Los hallazgos están en la etapa de investigación de ingredientes/ciencia de alimentos: el contenido nutricional, la alergenicidad y la viabilidad a gran escala requieren más estudio.",
+            "Usar flores desechadas podría reducir residuos, pero sería necesario el procesamiento y la aprobación regulatoria para uso alimentario.",
+            "Esto no es una recomendación para consumidores; se necesita más evidencia sobre seguridad y nutrición antes de la comercialización."
+          ]
+        },
+        "ru": {
+          "title": "Обычные бархатцы выявлены как потенциальный источник термостойкого растительного белка (исследование в пищевой науке)",
+          "summary": "Исследователи сообщают, что утилизируемые цветки бархатцев могут служить источником термостойкого растительного белкового ингредиента, улучшающего вкус и текстуру, что указывает на возможный новый устойчивый источник после описанной обработки.",
+          "whyItMatters": "Изучение нетрадиционных источников растительного белка может диверсифицировать продовольственное снабжение и сократить отходы; однако демонстрации потенциальных ингредиентов в пищевой науке требуют анализа питательной ценности, испытаний безопасности, масштабирования и сенсорной оценки перед применением для потребителей.",
+          "takeaways": [
+            "В отчёте описывается потенциал биомассы цветков бархатцев как белкового ингредиента с термостойкостью и преимуществами по текстуре.",
+            "Результаты находятся на стадии исследований ингредиентов/пищевой науки — требуется дальнейшее изучение питательной ценности, аллергенности и масштабируемости.",
+            "Использование утилизируемых цветов может снизить отходы, но потребуются технологии переработки и регуляторное одобрение для пищевого применения.",
+            "Это не рекомендация для потребителей; перед коммерциализацией нужна дополнительная информация о безопасности и питании."
+          ]
+        },
+        "uk": {
+          "title": "Звичайні квіти календули визначені як потенційне джерело теплостійкого рослинного білка (дослідження харчової науки)",
+          "summary": "Дослідники повідомляють, що викинуті віночки календули можуть слугувати інгредієнтом рослинного білка, стійкого до нагрівання, який підсилює смак і текстуру, що свідчить про можливе нове стійке джерело після описаної обробки.",
+          "whyItMatters": "Дослідження нетрадиційних джерел рослинного білка може диверсифікувати продовольчий ресурс і зменшити відходи; однак демонстрації потенціалу інгредієнта у харчовій науці потребують аналізу харчової цінності, оцінки безпечності, масштабування виробництва та сенсорного тестування перед використанням споживачами.",
+          "takeaways": [
+            "У звіті описано потенціал біомаси квітів календули як інгредієнта рослинного білка з тепло-стійкістю та перевагами в текстурі.",
+            "Результати знаходяться на етапі досліджень інгредієнтів/харчової науки — вимагаються додаткові дослідження щодо харчової цінності, алергенності та масштабної життєздатності.",
+            "Використання відкинутих квітів може зменшити відходи, але для їх харчового застосування необхідні процесинг і регуляторне схвалення.",
+            "Це не рекомендація для споживачів; перед комерціалізацією потрібні додаткові докази безпеки та харчової корисності."
+          ]
+        },
+        "fr": {
+          "title": "Des fleurs de souci communes identifiées comme source potentielle de protéine végétale résistante à la chaleur (recherche alimentaire)",
+          "summary": "Des chercheurs rapportent que les fleurs de souci jetées pourraient fournir un ingrédient protéique végétal résistant à la chaleur, améliorant la saveur et la texture, ce qui suggère une nouvelle source potentiellement durable après le procédé décrit.",
+          "whyItMatters": "Explorer des sources non traditionnelles de protéines végétales pourrait diversifier l’offre alimentaire et réduire les déchets ; toutefois, les démonstrations en science des aliments du potentiel d’un ingrédient nécessitent des analyses nutritionnelles, des tests de sécurité, une montée en échelle et des évaluations sensorielles avant une application auprès des consommateurs.",
+          "takeaways": [
+            "Le rapport décrit le potentiel de la biomasse de fleurs de souci comme ingrédient protéique végétal avec résistance à la chaleur et avantages texturaux.",
+            "Les résultats sont au stade de la recherche d’ingrédients/science alimentaire — la teneur nutritionnelle, l’allergénicité et la faisabilité à grande échelle requièrent des études ultérieures.",
+            "L’utilisation de fleurs jetées pourrait réduire les déchets, mais un traitement et une approbation réglementaire seraient nécessaires pour un usage alimentaire.",
+            "Il ne s’agit pas d’une recommandation aux consommateurs ; davantage de preuves sur la sécurité et la nutrition sont nécessaires avant commercialisation."
+          ]
+        },
+        "de": {
+          "title": "Gewöhnliche Ringelblumen als potenzielle hitzebeständige pflanzliche Proteinquelle identifiziert (Lebensmittelforschung)",
+          "summary": "Forscher berichten, dass entsorgte Ringelblumenblüten nach der im Bericht beschriebenen Verarbeitung eine hitzebeständige, geschmacks‑verstärkende und texturgebende pflanzliche Proteinzutat liefern könnten und damit eine mögliche neue nachhaltige Quelle darstellen.",
+          "whyItMatters": "Die Erforschung unkonventioneller pflanzlicher Proteinquellen könnte die Vielfalt der Lebensmittelversorgung erhöhen und Abfall reduzieren; Lebensmittelforschungs‑Demonstrationen des Zutatenpotenzials benötigen jedoch Nährwertanalysen, Sicherheitstests, Skalierung und sensorische Bewertungen, bevor sie für Verbraucher angewendet werden können.",
+          "takeaways": [
+            "Der Bericht beschreibt das Potenzial von Ringelblumenblütenbiomasse als pflanzliche Proteinzutat mit Hitzebeständigkeit und texturalen Vorteilen.",
+            "Die Befunde befinden sich im Bereich der Lebensmittelforschung/Zutatenentwicklung—Nährstoffgehalt, Allergenität und großtechnische Machbarkeit müssen weiter untersucht werden.",
+            "Die Nutzung entsorgter Blüten könnte Abfall reduzieren, aber Verarbeitung und behördliche Zulassung wären für eine Lebensmittelverwendung notwendig.",
+            "Dies ist keine Verbrauchsempfehlung; vor einer Kommerzialisierung sind mehr Nachweise zu Sicherheit und Nährwert erforderlich."
+          ]
+        },
+        "pt-br": {
+          "title": "Malmequeres comuns identificados como potencial fonte vegetal de proteína resistente ao calor (pesquisa em alimentos)",
+          "summary": "Pesquisadores relatam que flores de malmequer descartadas podem fornecer um ingrediente proteico vegetal resistente ao calor, que realça sabor e textura após o processamento descrito no relatório, sugerindo uma nova fonte possível e mais sustentável.",
+          "whyItMatters": "Explorar fontes vegetais não tradicionais de proteína pode diversificar o abastecimento de alimentos e reduzir o desperdício; entretanto, demonstrações em ciência de alimentos sobre o potencial de um ingrediente exigem análise nutricional, testes de segurança, escalonamento e avaliação sensorial antes de aplicação ao consumidor.",
+          "takeaways": [
+            "O relatório descreve o potencial da biomassa de flores de malmequer como ingrediente proteico vegetal com resistência ao calor e benefícios texturais.",
+            "Os achados estão na fase de pesquisa de alimentos/desenvolvimento de ingrediente—conteúdo nutricional, alergenicidade e viabilidade em grande escala precisam de estudo adicional.",
+            "Usar flores descartadas poderia reduzir o desperdício, mas seriam necessários processamento e aprovação regulatória para uso alimentício.",
+            "Isto não é uma recomendação para consumidores; mais evidências sobre segurança e nutrição são necessárias antes da comercialização."
+          ]
+        },
+        "hu": {
+          "title": "A közönséges körömvirágot potenciális hőálló növényi fehérjeforrásként azonosították (élelmiszertudományi kutatás)",
+          "summary": "A kutatók arról számolnak be, hogy a kidobott körömvirág‑virágok feldolgozás után hőálló, ízjavító és textúrát befolyásoló növényi fehérje‑összetevőt adhatnak, ami egy lehetséges új, fenntartható forrást jelez a közlemény szerint.",
+          "whyItMatters": "A nem hagyományos növényi fehérjeforrások feltárása diverzifikálhatja az élelmiszerellátást és csökkentheti a hulladékot; azonban az összetevőpotenciált bemutató élelmiszertudományi demonstrációk esetén szükséges a tápérték‑elemzés, a biztonsági tesztek, a méretezés és a szenzoros értékelés a fogyasztói alkalmazás előtt.",
+          "takeaways": [
+            "A közlemény a körömvirág‑biomassza potenciálját írja le növényi fehérje‑összetevőként, amely hőállósággal és textúraelőnyökkel rendelkezhet.",
+            "Az eredmények az élelmiszer‑technológiai/összetevőkutatás korai szakaszában vannak—a tápanyagösszetételre, allergénhatásra és nagyléptékű megvalósíthatóságra vonatkozó vizsgálatok szükségesek.",
+            "A kidobott virágok felhasználása csökkentheti a hulladékot, de élelmiszeripari felhasználáshoz feldolgozásra és szabályozási jóváhagyásra lenne szükség.",
+            "Ez nem fogyasztói ajánlás; a kereskedelmi bevezetés előtt több bizonyíték a biztonságra és táplálkozási értékre van szükség."
+          ]
+        },
+        "ar": {
+          "title": "تم تحديد أزهار القطيفة الشائعة كمصدر نباتي محتمل للبروتين مقاوم للحرارة (بحث في علوم الأغذية)",
+          "summary": "يفيد الباحثون بأن أزهار القطيفة المرمية قد توفر، بعد المعالجة الموضحة في التقرير، مكوّنًا نباتيًا للبروتين يتحمّل الحرارة ويمكن أن يعزّز النكهة ويؤثر على القوام، مما يشير إلى مصدر مستدام محتمل.",
+          "whyItMatters": "استكشاف مصادر بروتين نباتية غير تقليدية قد ينوّع إمدادات الغذاء ويقلل الهدر؛ ومع ذلك تحتاج عروض إمكانات المكوّنات في علوم الأغذية إلى تحاليل تغذوية، اختبارات سلامة، إمكانية توسيع نطاق الإنتاج، وتقييم حسي قبل التطبيق للمستهلكين.",
+          "takeaways": [
+            "يصف التقرير إمكانات كتلة أزهار القطيفة كمكوّن بروتيني نباتي ذو مقاومة للحرارة وفوائد في القوام.",
+            "النتائج في مرحلة أبحاث مكوّنات/علوم الأغذية—يلزم دراسة المحتوى الغذائي والحساسية وإمكانات التطبيق على نطاق واسع.",
+            "استخدام الأزهار المرمية قد يقلل الهدر، لكن للاستخدام الغذائي يلزم المعالجة والموافقات التنظيمية.",
+            "هذا ليس توصية للمستهلك؛ قبل التسويق التجاري مطلوب مزيد من الأدلة على السلامة والقيمة التغذوية."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=scientists-discover-a-surprising-source-of-protein-we-ve-been-thr-943abba471a3",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/scientists-discover-a-surprising-source-of-protein-we-ve-been-thr-943abba471a3-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/scientists-discover-a-surprising-source-of-protein-we-ve-been-thr-943abba471a3-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Common marigold flowers identified as a potential heat‑resistant plant protein source (food science research).\nStory summary: Researchers report that discarded marigold flowers may provide a heat‑resistant, flavor‑enhancing, textural plant protein ingredient, suggesting a possible new sustainable source after processing described in the report..\nCategory: nutrition.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "generational-gains-in-cognitive-capacity-and-dementia-incidence-51398a53bc69",
+      "category": "healthy ageing and longevity",
+      "sourceName": "nature.com",
+      "sourceUrl": "https://www.nature.com/articles/s43587-026-01306-9",
+      "sourceTitle": "Generational gains in cognitive capacity and dementia incidence",
+      "publishedAt": "2026-12-07",
+      "languages": {
+        "en": {
+          "title": "Nature Aging report examines generational changes in cognition and dementia incidence",
+          "summary": "A paper in Nature Aging titled 'Generational gains in cognitive capacity and dementia incidence' analyses how cognitive abilities and dementia rates have changed across generations, as indicated by the title and journal listing.",
+          "whyItMatters": "Population‑level shifts in cognition and dementia incidence can inform public‑health planning and research into environmental, social and medical drivers of cognitive aging; interpretation depends on study design, geographic scope and potential confounders, which are not detailed in the title-only summary.",
+          "takeaways": [
+            "Published in Nature Aging, suggesting a substantial population or cohort analysis on generational trends.",
+            "The title indicates both improved cognitive capacity and changes in dementia incidence across generations, but causal factors are not specified here.",
+            "Policy and research implications hinge on study methods, sampling and adjustment for confounders—full paper review is needed for assessment.",
+            "This item addresses population trends rather than individual-level interventions."
+          ]
+        },
+        "es": {
+          "title": "Informe en Nature Aging examina cambios generacionales en cognición e incidencia de demencia",
+          "summary": "Un artículo en Nature Aging titulado 'Generational gains in cognitive capacity and dementia incidence' analiza cómo han cambiado las capacidades cognitivas y las tasas de demencia entre generaciones, según indica el título y la referencia bibliográfica.",
+          "whyItMatters": "Los cambios a nivel poblacional en cognición e incidencia de demencia pueden informar la planificación de salud pública y la investigación sobre los impulsores ambientales, sociales y médicos del envejecimiento cognitivo; la interpretación depende del diseño del estudio, el alcance geográfico y posibles factores de confusión, que no se detallan en este resumen limitado al título.",
+          "takeaways": [
+            "Publicado en Nature Aging, lo que sugiere un análisis poblacional o de cohortes considerable sobre tendencias generacionales.",
+            "El título indica tanto mejoras en la capacidad cognitiva como cambios en la incidencia de demencia entre generaciones, pero no especifica factores causales.",
+            "Las implicaciones para políticas e investigación dependen de los métodos del estudio, el muestreo y el ajuste por factores de confusión: se requiere revisar el artículo completo.",
+            "Este ítem trata tendencias poblacionales, no intervenciones a nivel individual."
+          ]
+        },
+        "ru": {
+          "title": "Отчёт в Nature Aging рассматривает поколенческие изменения в познавательных способностях и частоте деменции",
+          "summary": "Статья в Nature Aging под заголовком «Generational gains in cognitive capacity and dementia incidence» анализирует, как изменялись когнитивные способности и показатели деменции в разных поколениях, как следует из названия и описания журнала.",
+          "whyItMatters": "Изменения на уровне популяции в когнитивных способностях и частоте деменции могут помочь в планировании общественного здравоохранения и исследованиях факторов (экологических, социальных и медицинских), влияющих на когнитивное старение; интерпретация зависит от дизайна исследования, географического охвата и возможных смешивающих факторов, которые не раскрыты в этом кратком описании по названию.",
+          "takeaways": [
+            "Публикация в Nature Aging предполагает серьёзный популяционный или когортный анализ генерaционных тенденций.",
+            "Название указывает на улучшения в когнитивных способностях и изменения в частоте деменции между поколениями, но причинные факторы здесь не указаны.",
+            "Выводы для политики и исследований зависят от методологии, выборки и учёта смешивающих факторов — требуется полный просмотр статьи.",
+            "Материал касается популяционных трендов, а не индивидуальных вмешательств."
+          ]
+        },
+        "uk": {
+          "title": "Звіт Nature Aging аналізує поколінні зміни в когнітивних здібностях і захворюваності на деменцію",
+          "summary": "Стаття в Nature Aging під заголовком «Generational gains in cognitive capacity and dementia incidence» аналізує, як когнітивні здібності та показники захворюваності на деменцію змінилися між поколіннями, як випливає з назви та журналу.",
+          "whyItMatters": "Зсуви на рівні населення в когніції та захворюваності на деменцію можуть інформувати планування громадського здоровʼя та дослідження факторів середовища, соціальних і медичних, що впливають на когнітивне старіння; інтерпретація залежить від дизайну дослідження, географічного охоплення та можливих спотворень, яких немає в цьому короткому описі лише по назві.",
+          "takeaways": [
+            "Опубліковано в Nature Aging, що свідчить про масштабний аналіз населення або когортних тенденцій.",
+            "Назва вказує на як поліпшення когнітивних можливостей, так і зміни в показниках деменції між поколіннями, але причинні фактори тут не уточнені.",
+            "Наслідки для політики та досліджень залежать від методів, відбору зразків і корекції на змінні — для оцінки потрібен повний текст статті.",
+            "Цей матеріал стосується тенденцій на рівні населення, а не індивідуальних втручань."
+          ]
+        },
+        "fr": {
+          "title": "Rapport dans Nature Aging examinant les changements générationnels de la capacité cognitive et de l'incidence de la démence",
+          "summary": "Un article dans Nature Aging intitulé «Generational gains in cognitive capacity and dementia incidence» analyse comment les capacités cognitives et les taux d’incidence de la démence ont évolué entre les générations, comme l’indiquent le titre et la revue.",
+          "whyItMatters": "Les évolutions à l’échelle de la population en matière de cognition et d’incidence de la démence peuvent éclairer la planification de santé publique et la recherche sur les facteurs environnementaux, sociaux et médicaux influençant le vieillissement cognitif ; l’interprétation dépend du plan d’étude, de la portée géographique et des facteurs de confusion potentiels, qui ne sont pas détaillés dans ce résumé basé sur le seul titre.",
+          "takeaways": [
+            "Publié dans Nature Aging, ce qui suggère une analyse substantielle au niveau populationnel ou de cohortes sur les tendances générationnelles.",
+            "Le titre indique à la fois des gains cognitifs et des changements dans l’incidence de la démence entre les générations, mais les facteurs causaux ne sont pas précisés ici.",
+            "Les implications pour les politiques et la recherche dépendent des méthodes, de l’échantillonnage et des ajustements pour les facteurs de confusion — une lecture complète de l’article est nécessaire.",
+            "Cet item porte sur des tendances populationnelles plutôt que sur des interventions au niveau individuel."
+          ]
+        },
+        "de": {
+          "title": "Nature Aging‑Bericht untersucht generationelle Veränderungen in Kognition und Demenzinzidenz",
+          "summary": "Ein Paper in Nature Aging mit dem Titel 'Generational gains in cognitive capacity and dementia incidence' analysiert, wie sich kognitive Fähigkeiten und Demenzraten über Generationen verändert haben, wie aus Titel und Journaleintrag hervorgeht.",
+          "whyItMatters": "Bevölkerungsweite Verschiebungen in Kognition und Demenzinzidenz können die Gesundheitsplanung und Forschung zu Umwelt-, sozialen und medizinischen Treibern des kognitiven Alterns informieren; die Interpretation hängt von Studiendesign, geografischem Umfang und möglichen Störfaktoren ab, die in der titelbasierten Zusammenfassung nicht detailliert sind.",
+          "takeaways": [
+            "Veröffentlicht in Nature Aging, was auf eine umfassende Populations‑ oder Kohortenanalyse zu generationellen Trends hindeutet.",
+            "Der Titel weist auf sowohl verbesserte kognitive Kapazität als auch Veränderungen der Demenzinzidenz über Generationen hin, jedoch werden ursächliche Faktoren hier nicht spezifiziert.",
+            "Folgen für Politik und Forschung hängen von Methoden, Stichprobenauswahl und der Anpassung an Störfaktoren ab—eine vollständige Papierlektüre ist zur Bewertung nötig.",
+            "Dieser Beitrag behandelt Bevölkerungs‑ bzw. Trenddaten und nicht Interventionen auf Individualebene."
+          ]
+        },
+        "pt-br": {
+          "title": "Relatório da Nature Aging examina mudanças geracionais na cognição e na incidência de demência",
+          "summary": "Um artigo na Nature Aging intitulado 'Generational gains in cognitive capacity and dementia incidence' analisa como as habilidades cognitivas e as taxas de demência mudaram entre gerações, conforme indicado pelo título e pela listagem do periódico.",
+          "whyItMatters": "Mudanças em nível populacional na cognição e na incidência de demência podem orientar o planejamento de saúde pública e pesquisas sobre determinantes ambientais, sociais e médicos do envelhecimento cognitivo; a interpretação depende do desenho do estudo, do escopo geográfico e de potenciais fatores de confusão, que não são detalhados nesta síntese baseada apenas no título.",
+          "takeaways": [
+            "Publicado na Nature Aging, sugerindo uma análise populacional ou de coorte substancial sobre tendências geracionais.",
+            "O título indica ganhos na capacidade cognitiva e mudanças na incidência de demência entre gerações, mas fatores causais não são especificados aqui.",
+            "Implicações para políticas e pesquisa dependem dos métodos do estudo, amostragem e ajustes para fatores de confusão—é necessária leitura completa do artigo para avaliação.",
+            "Este item trata de tendências populacionais, não de intervenções em nível individual."
+          ]
+        },
+        "hu": {
+          "title": "A Nature Aging jelentése a generációs változásokat vizsgálja a kognícióban és a demencia előfordulásában",
+          "summary": "A Nature Aging folyóiratban megjelent 'Generational gains in cognitive capacity and dementia incidence' című tanulmány azt elemzi, hogyan változtak a kognitív képességek és a demencia előfordulása generációkon át, amint azt a cím és a folyóirati hivatkozás jelzi.",
+          "whyItMatters": "A populációszintű elmozdulások a kognícióban és a demencia előfordulásában befolyásolhatják a közegészségügyi tervezést és azokat a kutatásokat, amelyek a környezeti, társadalmi és orvosi tényezőket vizsgálják a kognitív öregedés mögött; az értelmezés a tanulmány tervezetétől, földrajzi kiterjedésétől és az esetleges zavaró tényezőktől függ, amelyek a cím alapján nem ismerhetők részletesen.",
+          "takeaways": [
+            "A tanulmány a Nature Agingben jelent meg, ami valószínűleg kiterjedt populációs vagy kohortanalízist jelez a generációs trendekről.",
+            "A cím javuló kognitív kapacitást és generációk közti változásokat jelez a demencia előfordulásában, de az ok-okozati tényezők itt nincsenek megadva.",
+            "A politika és kutatás szempontjából a következtetések a módszertantól, a mintavételtől és a zavaró tényezők kezeléseitől függenek—a teljes tanulmány áttekintése szükséges a megítéléshez.",
+            "Ez a közlemény populációs trendeket tárgyal, nem egyénenként alkalmazandó beavatkozásokat."
+          ]
+        },
+        "ar": {
+          "title": "تقرير Nature Aging يفحص التغيرات الجيلية في الإدراك وانتشار الخرف",
+          "summary": "ورقة في مجلة Nature Aging بعنوان 'Generational gains in cognitive capacity and dementia incidence' تحلل كيف تغيّرت القدرات الإدراكية ومعدلات الخرف عبر الأجيال، كما يشير العنوان والمرجع المجلي.",
+          "whyItMatters": "التغيرات على مستوى السكان في الإدراك ومعدلات الخرف قد تُعلم التخطيط الصحي العام والبحوث حول العوامل البيئية والاجتماعية والطبية المؤثرة في شيخوخة الإدراك؛ يعتمد التفسير على تصميم الدراسة ونطاقها الجغرافي والمربكات المحتملة، التي لا يتضمنها ملخص العنوان.",
+          "takeaways": [
+            "نُشرت في Nature Aging، مما يوحي بوجود تحليل سكاني أو تحليل على مستوى مجموعات كبيرة للاتجاهات الجيلية.",
+            "العنوان يشير إلى تحسّن في القدرات الإدراكية وتغيرات في حدوث الخرف عبر الأجيال، لكن العوامل الممرِّضة أو المسببة غير محددة هنا.",
+            "النتائج ذات دلالات للسياسات والبحث تعتمد على منهجية الدراسة، وعيناتها، ومعالجة عوامل الخلط—مراجعة الورقة الكاملة ضرورية للتقييم.",
+            "البند يتناول اتجاهات على مستوى السكان لا تدخلات مخصصة على مستوى الأفراد."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=generational-gains-in-cognitive-capacity-and-dementia-incidence-51398a53bc69",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/generational-gains-in-cognitive-capacity-and-dementia-incidence-51398a53bc69-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/generational-gains-in-cognitive-capacity-and-dementia-incidence-51398a53bc69-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Nature Aging report examines generational changes in cognition and dementia incidence.\nStory summary: A paper in Nature Aging titled 'Generational gains in cognitive capacity and dementia incidence' analyses how cognitive abilities and dementia rates have changed across generations, as indicated by the title and journal listing..\nCategory: healthy ageing and longevity.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
+    {
+      "id": "thesis-provides-new-insights-into-the-role-of-adhd-and-adhd-medic-abd7736a3741",
+      "category": "evidence-based research on other health interactions",
+      "sourceName": "news.ki.se",
+      "sourceUrl": "https://news.ki.se/thesis-provides-new-insights-into-the-role-of-adhd-and-adhd-medications-in-type-2-diabetes",
+      "sourceTitle": "Thesis provides new insights into the role of ADHD and ADHD medications in type 2 diabetes",
+      "publishedAt": "7 December, 2026",
+      "languages": {
+        "en": {
+          "title": "Karolinska thesis explores links between ADHD, ADHD medications and type 2 diabetes risk and prognosis",
+          "summary": "A thesis from Karolinska Institutet examined associations between having ADHD, the use of ADHD medications, and the risk profile, prognosis and management of type 2 diabetes, as summarised by the university news release.",
+          "whyItMatters": "Understanding how neurodevelopmental conditions and their treatments intersect with metabolic disease could affect screening and management strategies; thesis findings are important but typically require replication and broader peer‑review to establish clinical implications.",
+          "takeaways": [
+            "Work presented as a doctoral thesis reporting associations between ADHD, stimulant or other ADHD medications, and aspects of type 2 diabetes.",
+            "Thesis research can provide valuable insights but is not the same as large-scale, confirmatory clinical trials.",
+            "Observational associations do not prove causation; medication effects may be confounded by behaviour, healthcare access or comorbidities.",
+            "Further independent studies and clinical guidance are needed before changing diabetes management based on these findings."
+          ]
+        },
+        "es": {
+          "title": "Tesis de Karolinska explora vínculos entre TDAH, medicamentos para TDAH y riesgo y pronóstico de diabetes tipo 2",
+          "summary": "Una tesis del Karolinska Institutet examinó asociaciones entre tener TDAH, el uso de medicamentos para el TDAH y el perfil de riesgo, el pronóstico y el manejo de la diabetes tipo 2, según lo resumido en la nota de prensa de la universidad.",
+          "whyItMatters": "Comprender cómo las condiciones del neurodesarrollo y sus tratamientos se relacionan con la enfermedad metabólica podría afectar estrategias de cribado y manejo; los hallazgos de una tesis son importantes pero suelen requerir replicación y revisión más amplia por pares para establecer implicaciones clínicas.",
+          "takeaways": [
+            "Trabajo presentado como tesis doctoral que reporta asociaciones entre TDAH, estimulantes u otros fármacos para TDAH y aspectos de la diabetes tipo 2.",
+            "La investigación de tesis puede aportar información valiosa pero no equivale a ensayos clínicos confirmatorios a gran escala.",
+            "Las asociaciones observacionales no prueban causalidad; los efectos de los medicamentos pueden estar confundidos por comportamiento, acceso a la atención o comorbilidades.",
+            "Se necesitan estudios independientes adicionales y guías clínicas antes de modificar el manejo de la diabetes basándose en estos hallazgos."
+          ]
+        },
+        "ru": {
+          "title": "Диссертация Каролинского института изучает связь между СДВГ, препаратами от СДВГ и риском и прогнозом сахарного диабета 2 типа",
+          "summary": "Диссертация Каролинского института исследовала ассоциации между наличием СДВГ, применением препаратов для лечения СДВГ и профилем риска, прогнозом и управлением сахарного диабета 2 типа, как изложено в пресс‑релизе университета.",
+          "whyItMatters": "Понимание того, как нейроразвивающие расстройства и их лечение пересекаются с метаболическими заболеваниями, может повлиять на скрининг и стратегии ведения; результаты диссертации важны, но обычно требуют репликации и более широкой рецензии для установления клинических последствий.",
+          "takeaways": [
+            "Работа представлена как докторская диссертация и описывает ассоциации между СДВГ, стимуляторами или другими препаратами от СДВГ и аспектами сахарного диабета 2 типа.",
+            "Диссертационные исследования могут давать ценные сведения, но не равнозначны крупным подтверждающим клиническим испытаниям.",
+            "Наблюдательные ассоциации не доказывают причинно‑следственную связь; эффекты лекарств могут искажаться поведением, доступом к медицинской помощи или сопутствующими состояниями.",
+            "Необходимы независимые исследования и клинические рекомендации, прежде чем менять подходы к ведению диабета на основе этих выводов."
+          ]
+        },
+        "uk": {
+          "title": "Дисертація досліджує звʼязки між СДУГ, ліками від СДУГ та ризиком і прогнозом цукрового діабету 2 типу",
+          "summary": "Дисертація з Karolinska Institutet вивчала асоціації між наявністю СДУГ, вживанням ліків для СДУГ та ризиком, прогнозом і менеджментом цукрового діабету 2 типу, як підсумовано в університетському релізі.",
+          "whyItMatters": "Розуміння того, як нейророзвиткові стани і їх лікування перетинаються з метаболічними захворюваннями, може вплинути на стратегії скринінгу та менеджменту; висновки дисертації важливі, але зазвичай потребують відтворення та ширшої експертної рецензії для встановлення клінічних наслідків.",
+          "takeaways": [
+            "Робота представлена як докторська дисертація, яка повідомляє про асоціації між СДУГ, стимуляторами або іншими препаратами від СДУГ та аспектами цукрового діабету 2 типу.",
+            "Дисертаційні дослідження можуть давати цінні уявлення, але це не те саме, що масштабні підтверджувальні клінічні випробування.",
+            "Наблюдальні асоціації не доводять причинності; ефекти ліків можуть бути спотворені поведінкою, доступом до медичної допомоги або супутніми станами.",
+            "Потрібні подальші незалежні дослідження та клінічні рекомендації перед змінами у веденні діабету на підставі цих висновків."
+          ]
+        },
+        "fr": {
+          "title": "Thèse du Karolinska explorant les liens entre le TDAH, les médicaments contre le TDAH et le risque/prognostic du diabète de type 2",
+          "summary": "Une thèse du Karolinska Institutet a examiné les associations entre la présence de TDAH, l’utilisation de médicaments pour le TDAH et le profil de risque, le pronostic et la prise en charge du diabète de type 2, comme résumé dans le communiqué de l’université.",
+          "whyItMatters": "Comprendre comment les troubles neurodéveloppementaux et leurs traitements interagissent avec les maladies métaboliques pourrait influencer les stratégies de dépistage et de prise en charge ; les résultats d’une thèse sont importants mais nécessitent généralement réplication et relecture par la communauté scientifique avant d’établir des implications cliniques.",
+          "takeaways": [
+            "Travail présenté comme thèse de doctorat rapportant des associations entre le TDAH, les stimulants ou autres médicaments pour le TDAH et des aspects du diabète de type 2.",
+            "La recherche de thèse peut fournir des informations précieuses mais ne remplace pas des essais cliniques confirmatoires à grande échelle.",
+            "Les associations observationnelles n’établissent pas la causalité ; les effets des médicaments peuvent être confondus par le comportement, l’accès aux soins ou des comorbidités.",
+            "Des études indépendantes supplémentaires et des recommandations cliniques sont nécessaires avant de modifier la gestion du diabète en se basant sur ces résultats."
+          ]
+        },
+        "de": {
+          "title": "Karolinska‑Dissertation untersucht Zusammenhänge zwischen ADHS, ADHS‑Medikamenten und Typ‑2‑Diabetes",
+          "summary": "Eine Dissertation der Karolinska Institutet untersuchte Assoziationen zwischen dem Vorhandensein von ADHS, der Verwendung von ADHS‑Medikamenten und dem Risiko, der Prognose und dem Management von Typ‑2‑Diabetes, wie in der Universitätsmeldung zusammengefasst.",
+          "whyItMatters": "Zu verstehen, wie neuroentwicklungsbedingte Erkrankungen und deren Behandlungen mit Stoffwechselkrankheiten zusammenhängen, könnte Screening‑ und Managementstrategien beeinflussen; Dissertationsbefunde sind wichtig, bedürfen jedoch üblicherweise Replikation und breiterer Peer‑Review, um klinische Implikationen zu belegen.",
+          "takeaways": [
+            "Arbeit in Form einer Doktorarbeit, die Assoziationen zwischen ADHS, stimulierenden oder anderen ADHS‑Medikamenten und Aspekten von Typ‑2‑Diabetes berichtet.",
+            "Dissertationsforschung kann wertvolle Einblicke liefern, entspricht aber nicht großen, konfirmatorischen klinischen Studien.",
+            "Beobachtende Assoziationen beweisen keine Kausalität; Medikamenteneffekte können durch Verhalten, Gesundheitsversorgung oder Komorbiditäten verfälscht sein.",
+            "Weitere unabhängige Studien und klinische Leitlinien sind nötig, bevor das Diabetes‑Management auf Basis dieser Befunde verändert wird."
+          ]
+        },
+        "pt-br": {
+          "title": "Tese da Karolinska explora ligações entre TDAH, medicamentos para TDAH e risco/prognóstico do diabetes tipo 2",
+          "summary": "Uma tese do Karolinska Institutet examinou associações entre ter TDAH, o uso de medicamentos para TDAH e o perfil de risco, prognóstico e manejo do diabetes tipo 2, conforme resumido na notícia da universidade.",
+          "whyItMatters": "Entender como condições do neurodesenvolvimento e seus tratamentos se cruzam com doenças metabólicas pode afetar estratégias de rastreamento e manejo; achados de tese são relevantes, mas geralmente requerem replicação e revisão por pares mais ampla para estabelecer implicações clínicas.",
+          "takeaways": [
+            "Trabalho apresentado como tese de doutorado que relata associações entre TDAH, medicamentos estimulantes ou outros para TDAH, e aspectos do diabetes tipo 2.",
+            "Pesquisas de tese podem fornecer insights valiosos, mas não equivalem a grandes ensaios clínicos confirmatórios.",
+            "Associações observacionais não provam causalidade; efeitos de medicamentos podem ser confundidos por comportamento, acesso a cuidados ou comorbidades.",
+            "Mais estudos independentes e orientações clínicas são necessários antes de alterar o manejo do diabetes com base nesses achados."
+          ]
+        },
+        "hu": {
+          "title": "Karolinska disszertációja az ADHD, az ADHD‑gyógyszerek és a 2‑es típusú cukorbetegség kockázata és kimenetele közti összefüggéseket vizsgálja",
+          "summary": "A Karolinska Institutet doktori disszertációja azt vizsgálta, hogyan kapcsolódik az ADHD és az ADHD‑kezeléshez használt gyógyszerek alkalmazása a 2‑es típusú cukorbetegség kockázatához, prognózisához és kezeléséhez, ahogy azt az egyetem közleménye összegzi.",
+          "whyItMatters": "Az, hogy a neurofejlődési állapotok és kezeléseik hogyan metszik a metabolikus betegségeket, befolyásolhatja a szűrési és gondozási stratégiákat; a disszertáció eredményei fontosak lehetnek, de általában megismétlésre és szélesebb körű szakmai lektorálásra van szükség a klinikai következmények megállapításához.",
+          "takeaways": [
+            "A munka doktori disszertációként jelent meg, ADHD, stimuláns vagy egyéb ADHD‑gyógyszerek és a 2‑es típusú cukorbetegség különböző aspektusai közti összefüggéseket vizsgálva.",
+            "A disszertációs kutatás értékes betekintést adhat, de nem helyettesíti a nagyszabású, megerősítő klinikai vizsgálatokat.",
+            "A megfigyeléses összefüggések nem bizonyítanak okságot; a gyógyszerhatásokat befolyásolhatják viselkedési tényezők, az egészségügyi ellátáshoz való hozzáférés vagy társbetegségek.",
+            "További független tanulmányokra és klinikai iránymutatásokra van szükség, mielőtt a cukorbetegség kezelését ezen eredmények alapján módosítanák."
+          ]
+        },
+        "ar": {
+          "title": "أطروحة من كارولينسكا تستكشف الروابط بين اضطراب فرط الحركة/تشتت الانتباه، أدوية الاضطراب وخطر وتطور داء السكري من النوع الثاني",
+          "summary": "فحصت أطروحة في معهد كارولنسكا الارتباطات بين وجود ADHD، واستخدام أدوية ADHD، ومخاطر النمط الثاني من داء السكري، وكذلك مآلاته وإدارته، كما لخصه بيان أخبار الجامعة.",
+          "whyItMatters": "فهم كيفية تداخل الحالات العصبية النمائية وعلاجاتها مع الأمراض الاستقلابية قد يؤثر على استراتيجيات الفحص والإدارة؛ نتائج الأطروحة مهمة لكنها عادةً تحتاج للتكرار ومراجعة أوسع من قبل المجتمع العلمي لتحديد دلالاتها السريرية.",
+          "takeaways": [
+            "العمل مقدم كأطروحة دكتوراه ويبلغ عن ارتباطات بين ADHD، أدوية منشطة أو أدوية أخرى للـADHD، وجوانب من داء السكري من النوع الثاني.",
+            "أبحاث الأطروحة يمكن أن توفر رؤى قيِّمة لكنها ليست بديلة للتجارب السريرية الكبيرة والمؤكدة.",
+            "الارتباطات الرصدية لا تثبت السببية؛ تأثيرات الأدوية قد تكون متداخلة بعوامل سلوكية أو إمكانية الوصول للرعاية أو الأمراض المصاحبة.",
+            "مطلوب دراسات مستقلة إضافية وإرشادات سريرية قبل تعديل إدارة السكري استنادًا إلى هذه النتائج."
+          ]
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "articleUrl": "https://www.calorie-bank.com/nutrition-news.html?article=thesis-provides-new-insights-into-the-role-of-adhd-and-adhd-medic-abd7736a3741",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/thesis-provides-new-insights-into-the-role-of-adhd-and-adhd-medic-abd7736a3741-news.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/thesis-provides-new-insights-into-the-role-of-adhd-and-adhd-medic-abd7736a3741-news.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality editorial image for a consumer nutrition news story on the Calorie Bank Credit website.\nUse a clean, modern, realistic-but-polished style suitable for health science and nutrition readers.\nStory title: Karolinska thesis explores links between ADHD, ADHD medications and type 2 diabetes risk and prognosis.\nStory summary: A thesis from Karolinska Institutet examined associations between having ADHD, the use of ADHD medications, and the risk profile, prognosis and management of type 2 diabetes, as summarised by the university news release..\nCategory: evidence-based research on other health interactions.\nThe image should visually relate to the story using food, grocery, kitchen, research, lifestyle, or calorie-tracking cues where appropriate.\nAvoid readable text, logos, app screenshots, watermarks, medical devices, pills as the main subject unless the story is specifically about supplements, before-and-after bodies, body shaming, dramatic illness imagery, or exaggerated health claims.\nLandscape 3:2 composition, bright natural light, strong subject clarity, premium website thumbnail quality."
+    },
     {
       "id": "a-hidden-and-potentially-curable-cause-of-high-blood-pressure-may-47b41b3f07ff",
       "category": "Hypertension / Cardiovascular health",
@@ -151410,6 +152222,270 @@
     }
   ],
   "motivationalStories": [
+    {
+      "id": "2026-12-07-motivation-1-story-1",
+      "category": "habit-building",
+      "languages": {
+        "en": {
+          "title": "A little weekly plan",
+          "story": "Maria is a mom of two balancing work and after-school activities. On Sundays she spends 15 minutes planning three simple meals and logging them in the app. Having a loose plan reduced last-minute decisions and helped her notice which dinners left everyone satisfied. She doesn’t aim for perfect entries — she writes honest portions and quick notes. After a few weeks Maria found a few small swaps that made evenings easier. Tracking became a practical part of her routine, helping her learn what works for the family without pressure.",
+          "habit": "Plan and log one evening’s meals each Sunday.",
+          "appCta": "Try Calorie Bank Credit and track your plan today."
+        },
+        "es": {
+          "title": "Pequeños planes semanales",
+          "story": "María, madre de dos niños, combina el trabajo con actividades extraescolares. Los domingos dedica 15 minutos a planear tres comidas sencillas y a registrarlas en la app. Tener un plan sencillo redujo las decisiones de última hora y le permitió ver qué cenas dejaban a la familia satisfecha. No busca registros perfectos: anota porciones con sinceridad y notas rápidas. Tras unas semanas encontró pequeños cambios que facilitaron las tardes. Registrar se convirtió en una parte práctica de su rutina, sin presión y enfocada en lo que funciona.",
+          "habit": "Planea y registra las comidas de una cena cada domingo.",
+          "appCta": "Prueba Calorie Bank Credit y empieza a registrar hoy."
+        },
+        "ru": {
+          "title": "Небольшой недельный план",
+          "story": "Мария — мама двоих детей, совмещающая работу и кружки. По воскресеньям она тратит 15 минут на планирование трёх простых ужинов и вносит их в приложение. Небольшой план избавил её от спонтанных решений и помог понять, какие блюда действительно всех устраивают. Она не гонится за идеальными записями — честно указывает порции и делает короткие пометки. Через несколько недель Мария нашла маленькие замены, которые упростили вечера. Ведение записей стало практичной частью её распорядка, без давления и с полезными наблюдениями.",
+          "habit": "Планируйте и записывайте ужин одного дня каждое воскресенье.",
+          "appCta": "Откройте Calorie Bank Credit и начните записывать сегодня."
+        },
+        "uk": {
+          "title": "Невеликий тижневий план",
+          "story": "Марія — мама двох дітей, яка поєднує роботу з позашкільними заняттями. Щонеділі вона приділяє 15 хвилин, аби спланувати три прості страви й занести їх у додаток. Наявність простого плану зменшила імпульсивні рішення і допомогла побачити, які вечері задовольняють усю родину. Вона не прагне до ідеальних записів — чесно вказує порції та робить короткі нотатки. Через кілька тижнів Марія знайшла невеликі заміни, які полегшили вечори. Ведення записів стало практичною частиною рутини, без тиску.",
+          "habit": "Сплануйте й занотуйте вечерю на один день щонеділі.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть відстежувати сьогодні."
+        },
+        "fr": {
+          "title": "Un petit plan hebdo",
+          "story": "Maria, maman de deux enfants, jongle entre le travail et les activités extrascolaires. Le dimanche, elle consacre 15 minutes à planifier trois repas simples et à les noter dans l'application. Avoir un plan léger a limité les décisions de dernière minute et lui a permis de voir quels dîners satisfaisaient tout le monde. Elle ne cherche pas la perfection dans ses entrées — elle indique honnêtement les portions et ajoute de petites notes. En quelques semaines, Maria a trouvé de petits ajustements qui ont rendu les soirées plus faciles. Le suivi est devenu un geste utile et sans pression.",
+          "habit": "Planifiez et enregistrez le repas du soir d’un jour chaque dimanche.",
+          "appCta": "Essayez Calorie Bank Credit et commencez à suivre aujourd’hui."
+        },
+        "de": {
+          "title": "Kleiner Wochenplan",
+          "story": "Maria, Mutter von zwei Kindern, organisiert Arbeit und Nachmittagsaktivitäten. Am Sonntag nimmt sie sich 15 Minuten, um drei einfache Mahlzeiten zu planen und im App zu notieren. Ein lockerer Plan verhindert spontane Entscheidungen und zeigte ihr, welche Abendessen alle zufriedenstellen. Sie strebt keine perfekten Einträge an — sie trägt ehrliche Portionen und kurze Notizen ein. Nach ein paar Wochen entdeckte Maria kleine Anpassungen, die den Abend erleichterten. Das Tracken wurde ein praktischer Teil ihres Alltags, ohne Druck, sondern als Hilfe.",
+          "habit": "Plane und notiere einen Abendessen-Plan jeden Sonntag.",
+          "appCta": "Probiere Calorie Bank Credit und beginne heute mit dem Tracking."
+        },
+        "pt-br": {
+          "title": "Um pequeno plano semanal",
+          "story": "Maria, mãe de dois filhos, concilia trabalho e atividades extracurriculares. Aos domingos ela reserva 15 minutos para planejar três refeições simples e registrá-las no app. Ter um plano leve reduziu decisões de última hora e ajudou a perceber quais jantares agradavam a família. Ela não busca registros perfeitos — anota porções honestas e observações rápidas. Em algumas semanas Maria encontrou pequenas substituições que facilitaram as noites. Registrar virou um hábito prático na rotina, sem cobrança, apenas aprendendo o que funciona para todos.",
+          "habit": "Planeje e registre as refeições de um jantar todo domingo.",
+          "appCta": "Experimente Calorie Bank Credit e comece a registrar hoje."
+        },
+        "hu": {
+          "title": "Kis heti terv",
+          "story": "Mária kétgyermekes anyuka, aki a munkát és az iskola utáni programokat egyensúlyozza. Vasárnaponként 15 percet szán három egyszerű étel megtervezésére, és beírja őket az alkalmazásba. Egy laza terv kevesebb kapkodást eredményezett, és segített meglátni, mely vacsorák voltak mindenki számára kielégítők. Nem törekszik tökéletes naplóra — őszintén rögzíti az adagokat és rövid megjegyzéseket fűz hozzá. Néhány hét után apró módosításokkal könnyebbé váltak az esték. A naplózás gyakorlati rutinná vált, nyomás nélkül.",
+          "habit": "Tervezd meg és jegyezd fel egy vacsora étkezését minden vasárnap.",
+          "appCta": "Próbáld ki a Calorie Bank Creditet, és kezdj el ma követni."
+        },
+        "ar": {
+          "title": "خطة أسبوعية بسيطة",
+          "story": "ماريا أم لطفلين توازن بين العمل والنشاطات بعد المدرسة. كل يوم أحد تخصص 15 دقيقة لتخطيط ثلاث وجبات بسيطة وتسجيلها في التطبيق. وجود خطة مرنة خفّف من قرارات اللحظة الأخيرة وساعدها على معرفة أي العشاءات تُرضي العائلة. هي لا تسعى للكمال في التسجيل — تكتب كميات بصدق وتضيف ملاحظات سريعة. بعد بضعة أسابيع وجدت تبديلات صغيرة جعلت الأمسيات أسهل. أصبح التتبع جزءًا عمليًا من روتينها دون ضغط، فقط وسيلة للتعلم.",
+          "habit": "خطط وسجل وجبة عشاء واحدة كل يوم أحد.",
+          "appCta": "جرّب Calorie Bank Credit وابدأ بالتسجيل اليوم."
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-1-story-1-motivation-1.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-1-story-1-motivation-1.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: A little weekly plan.\nStory: Maria is a mom of two balancing work and after-school activities. On Sundays she spends 15 minutes planning three simple meals and logging them in the app. Having a loose plan reduced last-minute decisions and helped her notice which dinners left everyone satisfied. She doesn’t aim for perfect entries — she writes honest portions and quick notes. After a few weeks Maria found a few small swaps that made evenings easier. Tracking became a practical part of her routine, helping her learn what works for the family without pressure..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-07-motivation-2-story-2",
+      "category": "consistency",
+      "languages": {
+        "en": {
+          "title": "Honest snack logging",
+          "story": "Jamal is a college student who realized he was grabbing snacks between classes without thinking. He started placing his phone where he eats and logging each snack immediately. Seeing entries helped him spot when stress or long study blocks triggered unhealthy choices, and he tried tiny swaps—like pairing a piece of fruit with a handful of nuts. Jamal treats entries as simple notes rather than judgments; capturing snacks as they happen made him more aware and helped him gradually make choices that fit his day.",
+          "habit": "Log every snack immediately after eating.",
+          "appCta": "Open Calorie Bank Credit and start tracking today."
+        },
+        "es": {
+          "title": "Registra los snacks con sinceridad",
+          "story": "Jamal, estudiante universitario, se dio cuenta de que cogía tentempiés entre clases sin pensar. Colocó el móvil donde come y empezó a registrar cada snack al momento. Ver las anotaciones le permitió detectar cuándo el estrés o largas sesiones de estudio le llevaban a elecciones menos deseables, y probó cambios pequeños —por ejemplo, fruta con un puñado de frutos secos. Jamal ve los registros como notas prácticas, no juicios; apuntar al instante le ayudó a tomar decisiones más conscientes en su día a día.",
+          "habit": "Registra cada snack justo después de comerlo.",
+          "appCta": "Abre Calorie Bank Credit y comienza a registrar hoy."
+        },
+        "ru": {
+          "title": "Честные записи перекусов",
+          "story": "Джамал — студент, который заметил, что перекусывает между парами автоматически. Он стал оставлять телефон рядом с местом, где ест, и сразу записывать каждый перекус. Записи помогли увидеть, когда стресс или долгие занятия приводили к неудачным выборам, и он начал делать небольшие замены — например, фрукт и горсть орехов. Джамал воспринимает записи как заметки, а не осуждение; фиксирование перекусов по факту сделало его внимательнее и позволило постепенно выбирать варианты, удобные для его распорядка.",
+          "habit": "Записывайте каждый перекус сразу после него.",
+          "appCta": "Откройте Calorie Bank Credit и начните записывать сегодня."
+        },
+        "uk": {
+          "title": "Чесні записи перекусів",
+          "story": "Джамал — студент, який помітив, що перекушує між парами машинально. Він почав залишати телефон поруч і відразу записувати кожен перекус. Записи допомогли йому помітити, коли стрес або тривале навчання штовхали на менш вдалий вибір, і він випробував невеликі заміни — наприклад, фрукти з жменькою горіхів. Джамал ставився до записів як до нотаток, а не осуду; фіксація у моменті підвищила його усвідомленість і поступово допомогла робити вибір, який підходить під розклад.",
+          "habit": "Записуйте кожен перекус відразу після нього.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть відстежувати сьогодні."
+        },
+        "fr": {
+          "title": "Noter les encas honnêtement",
+          "story": "Jamal, étudiant, a réalisé qu’il prenait des en-cas entre les cours sans y réfléchir. Il a commencé à poser son téléphone à portée lors des pauses et à noter chaque en-cas immédiatement. Voir ses entrées l’a aidé à repérer quand le stress ou une longue session d’étude le poussaient vers des choix moins judicieux, et il a tenté de petits changements — par exemple un fruit avec une poignée de noix. Pour Jamal, les entrées sont des notes factuelles, pas des jugements, et elles l’ont rendu plus conscient de ses choix.",
+          "habit": "Notez chaque en-cas immédiatement après l’avoir mangé.",
+          "appCta": "Ouvrez Calorie Bank Credit et commencez à suivre aujourd’hui."
+        },
+        "de": {
+          "title": "Ehrliches Zwischendurch-Tracking",
+          "story": "Jamal studiert und merkte, dass er zwischen den Vorlesungen gedankenlos snackte. Er legte sein Handy dorthin, wo er isst, und erfasst seitdem jeden Snack sofort. Die Einträge zeigten ihm, wann Stress oder lange Lerneinheiten zu ungünstigen Entscheidungen führten, und er probierte kleine Alternativen — etwa Obst mit einer Handvoll Nüsse. Jamal sieht Einträge als einfache Notizen, nicht als Urteil; das sofortige Protokollieren machte ihn aufmerksamer und half ihm, nach und nach passende Entscheidungen zu treffen.",
+          "habit": "Erfasse jeden Snack sofort nach dem Essen.",
+          "appCta": "Öffne Calorie Bank Credit und beginne noch heute mit dem Tracking."
+        },
+        "pt-br": {
+          "title": "Anote os lanches com sinceridade",
+          "story": "Jamal estuda na faculdade e percebeu que pegava lanches entre as aulas sem pensar. Ele passou a deixar o celular próximo e registrar cada lanche na hora. Ver as anotações ajudou a identificar quando o estresse ou longos períodos de estudo levavam a escolhas menos desejáveis, e ele testou pequenas trocas — por exemplo, uma fruta com um punhado de castanhas. Jamal encara os registros como notas, não julgamentos; anotar na hora aumentou a percepção e o ajudou a fazer escolhas que funcionam no dia a dia.",
+          "habit": "Registre cada lanche imediatamente após comer.",
+          "appCta": "Abra o Calorie Bank Credit e comece a registrar hoje."
+        },
+        "hu": {
+          "title": "Őszinte nassolás-nyilvántartás",
+          "story": "Jamal egyetemi hallgató, és rájött, hogy az óraközi nassolás gyakran automatikus. Kint hagyta a telefonját az étkezés helyén, és rögtön rögzíti a nassolást. A bejegyzések segítettek észrevenni, mikor a stressz vagy a hosszú tanulás rosszabb választásokhoz vezet, így kipróbált apró cseréket — például gyümölcsöt egy marék maggal. Jamal a bejegyzéseket egyszerű megjegyzésként kezeli, nem ítéletként; az azonnali rögzítés tudatosabbá tette választásait.",
+          "habit": "Rögzítsd a nassolást azonnal, miután megetted.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma követni."
+        },
+        "ar": {
+          "title": "تسجيل الوجبات الخفيفة بصراحة",
+          "story": "جمال طالب في الجامعة ولاحظ أنه يتناول وجبات خفيفة بين المحاضرات دون تفكير. وضع هاتفه بالقرب من مكان تناوله للطعام وبدأ يسجل كل وجبة خفيفة فوراً. ساعدته هذه السجلات على ملاحظة متى يدفعه التوتر أو فترة المذاكرة الطويلة إلى اختيارات أقل مناسبة، فجرّب تغييرات صغيرة — مثل ثمرة فاكهة مع قبضة من المكسرات. جمال يعتبر السجلات ملاحظات بسيطة لا حكمًا؛ التسجيل الفوري زاد وعيه وساعده تدريجياً على اتخاذ خيارات تتناسب مع يومه.",
+          "habit": "سجل كل وجبة خفيفة فوراً بعد تناولها.",
+          "appCta": "افتح Calorie Bank Credit وابدأ بالتتبع اليوم."
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-2-story-2-motivation-2.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-2-story-2-motivation-2.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Honest snack logging.\nStory: Jamal is a college student who realized he was grabbing snacks between classes without thinking. He started placing his phone where he eats and logging each snack immediately. Seeing entries helped him spot when stress or long study blocks triggered unhealthy choices, and he tried tiny swaps—like pairing a piece of fruit with a handful of nuts. Jamal treats entries as simple notes rather than judgments; capturing snacks as they happen made him more aware and helped him gradually make choices that fit his day..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-07-motivation-3-story-3",
+      "category": "awareness",
+      "languages": {
+        "en": {
+          "title": "Notice how meals affect you",
+          "story": "Anya works long hours in an office and often felt a midday slump. She began logging lunches and jotting a quick note about her energy afterward. Within a week she noticed heavier lunches usually led to sleepiness, while a lighter meal with veggies helped her focus. Rather than cutting foods out, she experimented with small swaps and portion tweaks to see what felt sustainable. Using short notes made tracking quick and useful — a calm way to learn how different meals affect her energy and productivity.",
+          "habit": "Record how you feel after one meal each day.",
+          "appCta": "Open Calorie Bank Credit and start tracking today."
+        },
+        "es": {
+          "title": "Fíjate cómo te sientan las comidas",
+          "story": "Anya trabaja muchas horas en la oficina y a menudo sufría un bajón al mediodía. Empezó a registrar los almuerzos y a anotar brevemente cómo se sentía después. En una semana observó que las comidas más pesadas la dejaban somnolienta, mientras que una opción más ligera con verduras mejoraba su concentración. En lugar de eliminar alimentos, probó pequeños cambios y ajustes de porción para encontrar lo que era sostenible. Las notas rápidas hicieron que el registro fuera útil y ágil, una forma tranquila de aprender sobre su energía.",
+          "habit": "Anota cómo te sientes después de una comida cada día.",
+          "appCta": "Abre Calorie Bank Credit y comienza a registrar hoy."
+        },
+        "ru": {
+          "title": "Отслеживайте влияние еды",
+          "story": "Аня много работает в офисе и часто испытывала дневной спад энергии. Она начала записывать обеды и быстро отмечать своё самочувствие после них. Через неделю она заметила, что тяжёлые обеды приводили к сонливости, тогда как более лёгкие блюда с овощами помогали сосредоточиться. Вместо того чтобы что-то исключать, она экспериментировала с небольшими заменами и размером порции, чтобы найти удобный вариант. Короткие заметки сделали ведение записей быстрым и полезным — спокойный способ понять, как еда влияет на энергию.",
+          "habit": "Записывайте, как вы себя чувствуете после одной еды в день.",
+          "appCta": "Откройте Calorie Bank Credit и начните записывать сегодня."
+        },
+        "uk": {
+          "title": "Поміркуй, як їжа впливає на тебе",
+          "story": "Аня довго працює в офісі і часто відчуває спад енергії в середині дня. Вона почала записувати обіди і коротко занотовувати самопочуття після них. За тиждень помітила, що важчі обіди викликають сонливість, тоді як легший варіант з овочами допомагає зосередитись. Замість виключення продуктів вона випробувала невеликі заміни й корекції порцій, щоб знайти стійкий варіант. Короткі нотатки роблять ведення записів швидким і корисним — спокійний спосіб вивчити реакцію організму.",
+          "habit": "Записуйте, як ви почуваєтеся після однієї їжі щодня.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть відстежувати сьогодні."
+        },
+        "fr": {
+          "title": "Remarquez l’effet des repas",
+          "story": "Anya travaille de longues journées au bureau et ressent souvent un coup de fatigue en milieu de journée. Elle a commencé à noter ses déjeuners et à ajouter une courte mention sur son niveau d’énergie après. En une semaine, elle a constaté que les repas plus lourds la rendaient somnolente, alors qu’un plat plus léger avec des légumes l’aidait à rester concentrée. Au lieu d’éliminer des aliments, elle a essayé de petits ajustements et des portions différentes pour trouver ce qui lui convenait. Quelques notes rapides ont rendu le suivi simple et instructif.",
+          "habit": "Notez comment vous vous sentez après un repas chaque jour.",
+          "appCta": "Ouvrez Calorie Bank Credit et commencez à suivre aujourd’hui."
+        },
+        "de": {
+          "title": "Beobachte, wie Mahlzeiten wirken",
+          "story": "Anya arbeitet lange Stunden im Büro und fühlte sich oft nachmittags schlapp. Sie begann, ihr Mittagessen zu protokollieren und kurz zu notieren, wie ihre Energie danach war. Nach einer Woche stellte sie fest, dass schwere Mahlzeiten sie müde machten, während leichtere Gerichte mit Gemüse ihre Konzentration förderten. Statt Lebensmittel zu streichen, probierte sie kleine Alternativen und Portionsanpassungen, um etwas Nachhaltiges zu finden. Kurze Notizen machten das Tracking schnell und hilfreich — eine ruhige Methode, um herauszufinden, wie Essen die Energie beeinflusst.",
+          "habit": "Notiere, wie du dich nach einer Mahlzeit am Tag fühlst.",
+          "appCta": "Öffne Calorie Bank Credit und beginne heute mit dem Tracking."
+        },
+        "pt-br": {
+          "title": "Perceba como as refeições te afetam",
+          "story": "Anya trabalha longas horas no escritório e frequentemente sentia sonolência à tarde. Ela começou a registrar os almoços e a anotar rapidamente sua energia depois de comer. Em uma semana percebeu que refeições mais pesadas a deixavam sonolenta, enquanto uma opção mais leve com legumes a ajudava a focar. Em vez de cortar alimentos, experimentou pequenas trocas e ajustes de porção para ver o que era sustentável. Notas curtas tornaram o registro rápido e útil — um jeito tranquilo de aprender como as refeições afetam sua energia.",
+          "habit": "Registre como você se sente após uma refeição por dia.",
+          "appCta": "Abra o Calorie Bank Credit e comece a registrar hoje."
+        },
+        "hu": {
+          "title": "Figyeld meg, hogyan hatnak az ételek",
+          "story": "Anya sokat dolgozik irodában, és gyakran tapasztal délutáni fáradtságot. Elkezdte leírni az ebédjeit és röviden megjegyezni, milyen az energiaszintje utána. Egy hét alatt észrevette, hogy a nehezebb ebédek álmosítják, míg a könnyebb, zöldséges fogások segítik a koncentrációt. Ahelyett, hogy ételeket hagyna el, apró cseréket és adagváltoztatásokat próbált ki, hogy megtalálja, mi tartható fenn. A rövid megjegyzések gyorssá és értékessé tették a naplózást — nyugodt módja annak, hogy tanulj a testedről.",
+          "habit": "Jegyezd le, hogyan érzed magad egy étkezés után naponta.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma követni."
+        },
+        "ar": {
+          "title": "لاحظ كيف تؤثر الوجبات عليك",
+          "story": "أنيا تعمل لساعات طويلة في المكتب وغالبًا ما تشعر بخمول منتصف النهار. بدأت بتسجيل وجبات الغداء وكتابة ملاحظة سريعة عن مستوى الطاقة بعدها. خلال أسبوع لاحظت أن الوجبات الثقيلة تجعلها تشعر بالنعاس، بينما وجبة أخف مع الخضروات تساعدها على التركيز. بدلًا من حذف أطعمة، جربت تغييرات صغيرة وتعديل الحصص لتجد ما يناسبها. الملاحظات القصيرة جعلت التتبع سريعًا ومفيدًا — طريقة هادئة لمعرفة كيفية تأثير الوجبة على طاقتها وإنتاجيتها.",
+          "habit": "سجل كيف تشعر بعد إحدى الوجبات كل يوم.",
+          "appCta": "افتح Calorie Bank Credit وابدأ بالتتبع اليوم."
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-3-story-3-motivation-3.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-3-story-3-motivation-3.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Notice how meals affect you.\nStory: Anya works long hours in an office and often felt a midday slump. She began logging lunches and jotting a quick note about her energy afterward. Within a week she noticed heavier lunches usually led to sleepiness, while a lighter meal with veggies helped her focus. Rather than cutting foods out, she experimented with small swaps and portion tweaks to see what felt sustainable. Using short notes made tracking quick and useful — a calm way to learn how different meals affect her energy and productivity..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
+    {
+      "id": "2026-12-07-motivation-4-story-4",
+      "category": "small-adjustments",
+      "languages": {
+        "en": {
+          "title": "Small details, clearer picture",
+          "story": "Lukas loves eating out but wanted to understand his usual choices better. He began adding one extra detail whenever he logged a restaurant meal — sauce, a topping, or an estimated portion size. Those small notes helped him see patterns over time: which dishes left him satisfied and which felt heavy. Adding one detail didn’t slow him down, but it made his logs more useful when comparing entries. Lukas uses those insights to make tiny adjustments, one meal at a time, without rigid rules or pressure.",
+          "habit": "Add one detail (sauce, topping, portion) to each meal log.",
+          "appCta": "Open Calorie Bank Credit and track today."
+        },
+        "es": {
+          "title": "Pequeños detalles, mejor perspectiva",
+          "story": "A Lukas le encanta comer fuera y quiso entender mejor sus elecciones habituales. Empezó a añadir un detalle extra cuando registraba comidas de restaurante: la salsa, algún ingrediente encima o el tamaño aproximado de la ración. Esas notas pequeñas le ayudaron a ver patrones con el tiempo: qué platos le dejaban satisfecho y cuáles le resultaban pesados. Añadir un detalle no le quitaba tiempo, pero sí hacía sus registros más útiles al comparar. Lukas usa esos aprendizajes para hacer ajustes pequeños, comida a comida, sin reglas estrictas.",
+          "habit": "Añade un detalle (salsa, topping, porción) a cada registro.",
+          "appCta": "Abre Calorie Bank Credit y comienza a registrar hoy."
+        },
+        "ru": {
+          "title": "Мелкие детали — яснее картина",
+          "story": "Лукас любит поесть вне дома и захотел лучше понимать свои привычные выборы. Он стал добавлять одну дополнительную деталь при записи ресторанного блюда — соус, добавку или примерный размер порции. Эти небольшие пометки помогли со временем заметить закономерности: какие блюда его действительно насыщают, а какие тяжело воспринимаются. Добавление одной детали не занимало много времени, но делало записи полезнее при сравнении. Лукас использует эти наблюдения, чтобы постепенно вносить небольшие изменения, без жестких правил.",
+          "habit": "Добавляйте одну деталь (соус, начинка, порция) к каждому записанному приему пищи.",
+          "appCta": "Откройте Calorie Bank Credit и начните записывать сегодня."
+        },
+        "uk": {
+          "title": "Дрібні деталі — ясніший погляд",
+          "story": "Лукас полюбляє їсти поза домом і захотів краще розуміти свої звичні вибори. Він почав додавати одну дрібну деталь при записі ресторанної страви — соус, начинку чи приблизний розмір порції. Такі нотатки допомогли з часом побачити закономірності: які страви дійсно насичують, а які важко перетравлюються. Додавання однієї деталі не займало багато часу, але робило записи кориснішими при порівнянні. Лукас використовує ці спостереження, щоб робити невеликі корективи, по одній страві за раз.",
+          "habit": "Додавайте одну деталь (соус, топінг, порція) до кожного запису.",
+          "appCta": "Відкрийте Calorie Bank Credit і почніть відстежувати сьогодні."
+        },
+        "fr": {
+          "title": "Un petit détail, une meilleure vue",
+          "story": "Lukas aime manger au restaurant et souhaitait mieux comprendre ses choix habituels. Il a commencé à ajouter un détail supplémentaire à chaque plat enregistré — sauce, garniture ou estimation de la portion. Ces petites notes lui ont permis d’identifier des tendances : quels plats le satisfont vraiment et lesquels sont trop lourds. Ajouter un détail ne prend pas de temps, mais rend les entrées plus utiles lors des comparaisons. Lukas s’appuie sur ces observations pour ajuster doucement ses choix, repas après repas, sans règles strictes.",
+          "habit": "Ajoutez un détail (sauce, garniture, portion) à chaque enregistrement.",
+          "appCta": "Ouvrez Calorie Bank Credit et commencez à suivre aujourd’hui."
+        },
+        "de": {
+          "title": "Kleine Details, klareres Bild",
+          "story": "Lukas isst gern auswärts und wollte seine üblichen Entscheidungen besser verstehen. Er begann, beim Eintragen eines Restaurantessens ein zusätzliches Detail zu notieren — etwa die Sauce, ein Topping oder die geschätzte Portionsgröße. Diese kleinen Hinweise halfen ihm über die Zeit, Muster zu erkennen: welche Gerichte satt machten und welche eher schwer waren. Ein Detail hinzuzufügen dauerte kaum und machte die Einträge beim Vergleichen nützlicher. Lukas nutzt diese Erkenntnisse für kleine Anpassungen, Mahlzeit für Mahlzeit, ohne strenge Regeln.",
+          "habit": "Füge jedem Mahlzeiten-Eintrag ein Detail hinzu (Sauce, Topping, Portion).",
+          "appCta": "Öffne Calorie Bank Credit und beginne heute mit dem Tracking."
+        },
+        "pt-br": {
+          "title": "Pequenos detalhes, visão mais clara",
+          "story": "Lukas gosta de comer fora e quis entender melhor suas escolhas habituais. Ele passou a adicionar um detalhe extra sempre que registrava uma refeição de restaurante — molho, cobertura ou tamanho estimado da porção. Essas pequenas notas ajudaram a identificar padrões ao longo do tempo: quais pratos o deixavam satisfeito e quais eram mais pesados. Acrescentar um detalhe não tomava muito tempo, mas tornava os registros mais úteis na hora de comparar. Lukas usa essas percepções para fazer ajustes pequenos, uma refeição por vez, sem regras rígidas.",
+          "habit": "Adicione um detalhe (molho, cobertura, porção) a cada registro de refeição.",
+          "appCta": "Abra o Calorie Bank Credit e registre hoje."
+        },
+        "hu": {
+          "title": "Apró részletek, tisztább kép",
+          "story": "Lukas szeret étteremben enni, és jobban meg akarta érteni a szokásos választásait. Elkezdett minden éttermi ételhez egy plusz apró megjegyzést fűzni — szósz, feltét vagy becsült adagméret. Ezek az apró megjegyzések idővel segítettek mintákat felismerni: mely ételek voltak kielégítőek és melyek voltak nehézek. Egy részlet hozzáadása nem lassította le, de hasznosabbá tette a naplókat az összehasonlításhoz. Lukas ezeket az észrevételeket használja apró változtatásokhoz, étkezésről étkezésre, szigorú szabályok nélkül.",
+          "habit": "Adj hozzá egy részletet (szósz, feltét, adag) minden étkezéshez.",
+          "appCta": "Nyisd meg a Calorie Bank Creditet és kezdj el ma rögzíteni."
+        },
+        "ar": {
+          "title": "تفاصيل صغيرة، صورة أوضح",
+          "story": "لوكاس يحب تناول الطعام في الخارج وأراد فهم خياراته المعتادة بشكل أفضل. بدأ يضيف تفصيلاً واحدًا إضافيًا عند تسجيل وجبة من المطعم — مثل الصلصة، أو إضافة فوق الطبق، أو حجم الحصة التقديري. تلك الملاحظات الصغيرة ساعدته مع الوقت على رؤية أنماط: أي الأطباق تُشعره بالشبع وأيها تُشعره بثقل. إضافة تفصيل واحد لم تستغرق وقتًا ولكنه جعل السجلات أكثر فائدة عند المقارنة. يستخدم لوكاس هذه الرؤى لإجراء تعديلات بسيطة، وجبةً تلو الأخرى، دون قواعد صارمة.",
+          "habit": "أضف تفصيلًا واحدًا (صلصة، إضافة، حصة) لكل تسجيل وجبة.",
+          "appCta": "افتح Calorie Bank Credit وسجل اليوم."
+        }
+      },
+      "generatedAt": "2026-12-07T20:04:37.254Z",
+      "imageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-4-story-4-motivation-4.webp",
+      "shareImageUrl": "https://raw.githubusercontent.com/ipcltech/CalorieBankNewsData/main/news-images/2026-12-07-motivation-4-story-4-motivation-4.webp",
+      "imageProvider": "openai",
+      "imageModel": "gpt-image-2",
+      "imagePrompt": "Create a high-quality motivational lifestyle image for the Calorie Bank Credit website.\nStory title: Small details, clearer picture.\nStory: Lukas loves eating out but wanted to understand his usual choices better. He began adding one extra detail whenever he logged a restaurant meal — sauce, a topping, or an estimated portion size. Those small notes helped him see patterns over time: which dishes left him satisfied and which felt heavy. Adding one detail didn’t slow him down, but it made his logs more useful when comparing entries. Lukas uses those insights to make tiny adjustments, one meal at a time, without rigid rules or pressure..\nShow an encouraging, everyday moment around meal planning, grocery choices, portion awareness, cooking, walking, journaling, or checking progress.\nThe tone must be practical, positive, and non-judgmental.\nAvoid readable text, logos, app screenshots, weighing-scale obsession, before-and-after bodies, body shaming, medical claims, or extreme fitness imagery.\nLandscape 3:2 composition, bright natural light, premium website thumbnail quality."
+    },
     {
       "id": "2026-12-06-motivation-1-story-1",
       "category": "consistency",
