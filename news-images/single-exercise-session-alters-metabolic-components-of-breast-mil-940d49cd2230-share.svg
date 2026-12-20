@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b2dfdb"/>
+      <stop offset="0.55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9e8ff"/>
+    </linearGradient>
+    <clipPath id="imageClip">
+      <rect x="720" y="104" width="408" height="408" rx="42"/>
+    </clipPath>
+    <style>
+      .brand{font:700 30px Arial, sans-serif;fill:#00897b}
+      .label{font:800 22px Arial, sans-serif;fill:#00897b;text-transform:uppercase;letter-spacing:.8px}
+      .title{font:800 46px Arial, sans-serif;fill:#17212b}
+      .summary{font:500 25px Arial, sans-serif;fill:#4f6472}
+      .source{font:700 25px Arial, sans-serif;fill:#17212b}
+      .watermark{font:800 28px Arial, sans-serif;fill:#00897b}
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="36" y="36" width="1128" height="558" rx="38" fill="#ffffff" opacity=".88"/>
+  <rect x="60" y="60" width="1080" height="510" rx="30" fill="#ffffff"/>
+  <rect x="720" y="104" width="408" height="408" rx="42" fill="#b2dfdb"/>
+  <rect x="720" y="104" width="408" height="408" rx="42" fill="#b2dfdb" opacity=".95"/>
+  <rect x="780" y="208" width="250" height="330" rx="42" fill="#ffffff" stroke="#00897b" stroke-width="12"/>
+  <path d="M818 430c58-92 114-92 172 0" fill="none" stroke="#00897b" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="904" cy="430" r="18" fill="#fbc02d"/>
+  <path d="M905 142c54 68 82 118 82 150 0 46-36 82-82 82s-82-36-82-82c0-32 28-82 82-150Z" fill="#4fc3f7" opacity=".9"/>
+  <rect x="720" y="448" width="408" height="64" rx="0" fill="#0f172a" opacity=".52" clip-path="url(#imageClip)"/>
+  <text x="72" y="100" class="brand">Calorie Bank Credit</text>
+  <text x="72" y="148" class="label">Nutrition and sport</text>
+  <text x="72" y="204" class="title">Small study examines exercise and</text><text x="72" y="260" class="title">breast milk</text>
+  <text x="72" y="410" class="summary">In a study of 11 healthy new mothers, one</text><text x="72" y="444" class="summary">moderate-intensity exercise session increased</text>
+  <text x="72" y="528" class="source">news-medical.net</text>
+  <text x="756" y="490" class="watermark" fill="#ffffff">www.calorie-bank.com</text>
+</svg>
