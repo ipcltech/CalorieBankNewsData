@@ -1,7 +1,133 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:24:50.590Z",
+  "generatedAt": "2026-12-25T14:20:42.576Z",
   "items": [
+    {
+      "id": "2026-12-25-pm",
+      "publishedAt": "2026-12-25T14:20:42.576Z",
+      "format": "summary",
+      "source": {
+        "id": "article:guide-to-reading-nutrition-labels",
+        "kind": "article",
+        "name": "Calorie Bank Credit",
+        "title": "A Practical Guide to Reading Nutrition Labels",
+        "urls": {
+          "en": "https://www.calorie-bank.com/articles/guide-to-reading-nutrition-labels.html",
+          "es": "https://www.calorie-bank.com/articles/es/guide-to-reading-nutrition-labels.html",
+          "ru": "https://www.calorie-bank.com/articles/ru/guide-to-reading-nutrition-labels.html",
+          "uk": "https://www.calorie-bank.com/articles/uk/guide-to-reading-nutrition-labels.html",
+          "fr": "https://www.calorie-bank.com/articles/fr/guide-to-reading-nutrition-labels.html",
+          "de": "https://www.calorie-bank.com/articles/de/guide-to-reading-nutrition-labels.html",
+          "pt-br": "https://www.calorie-bank.com/articles/pt-br/guide-to-reading-nutrition-labels.html",
+          "hu": "https://www.calorie-bank.com/articles/hu/guide-to-reading-nutrition-labels.html",
+          "ar": "https://www.calorie-bank.com/articles/ar/guide-to-reading-nutrition-labels.html"
+        },
+        "originalUrl": "https://www.calorie-bank.com/articles/guide-to-reading-nutrition-labels.html",
+        "imageUrl": "/article-images/guide-to-reading-nutrition-labels.webp"
+      },
+      "languages": {
+        "en": {
+          "title": "A Quick Guide to Nutrition Labels",
+          "intro": "Use labels to compare foods and make informed choices without aiming for a perfect diet.",
+          "points": [
+            "Check the serving size and how many portions you will eat. Use per-100g figures to compare similar products.",
+            "Look at protein and fibre for filling choices, and check sugar, saturated fat and salt for everyday foods.",
+            "Use traffic lights and ingredient lists for context. A red label is a prompt to consider portion and frequency, not a warning to avoid a food."
+          ],
+          "takeaway": "Pause, check the portion and choose with your day in mind. Labels are planning tools, not tests.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-en.jpg"
+        },
+        "es": {
+          "title": "Guía rápida de las etiquetas nutricionales",
+          "intro": "Usa las etiquetas para comparar alimentos y tomar decisiones informadas, sin buscar una dieta perfecta.",
+          "points": [
+            "Revisa el tamaño de la porción y cuántas porciones comerás. Compara productos similares con los valores por 100 g.",
+            "Busca proteínas y fibra para elegir opciones saciantes, y revisa el azúcar, las grasas saturadas y la sal en alimentos de consumo diario.",
+            "Usa el semáforo nutricional y la lista de ingredientes como contexto. El rojo invita a considerar la porción y la frecuencia, no a evitar un alimento."
+          ],
+          "takeaway": "Haz una pausa, revisa la porción y elige pensando en tu día. Las etiquetas son herramientas para planificar, no exámenes.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-es.jpg"
+        },
+        "ru": {
+          "title": "Краткий гид по пищевым этикеткам",
+          "intro": "Используйте этикетки, чтобы сравнивать продукты и делать осознанный выбор, не стремясь к идеальному питанию.",
+          "points": [
+            "Проверьте размер порции и сколько порций вы съедите. Сравнивайте похожие продукты по показателям на 100 г.",
+            "Для сытости обращайте внимание на белок и клетчатку, а в повседневных продуктах проверяйте сахар, насыщенные жиры и соль.",
+            "Учитывайте цветовую маркировку и состав. Красный цвет — повод подумать о размере порции и частоте употребления, а не отказаться от продукта."
+          ],
+          "takeaway": "Сделайте паузу, проверьте порцию и выбирайте с учётом своего дня. Этикетки помогают планировать, а не проверяют вас.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-ru.jpg"
+        },
+        "uk": {
+          "title": "Короткий посібник із харчових етикеток",
+          "intro": "Використовуйте етикетки, щоб порівнювати продукти й робити усвідомлений вибір, не прагнучи ідеального раціону.",
+          "points": [
+            "Перевіряйте розмір порції та скільки порцій ви з’їсте. Порівнюйте схожі продукти за показниками на 100 г.",
+            "Щоб обрати ситні продукти, звертайте увагу на білок і клітковину. У повсякденних продуктах перевіряйте цукор, насичені жири й сіль.",
+            "Зважайте на кольорове маркування та список інгредієнтів. Червоний колір — привід подумати про порцію й частоту, а не відмовлятися від продукту."
+          ],
+          "takeaway": "Зупиніться, перевірте порцію й обирайте з огляду на свій день. Етикетки допомагають планувати, а не перевіряють вас.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-uk.jpg"
+        },
+        "fr": {
+          "title": "Guide rapide des étiquettes nutritionnelles",
+          "intro": "Utilisez les étiquettes pour comparer les aliments et faire des choix éclairés, sans viser une alimentation parfaite.",
+          "points": [
+            "Vérifiez la taille d’une portion et le nombre de portions que vous mangerez. Comparez les produits similaires à l’aide des valeurs pour 100 g.",
+            "Pour choisir des aliments rassasiants, regardez les protéines et les fibres. Pour les aliments du quotidien, vérifiez le sucre, les graisses saturées et le sel.",
+            "Aidez-vous des feux tricolores et de la liste des ingrédients. Un feu rouge invite à réfléchir à la portion et à la fréquence, pas à éviter l’aliment."
+          ],
+          "takeaway": "Prenez un moment, vérifiez la portion et choisissez en tenant compte de votre journée. Les étiquettes aident à planifier, elles ne sont pas des tests.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-fr.jpg"
+        },
+        "de": {
+          "title": "Nährwertkennzeichnung: ein kurzer Leitfaden",
+          "intro": "Nutze Kennzeichnungen, um Lebensmittel zu vergleichen und bewusst zu wählen – ohne eine perfekte Ernährung anzustreben.",
+          "points": [
+            "Prüfe die Portionsgröße und wie viele Portionen du essen wirst. Vergleiche ähnliche Produkte anhand der Werte pro 100 g.",
+            "Achte für sättigende Optionen auf Eiweiß und Ballaststoffe und bei Alltagslebensmitteln auf Zucker, gesättigte Fettsäuren und Salz.",
+            "Nutze Nährwertampeln und Zutatenlisten zur Einordnung. Rot ist ein Anlass, Portionsgröße und Häufigkeit zu bedenken, kein Verbot."
+          ],
+          "takeaway": "Halte kurz inne, prüfe die Portion und wähle mit Blick auf deinen Tag. Kennzeichnungen sind Planungshilfen, keine Tests.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-de.jpg"
+        },
+        "pt-br": {
+          "title": "Guia rápido de rótulos nutricionais",
+          "intro": "Use os rótulos para comparar alimentos e fazer escolhas conscientes, sem buscar uma dieta perfeita.",
+          "points": [
+            "Confira o tamanho da porção e quantas porções você vai comer. Use os valores por 100 g para comparar produtos semelhantes.",
+            "Para escolhas que saciam, observe proteínas e fibras. Nos alimentos do dia a dia, confira açúcar, gordura saturada e sal.",
+            "Use os semáforos nutricionais e as listas de ingredientes como contexto. O vermelho pede atenção à porção e à frequência, não indica que se deve evitar o alimento."
+          ],
+          "takeaway": "Pare, confira a porção e escolha pensando no seu dia. Rótulos são ferramentas de planejamento, não testes.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-pt-br.jpg"
+        },
+        "hu": {
+          "title": "Rövid útmutató a tápértékjelölésekhez",
+          "intro": "A címkék segítenek összehasonlítani az élelmiszereket és tájékozottan választani, anélkül hogy tökéletes étrendre törekednél.",
+          "points": [
+            "Nézd meg az adag méretét és azt, hány adagot eszel meg. A hasonló termékeket a 100 g-ra megadott értékek alapján hasonlítsd össze.",
+            "A laktató választáshoz nézd meg a fehérje- és rosttartalmat, a mindennapi élelmiszereknél pedig a cukrot, a telített zsírt és a sót is.",
+            "A jelzőlámpaszínek és az összetevőlista segítik az értelmezést. A piros az adag és a fogyasztás gyakoriságának átgondolására ösztönöz, nem az étel kerülésére figyelmeztet."
+          ],
+          "takeaway": "Állj meg, nézd meg az adagot, és a napi étkezéseidet szem előtt tartva válassz. A címkék tervezési eszközök, nem vizsgák.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-hu.jpg"
+        },
+        "ar": {
+          "title": "دليل سريع لملصقات التغذية",
+          "intro": "استخدم الملصقات لمقارنة الأطعمة واتخاذ خيارات مدروسة، دون السعي إلى نظام غذائي مثالي.",
+          "points": [
+            "تحقق من حجم الحصة وعدد الحصص التي ستتناولها. استخدم القيم لكل 100 غرام لمقارنة المنتجات المتشابهة.",
+            "انظر إلى البروتين والألياف لاختيار أطعمة مشبعة، وتحقق من السكر والدهون المشبعة والملح في الأطعمة اليومية.",
+            "استخدم ألوان الإشارة وقوائم المكونات لفهم المنتج. اللون الأحمر يدعوك للتفكير في حجم الحصة وتكرار تناولها، وليس تحذيرًا لتجنب الطعام."
+          ],
+          "takeaway": "تمهل، وتحقق من حجم الحصة، واختر بما يناسب يومك. الملصقات أدوات للتخطيط، وليست اختبارات.",
+          "imageUrl": "/infographic-images/2026-12-25-pm-ar.jpg"
+        }
+      },
+      "slug": "a-quick-guide-to-nutrition-labels"
+    },
     {
       "id": "2026-12-24-pm",
       "publishedAt": "2026-12-24T14:24:50.590Z",
